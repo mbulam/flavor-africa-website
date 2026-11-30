@@ -21,6 +21,7 @@ e = lambda s: html.escape(s, quote=True)
 
 # slug, sections, tag, title, teaser, image, date (YYYY-MM-DD, or YYYY-MM-DDTHH:MM to go live at a set time; Nairobi), image focus
 STORIES = [
+ ("forbes-30-under-30-hall-of-shame", ["news", "money"], "The Wrap", "Forbes has a 30 Under 30 Hall of Shame, and it's full of its own picks", "Eleven former honourees later charged with crimes, from Sam Bankman-Fried to Martin Shkreli. Not all of them are taking it quietly.", "wr-forbes-hall-of-shame.jpg", "2026-11-30T19:45", "center 25%"),
  ("nairobi-december-2026-international-acts", ["live", "music", "features"], "Flavor Feature", "Every sound you can name is in Nairobi this December", "Black Coffee, Fatboy Slim, Wizkid, Ferre Gola, Jack White, Konshens, Odeal and more: who plays Nairobi from 4 to 19 December, and the three nights that clash.", "dn-cover-thumb.jpg", "2026-11-30T16:00", "center 30%"),
  ("man-utd-0-4-brentford-pochettino", ["sport"], "Flavor Sports", "Pochettino's first home game ends 0-4, and Brentford finally win at Old Trafford", "Callum Wilson scored twice before half-time, and the Bees left with their first ever Premier League win at Old Trafford.", "sp-manutd-brentford.jpg", "2026-11-28T20:20", "center 30%"),
  ("jamaica-reggae-girlz-world-cup-2027", ["sport"], "Flavor Sports", "Jamaica are going to Brazil, and it's their third Women's World Cup in a row", "The Reggae Girlz beat Costa Rica 3-0 in Texas without their head coach. Bunny Shaw had a hand in all three goals.", "sp-jamaica-qualified.jpg", "2026-11-28T16:00", "center 35%"),
@@ -107,6 +108,7 @@ SECTIONS = {  # slug: (heading on page, empty message)
 }
 # The Wrap edition for each news story (filters News page chips: Local / Continental / Global)
 EDITION = {
+    "forbes-30-under-30-hall-of-shame": "Global",
     "adelle-onyango-legally-clueless-forbes": "Local",
     "pete-edochie-dies-at-79": "Continental",
     "miss-universe-2026-jennifer-barreto": "Global",
