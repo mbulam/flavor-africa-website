@@ -47,13 +47,13 @@ BODY = [
 ("p", "The same night, the Jamaican dancehall star is back at Sarit Expo Centre with Dancehall Detention with Konshens: The High School Reunion. Talent Africa and Homeboyz are putting it on, and the idea is right there in the name: the riddims a generation of Kenyans grew up on, played for the people who grew up on them."),
 ("p", "He announced it with a tease. Fans first thought Kenya had been left off his East Africa tour, until his announcement video ended with the reveal. “Nairobi, you're on the detention list,” he wrote."),
 
-("h2", "Sat 19 Dec · Kasarani Indoor Arena", "Alt R&B: ", "Odeal"),
+("h2", "Sat 19 Dec · Sarit Expo Centre", "Alt R&B: ", "Odeal"),
 ("img", "img/dn-odeal.jpg", "Odeal headlines the first edition of The Soulcial on Saturday 19 December", "@shotbynee / Instagram"),
-("p", "The month's international run closes on a softer note. British-Nigerian singer and songwriter Odeal headlines the first edition of The Soulcial, a new music and lifestyle event built around alternative R&B, contemporary soul and Afro-fusion, at Kasarani Indoor Arena."),
+("p", "The month's international run closes on a softer note. British-Nigerian singer and songwriter Odeal headlines the first edition of The Soulcial, a new music and lifestyle event built around alternative R&B, contemporary soul and Afro-fusion. It was first announced for Kasarani Indoor Arena, but the organisers have since moved it to Sarit Expo Centre, the same venue Konshens plays the night before. Altair Saïd, Karun, Maya Amolo and Xenia Manasseh share the bill."),
 ("p", "Dickson Matata of Crispy Life Events founded it. If it works, Nairobi gets a regular home for the slower, moodier side of African pop that usually gets squeezed in between louder acts. Tickets are on passly.co.ke."),
 
 ("h2", "Before you buy", "Planning ", "your December"),
-("p", "Most of these shows land on Fridays and Saturdays, so if you're choosing, the clashes decide it: Fatboy Slim or the Badshah listing on the 11th, Wizkid or Ferre Gola on Jamhuri Day, Jack White or Konshens on the 18th. Venues and prices have already shifted this season, with Fatboy Slim's show changing location, so check the organiser's own page before you pay, and buy only through the sellers they name."),
+("p", "Most of these shows land on Fridays and Saturdays, so if you're choosing, the clashes decide it: Fatboy Slim or the Badshah listing on the 11th, Wizkid or Ferre Gola on Jamhuri Day, Jack White or Konshens on the 18th. Venues and prices have already shifted this season, with Fatboy Slim and Odeal both changing venue, so check the organiser's own page before you pay, and buy only through the sellers they name."),
 ]
 
 SOURCES = [
@@ -97,4 +97,7 @@ SOURCES = [
  ("Citizen Digital: Odeal to headline inaugural The Soulcial", "https://citizen.digital/article/odeal-to-headline-inaugural-the-soulcial-concert-in-nairobi-n388584"),
  ("Capital FM: Odeal to headline The Soulcial's inaugural edition", "https://capitalfm.africa/british-nigerian-rb-star-odeal-to-headline-the-soulcials-inaugural-edition-in-nairobi/"),
  ("Passly: The Soulcial", "https://www.passly.co.ke/events/497832z3gpgmvyc1fa0"),
+ ("TV47: The Soulcial moves to Sarit Expo Centre", "https://www.tv47.digital/the-soulcial-moves-to-sarit-expo-centre-as-odeals-nairobi-performance-draws-closer-170597/"),
+ ("KBC: Odeal set to perform at Sarit Centre Expo", "https://www.kbc.co.ke/rnb-musician-odeal-set-to-perform-in-nairobi-in-december/"),
+ ("Capital FM: The Soulcial at Sarit Expo Centre", "https://capitalfm.africa/soulcial-is-set-to-turn-sarit-centre-every-which-way-but-loose/"),
 ]
