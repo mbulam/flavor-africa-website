@@ -1,0 +1,111 @@
+{
+ "date": "2026-12-01",
+ "label": "1 DEC 2026",
+ "kind": "west",
+ "name": "West Africa",
+ "line": "The biggest new songs in Nigeria, Ghana, Côte d'Ivoire and Senegal, all out in the last month.",
+ "window": 30,
+ "sources": "Apple Music most played: Nigeria, Ghana, Côte d'Ivoire, Senegal",
+ "songs": [
+  {
+   "title": "Abɔnefoɔ",
+   "artist": "AratheJay, Kelvin Black & Xlimkid",
+   "apple": "6837426374",
+   "out": "2026-11-26",
+   "points": 95,
+   "where": [
+    "gh"
+   ]
+  },
+  {
+   "title": "FAUT PAS TE FÂCHER",
+   "artist": "døpelym & Lamoula$",
+   "apple": "6836463539",
+   "out": "2026-11-27",
+   "points": 82,
+   "where": [
+    "ci"
+   ]
+  },
+  {
+   "title": "Marry You",
+   "artist": "Stonebwoy",
+   "apple": "6838476627",
+   "out": "2026-11-27",
+   "points": 76,
+   "where": [
+    "gh"
+   ]
+  },
+  {
+   "title": "GBEDU",
+   "artist": "Didi B & Phyno",
+   "apple": "6825864131",
+   "out": "2026-11-05",
+   "points": 76,
+   "where": [
+    "ci"
+   ]
+  },
+  {
+   "title": "WHITE LAMBO",
+   "artist": "Shoday",
+   "apple": "6827188027",
+   "out": "2026-11-18",
+   "points": 67,
+   "where": [
+    "ng"
+   ]
+  },
+  {
+   "title": "MAMACITA",
+   "artist": "Didi B",
+   "apple": "6825864139",
+   "out": "2026-11-05",
+   "points": 63,
+   "where": [
+    "ci"
+   ]
+  },
+  {
+   "title": "9-5",
+   "artist": "Zlatan, Shoday & Peruzzi",
+   "apple": "6839377118",
+   "out": "2026-11-27",
+   "points": 48,
+   "where": [
+    "ng"
+   ]
+  },
+  {
+   "title": "HENNESSY",
+   "artist": "Arii, PstBad Jess & LA M1M1",
+   "apple": "6832694586",
+   "out": "2026-11-27",
+   "points": 48,
+   "where": [
+    "ci"
+   ]
+  },
+  {
+   "title": "WOUNDED LION (WASN'T GIFTED)",
+   "artist": "O'Kenneth",
+   "apple": "6825928767",
+   "out": "2026-11-13",
+   "points": 45,
+   "where": [
+    "gh"
+   ]
+  },
+  {
+   "title": "Bigger (from GTAVI: The Album)",
+   "artist": "Burna Boy",
+   "apple": "6836485878",
+   "out": "2026-11-19",
+   "points": 39,
+   "where": [
+    "ng"
+   ]
+  }
+ ]
+}
