@@ -21,6 +21,7 @@ e = lambda s: html.escape(s, quote=True)
 
 # slug, sections, tag, title, teaser, image, date (YYYY-MM-DD, or YYYY-MM-DDTHH:MM to go live at a set time; Nairobi), image focus
 STORIES = [
+ ("benni-mccarthy-leaves-harambee-stars", ["news", "sport"], "The Wrap", "Benni McCarthy is out as Harambee Stars coach", "FKF has let him and his whole bench go, six months before Kenya co-hosts AFCON.", "wr-benni-mccarthy-fkf.jpg", "2026-12-01T17:15", "center 15%"),
  ("billboard-year-end-charts-2026", ["news", "music", "charts"], "The Wrap", "Billboard's 2026 year-end charts: every No. 1, from Taylor Swift to Tyla", "Swift is Top Artist, Ella Langley has the song of the year, Drake wins R&B/hip-hop for a ninth time and Tyla rules Afrobeats again.", "wr-billboard-rnb-hiphop-2026.jpg", "2026-12-01T15:30", "center 25%"),
  ("salah-elmur-jameel-arts-centre", ["culture", "features"], "Flavor Spotlight", "Salah Elmur paints the photos his father couldn't sell", "The Sudanese painter's biggest show yet is on at Jameel Arts Centre in Dubai until 14 March 2027.", "se-horse-thumb.jpg", "2026-12-01T13:30", "center 20%"),
  ("forbes-30-under-30-hall-of-shame", ["news", "money"], "The Wrap", "Forbes has a 30 Under 30 Hall of Shame, and it's full of its own picks", "Eleven former honourees later charged with crimes, from Sam Bankman-Fried to Martin Shkreli. Not all of them are taking it quietly.", "wr-forbes-hall-of-shame.jpg", "2026-11-30T19:45", "center 25%"),
@@ -110,6 +111,7 @@ SECTIONS = {  # slug: (heading on page, empty message)
 }
 # The Wrap edition for each news story (filters News page chips: Local / Continental / Global)
 EDITION = {
+    "benni-mccarthy-leaves-harambee-stars": "Local",
     "billboard-year-end-charts-2026": "Global",
     "forbes-30-under-30-hall-of-shame": "Global",
     "adelle-onyango-legally-clueless-forbes": "Local",
