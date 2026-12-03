@@ -1,0 +1,111 @@
+{
+ "date": "2026-12-03",
+ "label": "3 DEC 2026",
+ "kind": "east",
+ "name": "East & Central",
+ "line": "The biggest new songs in Tanzania, Uganda, Rwanda and DR Congo, all out in the last month.",
+ "window": 45,
+ "sources": "Apple Music most played: Tanzania, Uganda, Rwanda, DR Congo",
+ "songs": [
+  {
+   "title": "Mvua Ya Baraka",
+   "artist": "Zuchu ft. Diamond Platnumz",
+   "apple": "6824536981",
+   "out": "2026-10-23",
+   "points": 97,
+   "where": [
+    "tz"
+   ]
+  },
+  {
+   "title": "TENSION",
+   "artist": "Jux, Tiwa Savage & Shoday",
+   "apple": "6824441837",
+   "out": "2026-11-27",
+   "points": 92,
+   "where": [
+    "tz"
+   ]
+  },
+  {
+   "title": "BeBe",
+   "artist": "Joshua Baraka & Mr Eazi",
+   "apple": "6821977266",
+   "out": "2026-11-12",
+   "points": 75,
+   "where": [
+    "ug"
+   ]
+  },
+  {
+   "title": "Kiberinka",
+   "artist": "R.M.H & Ish Kevin",
+   "apple": "6841656491",
+   "out": "2026-12-02",
+   "points": 74,
+   "where": [
+    "rw"
+   ]
+  },
+  {
+   "title": "Player",
+   "artist": "Nandy & Sheebah",
+   "apple": "6836944763",
+   "out": "2026-11-27",
+   "points": 68,
+   "where": [
+    "tz"
+   ]
+  },
+  {
+   "title": "Army",
+   "artist": "Joshua Baraka & Axon",
+   "apple": "6821977267",
+   "out": "2026-11-12",
+   "points": 65,
+   "where": [
+    "ug"
+   ]
+  },
+  {
+   "title": "UMSHINI",
+   "artist": "Young Stunna ft. Kabza De Small & SLY",
+   "apple": "6814529473",
+   "out": "2026-10-20",
+   "points": 63,
+   "where": [
+    "tz"
+   ]
+  },
+  {
+   "title": "Siku Moja",
+   "artist": "Nandy",
+   "apple": "6836944622",
+   "out": "2026-11-27",
+   "points": 23,
+   "where": [
+    "tz"
+   ]
+  },
+  {
+   "title": "Forgiveness",
+   "artist": "PSON",
+   "apple": "6822416531",
+   "out": "2026-11-06",
+   "points": 12,
+   "where": [
+    "cd"
+   ]
+  },
+  {
+   "title": "TAKE",
+   "artist": "OMAH LAY & Tiakola",
+   "apple": "6825908756",
+   "out": "2026-10-30",
+   "points": 11,
+   "where": [
+    "cd"
+   ]
+  }
+ ]
+}
