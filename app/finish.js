@@ -1,4 +1,4 @@
-// Flavor Fill-In (added 3 Dec 2026 as "Finish the Title", renamed the same night): one artist a day, a 45-second clock, fill in the missing word in their song titles.
+// Flavor Fill-In (added 3 Dec 2026 as "Finish the Title", renamed the same night): one artist a day, a 60-second clock (was 45 on day one), fill in the missing word in their song titles.
 // Fridays are Feature Friday: you name who's featured on the song instead. Passing costs 3 seconds.
 // It has its own page, finish.html (website and app); the Games page shows its card (.fa-ft-slot).
 // Songs live in /app/finish.json, one artist per Nairobi date. A day with no artist hides the card.
@@ -37,7 +37,7 @@
   var niceDate = nbo().getUTCDate() + " " + MON[nbo().getUTCMonth()], dayName = DAYS[nbo().getUTCDay()];
   var KEY = "fa-ft-" + today;
   var TITLE = '<span class="l">Flavor</span> <b>Fill-In</b>';
-  var day = null, SECS = 45, PEN = 3, st = null, box = null, rec = null, vs = null;
+  var day = null, SECS = 60, PEN = 3, st = null, box = null, rec = null, vs = null;
   var tick = null, lastT = 0, hold = 0, inp = null;
 
   // a friend's challenge link: ?vs=<named>-<yyyymmdd>, only counts on the same day
@@ -77,13 +77,13 @@
     if (!slot || !day) return;
     var r = store.get(KEY, null), line, btn;
     if (r && r.phase === "done") { line = "You named " + r.named.length + ". A new artist lands at midnight."; btn = "See your result"; }
-    else if (day.mode === "feat") { line = "Feature Friday: name who's on each song. 45 seconds on the clock."; btn = "Play now"; }
-    else { line = "Fill in the missing word in their song titles. 45 seconds on the clock."; btn = "Play now"; }
+    else if (day.mode === "feat") { line = "Feature Friday: name who's on each song. 60 seconds on the clock."; btn = "Play now"; }
+    else { line = "Fill in the missing word in their song titles. 60 seconds on the clock."; btn = "Play now"; }
     slot.innerHTML = '<div class="fa-cxc fx"><a href="/finish.html" class="fa-cxc-in"><span class="tx"><span class="k">Today · ' + esc(day.artist) + '</span><span class="t">' + TITLE + '</span><span class="s">' + line + '</span></span><span class="fa-ft-ic" aria-hidden="true"><i></i><i></i><i class="on"></i></span></a><div class="fx-btns"><a class="fx-btn d" href="/finish.html">' + btn + "</a>" + remindBtn("l") + "</div></div>";
   };
 
   fetch("/app/finish.json").then(function (x) { return x.json(); }).then(function (d) {
-    SECS = (d && d.secs) || 45; PEN = (d && d.pass) || 3;
+    SECS = (d && d.secs) || 60; PEN = (d && d.pass) || 3;
     day = d && d.days && d.days[today];
     if (!(day && day.items && day.items.length)) day = null;
     if (day) window.faFtSlot();
@@ -135,6 +135,8 @@
   function open() {
     box = PAGE;
     if (!day) { box.innerHTML = '<div class="fa-cx-head"><h1>' + TITLE + '</h1></div><p class="fa-ft-note">No artist today. A new one lands every day, so check back tomorrow.</p>'; return; }
+    // ?replay clears today's go on this phone, for the team to test (3 Dec 2026)
+    if (/[?&]replay\b/.test(location.search)) { try { localStorage.removeItem(KEY); history.replaceState(null, "", location.pathname); } catch (e) {} }
     st = store.get(KEY, null);
     if (st && st.phase === "play") { st.missed.push(st.i); st.left = 0; end(true); }   // left mid-game: that go is over
     if (!st) st = { phase: "intro", i: 0, named: [], missed: [], left: SECS * 1000 };

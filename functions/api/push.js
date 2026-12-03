@@ -170,7 +170,7 @@ async function reminderWords(r, request, env) {
     const on = await games(request, env, day), f = on.finish;
     return { n: "ft-" + day, url: "/finish",
       title: alive ? "Your " + r.streak + "-day Fill-In streak ends at midnight" : f ? clean(f.artist, 30) + " is today's artist" : "Today's artist is waiting",
-      body: (f && f.mode === "feat" ? "Feature Friday: name who's on each song. " : "Fill in the missing word in their song titles. ") + "45 seconds on the clock." };
+      body: (f && f.mode === "feat" ? "Feature Friday: name who's on each song. " : "Fill in the missing word in their song titles. ") + "60 seconds on the clock." };
   }
   if (r.game === "mini") {
     const on = await games(request, env, day), m = on.mini;

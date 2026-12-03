@@ -57,10 +57,10 @@ export async function onRequest({ request, env }) {
     if (!/^[a-z0-9]{16,40}$/.test(id) || !GAMES.includes(game) || (ev !== "start" && ev !== "done")) return out({ ok: false, error: "bad" }, 400);
     let score = Number(b.score);
     score = ev === "done" && isFinite(score) && score >= 0 && score < 1e7 ? score : null;
-    if (game === "finish" && score != null) {   // Flavor Fill-In: no more than today's number of songs (+ up to 45 s left, as hundredths)
+    if (game === "finish" && score != null) {   // Flavor Fill-In: no more than today's number of songs (+ up to 60 s left, as hundredths)
       let most = 0;
       try { const d = await (await env.ASSETS.fetch(new URL("/app/finish.json", request.url))).json(); const t = d && d.days && d.days[nairobi()]; most = t && t.items ? t.items.length : 0; } catch (e) {}
-      if (score > most + 0.45) score = null;
+      if (score > most + 0.6) score = null;
     }
     const phone = await hash(id), day = nairobi(), app = b.app ? 1 : 0, at = new Date().toISOString();
     if (ev === "start") {
