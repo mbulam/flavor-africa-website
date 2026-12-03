@@ -1,4 +1,4 @@
-// Finish the Title (added 3 Dec 2026): one artist a day, a 45-second clock, fill in the missing word in their song titles.
+// Flavor Fill-In (added 3 Dec 2026 as "Finish the Title", renamed the same night): one artist a day, a 45-second clock, fill in the missing word in their song titles.
 // Fridays are Feature Friday: you name who's featured on the song instead. Passing costs 3 seconds.
 // It has its own page, finish.html (website and app); the Games page shows its card (.fa-ft-slot).
 // Songs live in /app/finish.json, one artist per Nairobi date. A day with no artist hides the card.
@@ -36,7 +36,7 @@
   var DAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
   var niceDate = nbo().getUTCDate() + " " + MON[nbo().getUTCMonth()], dayName = DAYS[nbo().getUTCDay()];
   var KEY = "fa-ft-" + today;
-  var TITLE = '<span class="l">Finish the</span> <b>Title</b>';
+  var TITLE = '<span class="l">Flavor</span> <b>Fill-In</b>';
   var day = null, SECS = 45, PEN = 3, st = null, box = null, rec = null, vs = null;
   var tick = null, lastT = 0, hold = 0, inp = null;
 
@@ -79,7 +79,7 @@
     if (r && r.phase === "done") { line = "You named " + r.named.length + ". A new artist lands at midnight."; btn = "See your result"; }
     else if (day.mode === "feat") { line = "Feature Friday: name who's on each song. 45 seconds on the clock."; btn = "Play now"; }
     else { line = "Fill in the missing word in their song titles. 45 seconds on the clock."; btn = "Play now"; }
-    slot.innerHTML = '<div class="fa-cxc fx"><a href="/finish.html" class="fa-cxc-in"><span class="tx"><span class="k">Finish the Title · today</span><span class="t">' + nameHTML(day.artist) + '</span><span class="s">' + line + '</span></span><span class="fa-ft-ic" aria-hidden="true"><i></i><i></i><i class="on"></i></span></a><div class="fx-btns"><a class="fx-btn d" href="/finish.html">' + btn + "</a>" + remindBtn("l") + "</div></div>";
+    slot.innerHTML = '<div class="fa-cxc fx"><a href="/finish.html" class="fa-cxc-in"><span class="tx"><span class="k">Today · ' + esc(day.artist) + '</span><span class="t">' + TITLE + '</span><span class="s">' + line + '</span></span><span class="fa-ft-ic" aria-hidden="true"><i></i><i></i><i class="on"></i></span></a><div class="fx-btns"><a class="fx-btn d" href="/finish.html">' + btn + "</a>" + remindBtn("l") + "</div></div>";
   };
 
   fetch("/app/finish.json").then(function (x) { return x.json(); }).then(function (d) {
@@ -279,7 +279,7 @@
       if (window.faRemind && window.faRemind.played) window.faRemind.played("finish", "started");
       draw();
     } else if (x === "pass") pass();
-    else if (x === "share") send("Finish the Title · " + day.artist + " · " + niceDate + "\nI named " + named() + (streak() > 1 ? " · " + streak() + "-day streak" : ""), base, "share");
-    else if (x === "vs") send("I named " + named() + " " + day.artist + " " + (day.mode === "feat" ? "features" : "songs") + " on Flavor's Finish the Title. Your turn.", base + "?vs=" + named() + "-" + stamp, "vs");
+    else if (x === "share") send("Flavor Fill-In · " + day.artist + " · " + niceDate + "\nI named " + named() + (streak() > 1 ? " · " + streak() + "-day streak" : ""), base, "share");
+    else if (x === "vs") send("I named " + named() + " " + day.artist + " " + (day.mode === "feat" ? "features" : "songs") + " on Flavor Fill-In. Your turn.", base + "?vs=" + named() + "-" + stamp, "vs");
   }
 })();

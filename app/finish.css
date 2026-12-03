@@ -1,4 +1,4 @@
-/* Finish the Title (added 3 Dec 2026). Loaded by app/finish.js on finish.html (website and app) and on the Games page. Same look as Connections and Mini. */
+/* Flavor Fill-In (added 3 Dec 2026). Loaded by app/finish.js on finish.html (website and app) and on the Games page. Same look as Connections and Mini. */
 .fa-ft-page{max-width:560px;margin:0 auto;padding-top:14px;padding-bottom:44px;font-family:var(--fx-font,var(--body));color:var(--fx-ink,var(--ink));min-height:70vh}
 html.app .fa-ft-page{padding-left:16px;padding-right:16px}
 .fa-ft-page button,.fa-ft-page input{font-family:inherit}

@@ -293,7 +293,7 @@
   // Game reminders (16 Nov 2026): one for Flavor Trivia, one for Flavor Connections. Each has its own hour (7 pm unless
   // you pick another) and only goes out if you haven't played that game yet that day. The phone tells the server your
   // streak, so the nudge can say it ("Your 4-day streak ends at midnight"). app/trivia.js and app/connections.js use this.
-  var GAME = { trivia: { name: "Flavor Trivia", streak: "fa-tv-streak" }, connections: { name: "Flavor Connections", streak: "fa-cx-streak" }, mini: { name: "Flavor Mini", streak: "fa-mn-streak" }, finish: { name: "Finish the Title", streak: "fa-ft-streak" } };
+  var GAME = { trivia: { name: "Flavor Trivia", streak: "fa-tv-streak" }, connections: { name: "Flavor Connections", streak: "fa-cx-streak" }, mini: { name: "Flavor Mini", streak: "fa-mn-streak" }, finish: { name: "Flavor Fill-In", streak: "fa-ft-streak" } };
   var HOURS = [7, 8, 12, 13, 17, 18, 19, 20, 21, 22];
   function hourLabel(h) { return (h % 12 || 12) + (h < 12 ? " am" : " pm"); }
   if (store.get("fa-remind", false) === true && !store.get("fa-rem-trivia", 0)) { store.set("fa-rem-trivia", 19); store.set("fa-remind", false); }
@@ -627,7 +627,7 @@
         html += sw("alerts", "Alerts", "A new No. 1 or a new Flavor Cover. Nothing else.", !!sub);
         ["trivia", "connections", "finish", "mini"].forEach(function (g) {
           var h = window.faRemind.is(g);
-          html += '<div class="fx-row"><span class="fx-tx" data-pick="' + g + '"><b>' + (g === "trivia" ? "Trivia" : g === "mini" ? "Mini crossword" : g === "finish" ? "Finish the Title" : "Connections") + " reminder</b><em>" + (h ? "Every day at " + window.faRemind.label(h) + ", only if you haven't played. Tap to change." : "A nudge to guard your streak, at a time you pick.") +
+          html += '<div class="fx-row"><span class="fx-tx" data-pick="' + g + '"><b>' + (g === "trivia" ? "Trivia" : g === "mini" ? "Mini crossword" : g === "finish" ? "Fill-In" : "Connections") + " reminder</b><em>" + (h ? "Every day at " + window.faRemind.label(h) + ", only if you haven't played. Tap to change." : "A nudge to guard your streak, at a time you pick.") +
             '</em></span><button type="button" class="fx-switch" role="switch" aria-checked="' + !!h + '" aria-label="' + g + ' reminder" data-sw="rem-' + g + '"></button></div>';
         });
       }

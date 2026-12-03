@@ -166,10 +166,10 @@ async function reminderWords(r, request, env) {
     return { n: "tv-" + day, url: "/trivia", title: alive ? "Your " + r.streak + "-day streak ends at midnight" : "Today's ten close at midnight",
       body: name + " is still waiting. Ten questions, fifteen seconds each." };
   }
-  if (r.game === "finish") {   // Finish the Title (3 Dec 2026)
+  if (r.game === "finish") {   // Flavor Fill-In (3 Dec 2026)
     const on = await games(request, env, day), f = on.finish;
     return { n: "ft-" + day, url: "/finish",
-      title: alive ? "Your " + r.streak + "-day Finish the Title streak ends at midnight" : f ? clean(f.artist, 30) + " is today's artist" : "Today's artist is waiting",
+      title: alive ? "Your " + r.streak + "-day Fill-In streak ends at midnight" : f ? clean(f.artist, 30) + " is today's artist" : "Today's artist is waiting",
       body: (f && f.mode === "feat" ? "Feature Friday: name who's on each song. " : "Fill in the missing word in their song titles. ") + "45 seconds on the clock." };
   }
   if (r.game === "mini") {
