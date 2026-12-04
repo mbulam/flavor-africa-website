@@ -1,0 +1,112 @@
+{
+ "date": "2026-12-04",
+ "label": "4 DEC 2026",
+ "kind": "fresh",
+ "name": "Fresh",
+ "line": "Out this week and already climbing charts across Africa.",
+ "window": 7,
+ "sources": "Apple Music most played: Kenya, Nigeria, Ghana, Côte d'Ivoire, Senegal, South Africa, Zambia, Zimbabwe, Botswana, Tanzania, Uganda, Rwanda, DR Congo",
+ "songs": [
+  {
+   "title": "Bébé Lion",
+   "artist": "Kaaris & LA B7",
+   "apple": "6839974336",
+   "out": "2026-12-02",
+   "points": 100,
+   "where": [
+    "ci"
+   ]
+  },
+  {
+   "title": "Nseka Nkawe",
+   "artist": "Sema Sole & Gihanga",
+   "apple": "6841590915",
+   "out": "2026-12-02",
+   "points": 66,
+   "where": [
+    "rw"
+   ]
+  },
+  {
+   "title": "Amezi menshi",
+   "artist": "Sema Sole & Gihanga",
+   "apple": "6841590912",
+   "out": "2026-12-02",
+   "points": 64,
+   "where": [
+    "rw"
+   ]
+  },
+  {
+   "title": "Khokha",
+   "artist": "Sam Deep & Nobuhle",
+   "apple": "6841458665",
+   "out": "2026-12-03",
+   "points": 48,
+   "where": [
+    "za",
+    "bw"
+   ]
+  },
+  {
+   "title": "Permit Me",
+   "artist": "2Baba",
+   "apple": "6832381366",
+   "out": "2026-11-27",
+   "points": 38,
+   "where": [
+    "ng"
+   ]
+  },
+  {
+   "title": "Gervonta Tank Davis",
+   "artist": "K1llbrady",
+   "apple": "6838184224",
+   "out": "2026-11-30",
+   "points": 30,
+   "where": [
+    "bw"
+   ]
+  },
+  {
+   "title": "Kiss",
+   "artist": "2Baba & Mavo",
+   "apple": "6832381371",
+   "out": "2026-11-27",
+   "points": 29,
+   "where": [
+    "ng"
+   ]
+  },
+  {
+   "title": "Dlulisa",
+   "artist": "Simmy & Msaki",
+   "apple": "6829838920",
+   "out": "2026-11-27",
+   "points": 28,
+   "where": [
+    "bw"
+   ]
+  },
+  {
+   "title": "Abantu",
+   "artist": "Sam Deep & MaWhoo ft. Zeh McGeba",
+   "apple": "6841458664",
+   "out": "2026-12-03",
+   "points": 22,
+   "where": [
+    "bw"
+   ]
+  },
+  {
+   "title": "Kwakungcono",
+   "artist": "Simmy, Zeh McGeba & Skillz",
+   "apple": "6829838919",
+   "out": "2026-11-27",
+   "points": 20,
+   "where": [
+    "bw"
+   ]
+  }
+ ]
+}
