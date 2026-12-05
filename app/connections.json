@@ -168,6 +168,62 @@
         {"t": "Famous African queens", "w": ["NZINGA", "AMINA", "MAKEDA", "NEFERTITI"], "x": "Makeda is the Queen of Sheba in Ethiopian tradition."},
         {"t": "Old names of African capitals", "w": ["LEOPOLDVILLE", "SALISBURY", "LOURENCO MARQUES", "FORT LAMY"], "x": "Kinshasa, Harare, Maputo and N'Djamena."}
       ]
+    },
+    "2026-12-07": {
+      "groups": [
+        {"t": "Amapiano names", "w": ["KABZA", "UNCLE WAFFLES", "TYLER ICU", "FOCALISTIC"], "x": "All four helped carry amapiano out of South Africa."},
+        {"t": "Congolese rumba stars", "w": ["FRANCO", "KOFFI", "FALLY", "PAPA WEMBA"], "x": "Franco led TPOK Jazz, and Papa Wemba was called the king of rumba rock."},
+        {"t": "Music styles from across the continent", "w": ["HIGHLIFE", "JUJU", "KWAITO", "BENGA"], "x": "Ghana, Nigeria, South Africa and Kenya."},
+        {"t": "Stars' nicknames", "w": ["STARBOY", "ODOGWU", "OBO", "SIMBA"], "x": "Wizkid, Burna Boy, Davido and Diamond Platnumz."}
+      ]
+    },
+    "2026-12-08": {
+      "groups": [
+        {"t": "At the cinema", "w": ["SCREEN", "POPCORN", "TICKET", "TRAILER"], "x": "Everything but the film."},
+        {"t": "African artists (surnames)", "w": ["ANATSUI", "MUTU", "SAMBA", "ENWONWU"], "x": "El Anatsui, Wangechi Mutu, Chéri Samba and Ben Enwonwu."},
+        {"t": "African series on Netflix", "w": ["BLOOD & WATER", "JIVA", "SAVAGE BEAUTY", "SHANTY TOWN"], "x": "Three from South Africa and one from Nigeria."},
+        {"t": "___WOOD film industries", "w": ["NOLLY", "BOLLY", "HOLLY", "RIVER"], "x": "Riverwood is the name for Kenya's River Road film scene."}
+      ]
+    },
+    "2026-12-09": {
+      "groups": [
+        {"t": "Telecoms", "w": ["SAFARICOM", "AIRTEL", "MTN", "VODACOM"], "x": "The networks most of the continent runs on."},
+        {"t": "Tech startups that became unicorns", "w": ["FLUTTERWAVE", "ANDELA", "CHIPPER", "JUMIA"], "x": "Each one has been valued at $1 billion or more."},
+        {"t": "EABL beers", "w": ["TUSKER", "PILSNER", "WHITE CAP", "SENATOR"], "x": "All four are on the EABL brand list."},
+        {"t": "Billionaires' first names", "w": ["ALIKO", "STRIVE", "NASSEF", "PATRICE"], "x": "Dangote, Masiyiwa, Sawiris and Motsepe."}
+      ]
+    },
+    "2026-12-10": {
+      "groups": [
+        {"t": "Kenya's coastal counties", "w": ["MOMBASA", "KILIFI", "KWALE", "LAMU"], "x": "Tana River and Taita-Taveta make six."},
+        {"t": "Capitals starting with N", "w": ["NAIROBI", "NIAMEY", "N'DJAMENA", "NOUAKCHOTT"], "x": "Kenya, Niger, Chad and Mauritania."},
+        {"t": "Mount ___", "w": ["ELGON", "KILIMANJARO", "MERU", "CAMEROON"], "x": "This Meru is the mountain in Tanzania, not the Kenyan county."},
+        {"t": "___ Coast", "w": ["IVORY", "SKELETON", "SWAHILI", "BARBARY"], "x": "Côte d'Ivoire, Namibia, East Africa and North Africa."}
+      ]
+    },
+    "2026-12-11": {
+      "groups": [
+        {"t": "Record certifications", "w": ["GOLD", "SILVER", "PLATINUM", "DIAMOND"], "x": "Diamond is the top one."},
+        {"t": "Nobel Prize categories", "w": ["PEACE", "PHYSICS", "CHEMISTRY", "LITERATURE"], "x": "Medicine and economics make six."},
+        {"t": "Oscar winners set in Africa", "w": ["OUT OF AFRICA", "CASABLANCA", "BORN FREE", "THE LION KING"], "x": "Kenya, Morocco, Kenya again and the Pride Lands."},
+        {"t": "Women's Ballon d'Or winners", "w": ["HEGERBERG", "RAPINOE", "PUTELLAS", "BONMATI"], "x": "Putellas has three now, after her win this year."}
+      ]
+    },
+    "2026-12-12": {
+      "groups": [
+        {"t": "Football positions", "w": ["STRIKER", "WINGER", "KEEPER", "SWEEPER"], "x": "Sweepers are rare these days."},
+        {"t": "UFC champions with African roots", "w": ["NGANNOU", "ADESANYA", "USMAN", "DU PLESSIS"], "x": "Cameroon, Nigeria, Nigeria and South Africa."},
+        {"t": "Kenyan stadiums", "w": ["NYAYO", "KASARANI", "BUKHUNGU", "KINORU"], "x": "Nairobi, Nairobi, Kakamega and Meru."},
+        {"t": "Sports terms that are birds", "w": ["EAGLE", "BIRDIE", "ALBATROSS", "DUCK"], "x": "Three golf scores, and a zero in cricket."}
+      ]
+    },
+    "2026-12-13": {
+      "groups": [
+        {"t": "Kenyan presidents", "w": ["KENYATTA", "MOI", "KIBAKI", "RUTO"], "x": "Kenyatta counts twice: Jomo and Uhuru."},
+        {"t": "On Kenya's coat of arms", "w": ["LIONS", "COCKEREL", "SHIELD", "MOUNT KENYA"], "x": "The cockerel on the shield is holding an axe."},
+        {"t": "Colonial powers in Africa", "w": ["BRITAIN", "FRANCE", "PORTUGAL", "BELGIUM"], "x": "Germany, Italy and Spain had colonies too."},
+        {"t": "Leaders' honorific names", "w": ["MWALIMU", "OSAGYEFO", "MZEE", "MADIBA"], "x": "Nyerere, Nkrumah, Kenyatta and Mandela."}
+      ]
     }
   }
 }
