@@ -21,6 +21,7 @@ e = lambda s: html.escape(s, quote=True)
 
 # slug, sections, tag, title, teaser, image, date (YYYY-MM-DD, or YYYY-MM-DDTHH:MM to go live at a set time; Nairobi), image focus
 STORIES = [
+ ("critics-choice-awards-2027-nominations", ["news", "screen"], "The Wrap", "The Odyssey breaks the Critics Choice record with 19 nominations", "Matt Damon and Anne Hathaway are in, East of Eden and The Diplomat lead TV, and the winners are named on 3 January.", "wr-cca-odyssey-cast.jpg", "2026-12-07T12:40", "center 20%"),
  ("anthony-joshua-business-empire", ["money", "sport"], "Money Moves", "Anthony Joshua fights Tyson Fury this week. His business is already built", "A DAZN stake, a share of Alpine F1, a Mayfair block, a management company and a padel team: what AJ owns outside the ring.", "aj-cover.jpg", "2026-12-07T11:00", "center 25%"),
  ("benni-mccarthy-leaves-harambee-stars", ["news", "sport"], "The Wrap", "Benni McCarthy is out as Harambee Stars coach", "FKF has let him and his whole bench go, six months before Kenya co-hosts AFCON.", "wr-benni-mccarthy-fkf.jpg", "2026-12-01T17:15", "center 15%"),
  ("billboard-year-end-charts-2026", ["news", "music", "charts"], "The Wrap", "Billboard's 2026 year-end charts: every No. 1, from Taylor Swift to Tyla", "Swift is Top Artist, Ella Langley has the song of the year, Drake wins R&B/hip-hop for a ninth time and Tyla rules Afrobeats again.", "wr-billboard-rnb-hiphop-2026.jpg", "2026-12-01T15:30", "center 25%"),
@@ -131,6 +132,7 @@ EDITION = {
  "idris-elba-kenya-creative-economy": "Local", "joshua-baraka-visa-ambassador": "Continental",
  "tems-children-of-blood-and-bone-soundtrack": "Continental",
  "grammys-2027-nominations": "Global",
+ "critics-choice-awards-2027-nominations": "Global",
  "kenyan-stars-latin-grammys-2026": "Local",
  "fela-kuti-sade-rock-hall-of-fame-2026": "Continental",
  "joshua-baraka-hipipo-artist-of-the-year-2026": "Continental",
