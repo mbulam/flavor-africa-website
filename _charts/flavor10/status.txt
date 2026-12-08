@@ -1,4 +1,4 @@
-Flavor 10 fetch for 2026-12-07 · run 07 Dec 2026 16:13 EAT · fresh: PR
+Flavor 10 fetch for 2026-12-08 · run 08 Dec 2026 17:18 EAT · fresh: PR
 P OK    50 songs  via rss.applemarketingtools.com
 S FAIL HTTPError: HTTP Error 403: Forbidden
 S DROPPED (no copy newer than 3 days)

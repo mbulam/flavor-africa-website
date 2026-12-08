@@ -1,0 +1,111 @@
+{
+ "date": "2026-12-08",
+ "label": "8 DEC 2026",
+ "kind": "west",
+ "name": "West Africa",
+ "line": "The biggest new songs in Nigeria, Ghana, Côte d'Ivoire and Senegal, all out in the last month.",
+ "window": 30,
+ "sources": "Apple Music most played: Nigeria, Ghana, Côte d'Ivoire, Senegal",
+ "songs": [
+  {
+   "title": "C'EST PAS UN JEU",
+   "artist": "Himra & Mauvais Djo",
+   "apple": "6841542103",
+   "out": "2026-12-03",
+   "points": 100,
+   "where": [
+    "ci"
+   ]
+  },
+  {
+   "title": "BEDO",
+   "artist": "Kodes & Himra",
+   "apple": "6840119826",
+   "out": "2026-12-04",
+   "points": 95,
+   "where": [
+    "ci"
+   ]
+  },
+  {
+   "title": "Bambané",
+   "artist": "Wally B. Seck",
+   "apple": "6840069865",
+   "out": "2026-12-04",
+   "points": 94,
+   "where": [
+    "sn"
+   ]
+  },
+  {
+   "title": "CONTROLLA",
+   "artist": "TRK.",
+   "apple": "6836304557",
+   "out": "2026-12-04",
+   "points": 93,
+   "where": [
+    "ci"
+   ]
+  },
+  {
+   "title": "Fils",
+   "artist": "Wally B. Seck",
+   "apple": "6840069705",
+   "out": "2026-12-04",
+   "points": 93,
+   "where": [
+    "sn"
+   ]
+  },
+  {
+   "title": "Me Gan Gan",
+   "artist": "EF Moon",
+   "apple": "6835422883",
+   "out": "2026-11-25",
+   "points": 92,
+   "where": [
+    "ng"
+   ]
+  },
+  {
+   "title": "Style",
+   "artist": "Zaylevelten ft. Txmmyily",
+   "apple": "6838872173",
+   "out": "2026-12-04",
+   "points": 90,
+   "where": [
+    "ng"
+   ]
+  },
+  {
+   "title": "Loner",
+   "artist": "Zinoleesky ft. Kizz Daniel",
+   "apple": "6837477333",
+   "out": "2026-12-04",
+   "points": 87,
+   "where": [
+    "ng"
+   ]
+  },
+  {
+   "title": "Fast Fast",
+   "artist": "Zinoleesky ft. Adekunle Gold",
+   "apple": "6837477337",
+   "out": "2026-12-04",
+   "points": 84,
+   "where": [
+    "ng"
+   ]
+  },
+  {
+   "title": "Make Sense",
+   "artist": "Zaylevelten",
+   "apple": "6838872172",
+   "out": "2026-12-04",
+   "points": 76,
+   "where": [
+    "ng"
+   ]
+  }
+ ]
+}
