@@ -1,0 +1,72 @@
+{
+ "date": "2026-12-09",
+ "label": "9 DEC 2026",
+ "sources": {
+  "P": "Apple Music Top 100: Kenya (9 Dec 2026)",
+  "R": "Kenya Airplay (week of 9 Dec 2026)"
+ },
+ "songs": [
+  {
+   "title": "I'll Be Okay",
+   "artist": "Bien",
+   "points": 46,
+   "charts": "PR",
+   "apple": "6822410197"
+  },
+  {
+   "title": "Finale",
+   "artist": "Bien ft. Alikiba",
+   "points": 37,
+   "charts": "PR"
+  },
+  {
+   "title": "Kaumbete",
+   "artist": "Bien & Coster Ojwang",
+   "points": 36,
+   "charts": "PR"
+  },
+  {
+   "title": "Chai ya Saa Kumi",
+   "artist": "Ywaya Tajiri",
+   "points": 34,
+   "charts": "PR",
+   "apple": "6796900642"
+  },
+  {
+   "title": "Asali",
+   "artist": "Xenia Manasseh & Cracker Mallo",
+   "points": 25,
+   "charts": "R"
+  },
+  {
+   "title": "Tubonge",
+   "artist": "Jose Chameleone",
+   "points": 24,
+   "charts": "R"
+  },
+  {
+   "title": "Forgiveness",
+   "artist": "Asake",
+   "points": 23,
+   "charts": "P"
+  },
+  {
+   "title": "Gratitude",
+   "artist": "Asake",
+   "points": 23,
+   "charts": "P"
+  },
+  {
+   "title": "Joro",
+   "artist": "Wizkid",
+   "points": 23,
+   "charts": "P"
+  },
+  {
+   "title": "Come Closer",
+   "artist": "Wizkid ft. Drake",
+   "points": 20,
+   "charts": "P"
+  }
+ ]
+}

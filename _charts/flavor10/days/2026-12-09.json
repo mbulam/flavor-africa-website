@@ -1,0 +1,113 @@
+{
+ "date": "2026-12-09",
+ "label": "9 DEC 2026",
+ "kind": "south",
+ "name": "South",
+ "line": "The biggest new songs in South Africa, Zambia, Zimbabwe and Botswana, all out in the last month.",
+ "window": 30,
+ "sources": "Apple Music most played: South Africa, Zambia, Zimbabwe, Botswana",
+ "songs": [
+  {
+   "title": "Thanda",
+   "artist": "Thatohatsi, Sjava & ShaunMusiq",
+   "apple": "6830136445",
+   "out": "2026-11-20",
+   "points": 181,
+   "where": [
+    "za",
+    "bw"
+   ]
+  },
+  {
+   "title": "Asoze Baphinde",
+   "artist": "Thatohatsi, Sjava & ShaunMusiq",
+   "apple": "6830136600",
+   "out": "2026-11-20",
+   "points": 166,
+   "where": [
+    "za",
+    "bw"
+   ]
+  },
+  {
+   "title": "PANO",
+   "artist": "Sane Wav",
+   "apple": "6839742642",
+   "out": "2026-11-26",
+   "points": 100,
+   "where": [
+    "zw"
+   ]
+  },
+  {
+   "title": "Bizze",
+   "artist": "Way Dee",
+   "apple": "6843104694",
+   "out": "2026-12-04",
+   "points": 95,
+   "where": [
+    "zm"
+   ]
+  },
+  {
+   "title": "MONEY TALK",
+   "artist": "Jnr Spragga",
+   "apple": "6842988580",
+   "out": "2026-12-04",
+   "points": 91,
+   "where": [
+    "zw"
+   ]
+  },
+  {
+   "title": "Tarambana",
+   "artist": "Learn Zimbabwe",
+   "apple": "6843473678",
+   "out": "2026-12-07",
+   "points": 81,
+   "where": [
+    "zw"
+   ]
+  },
+  {
+   "title": "Huchi",
+   "artist": "Hulengende",
+   "apple": "6836813147",
+   "out": "2026-11-19",
+   "points": 72,
+   "where": [
+    "zw"
+   ]
+  },
+  {
+   "title": "Mmeli Wami (Live)",
+   "artist": "Spirit of Praise ft. Nothando Hlophe",
+   "apple": "6822656181",
+   "out": "2026-11-13",
+   "points": 67,
+   "where": [
+    "za"
+   ]
+  },
+  {
+   "title": "Bhekina Faso",
+   "artist": "KayB ft. Skido, Hulengende & others",
+   "apple": "6837701805",
+   "out": "2026-11-20",
+   "points": 45,
+   "where": [
+    "zw"
+   ]
+  },
+  {
+   "title": "Ishe Ndinzwe Nokufara / Ngadziuye (Live at JWMF26)",
+   "artist": "Minister Michael Mahendere & Direct Worship",
+   "apple": "6833864052",
+   "out": "2026-11-10",
+   "points": 37,
+   "where": [
+    "zw"
+   ]
+  }
+ ]
+}
