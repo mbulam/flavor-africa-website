@@ -1,0 +1,111 @@
+{
+ "date": "2026-12-10",
+ "label": "10 DEC 2026",
+ "kind": "east",
+ "name": "East & Central",
+ "line": "The biggest new songs in Tanzania, Uganda, Rwanda and DR Congo, all out in the last month.",
+ "window": 30,
+ "sources": "Apple Music most played: Tanzania, Uganda, Rwanda, DR Congo",
+ "songs": [
+  {
+   "title": "Wewe",
+   "artist": "D Voice ft. Diamond Platnumz",
+   "apple": "6840534281",
+   "out": "2026-12-05",
+   "points": 100,
+   "where": [
+    "tz"
+   ]
+  },
+  {
+   "title": "Siko Sawa",
+   "artist": "D Voice ft. Ibraah",
+   "apple": "6840534415",
+   "out": "2026-12-05",
+   "points": 97,
+   "where": [
+    "tz"
+   ]
+  },
+  {
+   "title": "Makofi",
+   "artist": "The Flack.o ft. GIZMO.1.1.2, THE YOVIC & Doppe",
+   "apple": "6842532694",
+   "out": "2026-12-05",
+   "points": 97,
+   "where": [
+    "cd"
+   ]
+  },
+  {
+   "title": "Mulunge",
+   "artist": "Rebo ft. Transco Leopard",
+   "apple": "6840584992",
+   "out": "2026-12-04",
+   "points": 95,
+   "where": [
+    "cd"
+   ]
+  },
+  {
+   "title": "Makofi",
+   "artist": "Dulla Makabila, S2Kizzy & Meja Kunta ft. Man Fongo",
+   "apple": "6836076358",
+   "out": "2026-12-04",
+   "points": 75,
+   "where": [
+    "tz"
+   ]
+  },
+  {
+   "title": "Nampenda",
+   "artist": "Marioo & S2Kizzy",
+   "apple": "6836365022",
+   "out": "2026-12-04",
+   "points": 73,
+   "where": [
+    "tz"
+   ]
+  },
+  {
+   "title": "Usinywe",
+   "artist": "Jux & S2Kizzy",
+   "apple": "6836075083",
+   "out": "2026-12-04",
+   "points": 45,
+   "where": [
+    "tz"
+   ]
+  },
+  {
+   "title": "Kaba Kadde",
+   "artist": "Jose Chameleone ft. JeffKiwa",
+   "apple": "6841924186",
+   "out": "2026-12-03",
+   "points": 41,
+   "where": [
+    "ug"
+   ]
+  },
+  {
+   "title": "Niachie Mimi",
+   "artist": "Lava Lava, S2Kizzy & Mfana Kah Gogo ft. Chino Kidd & Deestar ZA",
+   "apple": "6836076035",
+   "out": "2026-12-04",
+   "points": 23,
+   "where": [
+    "tz"
+   ]
+  },
+  {
+   "title": "GOOD ENOUGH",
+   "artist": "KAPEKE",
+   "apple": "6834384987",
+   "out": "2026-11-11",
+   "points": 19,
+   "where": [
+    "ug"
+   ]
+  }
+ ]
+}
