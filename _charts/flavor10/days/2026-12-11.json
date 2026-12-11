@@ -1,0 +1,115 @@
+{
+ "date": "2026-12-11",
+ "label": "11 DEC 2026",
+ "kind": "fresh",
+ "name": "Fresh",
+ "line": "Out this week and already climbing charts across Africa.",
+ "window": 7,
+ "sources": "Apple Music most played: Kenya, Nigeria, Ghana, Côte d'Ivoire, Senegal, South Africa, Zambia, Zimbabwe, Botswana, Tanzania, Uganda, Rwanda, DR Congo",
+ "songs": [
+  {
+   "title": "Hello",
+   "artist": "No Limit, Burna Boy, Tiakola & Skread",
+   "apple": "6845760177",
+   "out": "2026-12-10",
+   "points": 294,
+   "where": [
+    "ng",
+    "ci",
+    "sn",
+    "rw",
+    "cd"
+   ]
+  },
+  {
+   "title": "Musoro Unotema",
+   "artist": "Holy Ten",
+   "apple": "6844402648",
+   "out": "2026-12-09",
+   "points": 98,
+   "where": [
+    "zw"
+   ]
+  },
+  {
+   "title": "CHOP LIFE",
+   "artist": "Kweku Smoke, Olivetheboy & Blaqbonez",
+   "apple": "6844031311",
+   "out": "2026-12-11",
+   "points": 95,
+   "where": [
+    "gh"
+   ]
+  },
+  {
+   "title": "Satisfy",
+   "artist": "Njerae & Nyashinski",
+   "apple": "6839158963",
+   "out": "2026-12-04",
+   "points": 91,
+   "where": [
+    "ke"
+   ]
+  },
+  {
+   "title": "Hapo",
+   "artist": "D Voice ft. Marioo",
+   "apple": "6840534426",
+   "out": "2026-12-05",
+   "points": 91,
+   "where": [
+    "tz"
+   ]
+  },
+  {
+   "title": "swagged out",
+   "artist": "FOLA & Olamide",
+   "apple": "6844559758",
+   "out": "2026-12-10",
+   "points": 86,
+   "where": [
+    "ng"
+   ]
+  },
+  {
+   "title": "Kamdomo",
+   "artist": "D Voice ft. Zuchu",
+   "apple": "6840534413",
+   "out": "2026-12-05",
+   "points": 82,
+   "where": [
+    "tz"
+   ]
+  },
+  {
+   "title": "Diaral Ngama",
+   "artist": "Wally B. Seck",
+   "apple": "6840069874",
+   "out": "2026-12-04",
+   "points": 81,
+   "where": [
+    "sn"
+   ]
+  },
+  {
+   "title": "Cache-cache",
+   "artist": "Wally B. Seck ft. Aïcha Kone",
+   "apple": "6841939741",
+   "out": "2026-12-07",
+   "points": 79,
+   "where": [
+    "sn"
+   ]
+  },
+  {
+   "title": "MANYA",
+   "artist": "scottyolorin, WAVE$TAR & DaveTheOracle",
+   "apple": "6844372441",
+   "out": "2026-12-11",
+   "points": 58,
+   "where": [
+    "ng"
+   ]
+  }
+ ]
+}
