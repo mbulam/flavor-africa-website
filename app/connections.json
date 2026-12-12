@@ -224,6 +224,62 @@
         {"t": "Colonial powers in Africa", "w": ["BRITAIN", "FRANCE", "PORTUGAL", "BELGIUM"], "x": "Germany, Italy and Spain had colonies too."},
         {"t": "Leaders' honorific names", "w": ["MWALIMU", "OSAGYEFO", "MZEE", "MADIBA"], "x": "Nyerere, Nkrumah, Kenyatta and Mandela."}
       ]
+    },
+    "2026-12-14": {
+      "groups": [
+        {"t": "DJ kit", "w": ["DECKS", "MIXER", "HEADPHONES", "CROSSFADER"], "x": "The crossfader slides you from one song into the next."},
+        {"t": "Kenyan women singers", "w": ["NADIA MUKAMI", "NIKITA KERING", "SANAIPEI TANDE", "AVRIL"], "x": "Nikita Kering was in the room at the Latin Grammys in Las Vegas this year."},
+        {"t": "Music styles from across Africa", "w": ["GQOM", "KUDURO", "MBALAX", "COUPE-DECALE"], "x": "South Africa, Angola, Senegal and Côte d'Ivoire."},
+        {"t": "___ BOY", "w": ["BURNA", "FIRE", "STAR", "PLAY"], "x": "Burna Boy, Fireboy DML, Wizkid the Starboy, and a regular playboy."}
+      ]
+    },
+    "2026-12-15": {
+      "groups": [
+        {"t": "Film crew jobs", "w": ["DIRECTOR", "EDITOR", "GAFFER", "GRIP"], "x": "The gaffer runs the lights. The grip handles the camera rigs."},
+        {"t": "Art studio and gallery", "w": ["CANVAS", "EASEL", "FRAME", "PLINTH"], "x": "A plinth is the stand a sculpture sits on."},
+        {"t": "Chinua Achebe novels", "w": ["ARROW OF GOD", "NO LONGER AT EASE", "A MAN OF THE PEOPLE", "ANTHILLS OF THE SAVANNAH"], "x": "Things Fall Apart came first, in 1958."},
+        {"t": "___ CUT", "w": ["FINAL", "JUMP", "ROUGH", "PAPER"], "x": "Final cut, jump cut, rough cut. And a paper cut, which is just painful."}
+      ]
+    },
+    "2026-12-16": {
+      "groups": [
+        {"t": "Money words", "w": ["PROFIT", "REVENUE", "MARGIN", "DIVIDEND"], "x": "Revenue is what comes in. Profit is what's left."},
+        {"t": "African stock exchanges", "w": ["NSE", "JSE", "NGX", "BRVM"], "x": "Nairobi, Johannesburg, Nigeria, and the BRVM in Abidjan, shared by eight West African countries."},
+        {"t": "Nigerian banks", "w": ["GTBANK", "ZENITH", "ACCESS", "FIRST BANK"], "x": "First Bank is the oldest of them, going back to 1894."},
+        {"t": "Startup animals", "w": ["UNICORN", "DECACORN", "CAMEL", "ZEBRA"], "x": "A unicorn is valued at $1 billion or more, a decacorn at $10 billion or more. Camels are built to survive tough times."}
+      ]
+    },
+    "2026-12-17": {
+      "groups": [
+        {"t": "On a map", "w": ["COMPASS", "LEGEND", "SCALE", "KEY"], "x": "The key and the legend explain the symbols."},
+        {"t": "The equator runs through them", "w": ["GABON", "SOMALIA", "UGANDA", "CONGO"], "x": "Kenya too, it runs right through Nanyuki."},
+        {"t": "African deserts", "w": ["SAHARA", "KALAHARI", "NAMIB", "CHALBI"], "x": "The Chalbi is in Marsabit County."},
+        {"t": "Named after their capital", "w": ["TUNISIA", "ALGERIA", "DJIBOUTI", "GUINEA-BISSAU"], "x": "Tunis, Algiers, Djibouti City and Bissau."}
+      ]
+    },
+    "2026-12-18": {
+      "groups": [
+        {"t": "Award night", "w": ["RED CARPET", "ENVELOPE", "SPEECH", "STATUETTE"], "x": "And the winner is…"},
+        {"t": "Best Picture Oscar winners", "w": ["TITANIC", "GLADIATOR", "MOONLIGHT", "PARASITE"], "x": "Parasite was the first Best Picture winner not in English."},
+        {"t": "Awards named after people", "w": ["NOBEL", "PULITZER", "TONY", "CAINE"], "x": "Alfred Nobel, Joseph Pulitzer, Antoinette Perry and Sir Michael Caine, the Booker chairman, not the actor."},
+        {"t": "Famous sports trophies", "w": ["CLARET JUG", "THE ASHES", "GREEN JACKET", "AMERICA'S CUP"], "x": "The Open, England v Australia at cricket, the Masters, and sailing's oldest prize, named after the yacht America."}
+      ]
+    },
+    "2026-12-19": {
+      "groups": [
+        {"t": "On a football pitch", "w": ["CORNER FLAG", "CROSSBAR", "PENALTY SPOT", "CENTRE CIRCLE"], "x": "All there before a ball is kicked."},
+        {"t": "Ethiopian running greats", "w": ["BEKELE", "DIBABA", "DEFAR", "BIKILA"], "x": "Kenenisa Bekele, Tirunesh Dibaba, Meseret Defar and Abebe Bikila."},
+        {"t": "Boxing moves", "w": ["JAB", "HOOK", "UPPERCUT", "CLINCH"], "x": "The clinch is when you hold on to buy time."},
+        {"t": "Tennis terms", "w": ["LOVE", "DEUCE", "ACE", "LET"], "x": "Love means zero, and nobody's quite sure why."}
+      ]
+    },
+    "2026-12-20": {
+      "groups": [
+        {"t": "On Kenya's flag", "w": ["BLACK", "RED", "GREEN", "WHITE"], "x": "For the people, the blood shed for freedom, the land, and peace."},
+        {"t": "From ancient Egypt", "w": ["PAPYRUS", "SPHINX", "MUMMY", "OBELISK"], "x": "Papyrus was ancient Egypt's paper."},
+        {"t": "Kenyan first ladies", "w": ["NGINA", "LUCY", "MARGARET", "RACHEL"], "x": "Mama Ngina Kenyatta, Lucy Kibaki, Margaret Kenyatta and Rachel Ruto."},
+        {"t": "Kenyatta ___", "w": ["AVENUE", "UNIVERSITY", "MARKET", "HOSPITAL"], "x": "Kenyatta National Hospital is the biggest referral hospital in the country."}
+      ]
     }
   }
 }

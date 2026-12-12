@@ -3294,6 +3294,829 @@
           "x": "He was captured in January 1954, wounded in the neck."
         }
       ]
+    },
+    "2026-12-14": {
+      "theme": "Music",
+      "img": "img/dn-wizkid.jpg",
+      "qs": [
+        {
+          "q": "Wizkid and Rema's first official song together is called\u2026",
+          "a": [
+            "Feel Alright",
+            "Calm Down Again",
+            "Lagos Love",
+            "Ozeba"
+          ],
+          "c": 0,
+          "x": "It's the lead track on Rema's E-Mortal Boy EP, out in November. Wizkid was booked to headline Detty Dezemba at Laureate Gardens on Jamhuri Day.",
+          "s": "nairobi-december-2026-international-acts"
+        },
+        {
+          "q": "Jack White plays his first ever East Africa show in Nairobi this Friday. Which band made his name?",
+          "a": [
+            "The Black Keys",
+            "The White Stripes",
+            "The Strokes",
+            "Kings of Leon"
+          ],
+          "c": 1,
+          "x": "It's at Masshouse inside Ngong Racecourse, a room that holds about 2,000 people.",
+          "s": "nairobi-december-2026-international-acts"
+        },
+        {
+          "q": "2face Idibia's \"African Queen\" came out in which year?",
+          "a": [
+            "1999",
+            "2004",
+            "2010",
+            "2014"
+          ],
+          "c": 1,
+          "x": "It was on his first solo album, Face 2 Face, and it's still a wedding favourite all over the continent."
+        },
+        {
+          "q": "Brenda Fassie broke through in 1983 with which song?",
+          "a": [
+            "Vulindlela",
+            "Too Late for Mama",
+            "Weekend Special",
+            "Black President"
+          ],
+          "c": 2,
+          "x": "She was only 18. Vulindlela came much later, in the late 90s."
+        },
+        {
+          "q": "Before he went solo, Nyashinski was one third of which group?",
+          "a": [
+            "Kleptomaniax",
+            "Ukoo Flani",
+            "Camp Mulla",
+            "Necessary Noize"
+          ],
+          "c": 0,
+          "x": "He was in it with Roba and Collo. He went quiet for years in the US and came back in 2016."
+        },
+        {
+          "q": "Salif Keita, called the Golden Voice of Africa, is from which country?",
+          "a": [
+            "Senegal",
+            "Guinea",
+            "Niger",
+            "Mali"
+          ],
+          "c": 3,
+          "x": "He was born with albinism and traces his family back to Sundiata Keita, who founded the Mali Empire."
+        },
+        {
+          "q": "Ces\u00e1ria \u00c9vora, the barefoot diva of morna, was from which country?",
+          "a": [
+            "Cabo Verde",
+            "Angola",
+            "Mozambique",
+            "S\u00e3o Tom\u00e9 and Pr\u00edncipe"
+          ],
+          "c": 0,
+          "x": "She won a Grammy in 2004 for the album Voz d'Amor."
+        },
+        {
+          "q": "Eric Wainaina's \"Nchi ya Kitu Kidogo\" is a song about\u2026",
+          "a": [
+            "Love",
+            "Drought",
+            "Corruption",
+            "Football"
+          ],
+          "c": 2,
+          "x": "Kitu kidogo, a little something, is how Kenyans ask for a bribe."
+        },
+        {
+          "q": "Ayub Ogada's \"Kothbiro\" was used in which film set in Kenya?",
+          "a": [
+            "Out of Africa",
+            "The Constant Gardener",
+            "The Last King of Scotland",
+            "Hotel Rwanda"
+          ],
+          "c": 1,
+          "x": "Ogada played the nyatiti, the Luo lyre. Kothbiro means rain is coming."
+        },
+        {
+          "q": "Magic System, the group behind \"Premier Gaou\", is from which country?",
+          "a": [
+            "C\u00f4te d'Ivoire",
+            "Cameroon",
+            "Ghana",
+            "Togo"
+          ],
+          "c": 0,
+          "x": "Their sound is zouglou, which came out of Abidjan's student scene."
+        }
+      ]
+    },
+    "2026-12-15": {
+      "theme": "Art & Film",
+      "img": "img/wr-cca-odyssey-cast.jpg",
+      "qs": [
+        {
+          "q": "Sophie Okonedo, up for a Critics Choice award this year, was Oscar-nominated for playing Tatiana Rusesabagina in\u2026",
+          "a": [
+            "The Constant Gardener",
+            "Blood Diamond",
+            "Hotel Rwanda",
+            "Invictus"
+          ],
+          "c": 2,
+          "x": "Her father, Henry, was Nigerian. Her new nomination is for Mouse.",
+          "s": "critics-choice-awards-2027-nominations"
+        },
+        {
+          "q": "\"Who Killed Captain Alex?\" put which country's do-it-yourself action films on the map?",
+          "a": [
+            "Uganda",
+            "Ghana",
+            "Tanzania",
+            "Zambia"
+          ],
+          "c": 0,
+          "x": "Isaac Nabwana made it in Wakaliga, a slum in Kampala, for under $200. Hence the name Wakaliwood."
+        },
+        {
+          "q": "Beyonc\u00e9 sampled Chimamanda Ngozi Adichie's talk \"We Should All Be Feminists\" on which song?",
+          "a": [
+            "Formation",
+            "***Flawless",
+            "Run the World (Girls)",
+            "Brown Skin Girl"
+          ],
+          "c": 1,
+          "x": "The talk was a TEDx talk, and it later became a short book."
+        },
+        {
+          "q": "\"The River and the Source\", a Kenyan set book for years, was written by\u2026",
+          "a": [
+            "Grace Ogot",
+            "Marjorie Oludhe Macgoye",
+            "Margaret Ogola",
+            "Rebeka Njau"
+          ],
+          "c": 2,
+          "x": "It came out in 1994 and follows several generations of women in one family, starting with Akoko."
+        },
+        {
+          "q": "Who directed the Nollywood crime saga \"King of Boys\"?",
+          "a": [
+            "Kemi Adetiba",
+            "Funke Akindele",
+            "Kunle Afolayan",
+            "Genevieve Nnaji"
+          ],
+          "c": 0,
+          "x": "Sola Sobowale plays Eniola Salami, a businesswoman who wants political power."
+        },
+        {
+          "q": "Mo Abudu, often called Africa's Oprah, founded which media company?",
+          "a": [
+            "Showmax",
+            "EbonyLife",
+            "Multichoice",
+            "Trace"
+          ],
+          "c": 1,
+          "x": "EbonyLife has signed deals with Netflix, Sony and AMC."
+        },
+        {
+          "q": "Ben Enwonwu's portrait nicknamed the \"African Mona Lisa\" is called\u2026",
+          "a": [
+            "Tutu",
+            "Anyanwu",
+            "Sango",
+            "Negritude"
+          ],
+          "c": 0,
+          "x": "It's a 1974 painting of an Ife princess. A version turned up in a London flat and sold at Bonhams in 2018 for \u00a31.2 million."
+        },
+        {
+          "q": "Daniel Kaluuya, whose parents are Ugandan, won his Oscar for\u2026",
+          "a": [
+            "Get Out",
+            "Black Panther",
+            "Nope",
+            "Judas and the Black Messiah"
+          ],
+          "c": 3,
+          "x": "He played Fred Hampton, the Black Panther Party leader in Chicago."
+        },
+        {
+          "q": "In \"Black Panther\", Wakandans speak which real South African language?",
+          "a": [
+            "Zulu",
+            "Xhosa",
+            "Sotho",
+            "Tswana"
+          ],
+          "c": 1,
+          "x": "John Kani, who plays T'Chaka, speaks it himself and suggested it."
+        },
+        {
+          "q": "Meja Mwangi wrote which Nairobi novel about a construction worker?",
+          "a": [
+            "Going Down River Road",
+            "The Big Chiefs",
+            "Kill Me Quick",
+            "Carcase for Hounds"
+          ],
+          "c": 0,
+          "x": "It came out in 1976. Kill Me Quick, The Big Chiefs and Carcase for Hounds are by him too, so the clue is in the building site."
+        }
+      ]
+    },
+    "2026-12-16": {
+      "theme": "African Business",
+      "img": "img/aj-dazn.jpg",
+      "qs": [
+        {
+          "q": "Anthony Joshua's 2022 deal with DAZN didn't just move his fights. It also made him\u2026",
+          "a": [
+            "A shareholder in DAZN",
+            "Sky Sports' boxing pundit",
+            "A Netflix board member",
+            "Chairman of Matchroom"
+          ],
+          "c": 0,
+          "x": "He left Sky Sports for it, after showing his fights there his whole pro career. The deal made him an ambassador and adviser too.",
+          "s": "anthony-joshua-business-empire"
+        },
+        {
+          "q": "In 2023, Anthony Joshua joined an investor group in which Formula 1 team?",
+          "a": [
+            "Williams",
+            "McLaren",
+            "Alpine",
+            "Haas"
+          ],
+          "c": 2,
+          "x": "Otro Capital brought him in alongside Patrick Mahomes and Rory McIlroy.",
+          "s": "anthony-joshua-business-empire"
+        },
+        {
+          "q": "Tony Elumelu chaired which pan-African bank until August 2026?",
+          "a": [
+            "Ecobank",
+            "United Bank for Africa",
+            "Standard Bank",
+            "Equity Bank"
+          ],
+          "c": 1,
+          "x": "He stepped down after 12 years, the most the rules allow. His foundation gives $5,000 seed grants to young African entrepreneurs."
+        },
+        {
+          "q": "Equity Bank started out in 1984 as a\u2026",
+          "a": [
+            "Building society",
+            "Savings club for teachers",
+            "Mobile money app",
+            "Coffee cooperative"
+          ],
+          "c": 0,
+          "x": "It became a full commercial bank in 2004, the same year James Mwangi took over as CEO."
+        },
+        {
+          "q": "Which company runs Africa's biggest supermarket chain?",
+          "a": [
+            "Pick n Pay",
+            "Shoprite",
+            "Carrefour",
+            "Naivas"
+          ],
+          "c": 1,
+          "x": "The modern group dates to 1979, when it was bought as an eight-store grocer in the Western Cape."
+        },
+        {
+          "q": "South Africa's Naspers made its fortune with an early bet on which Chinese company?",
+          "a": [
+            "Alibaba",
+            "Huawei",
+            "Tencent",
+            "Xiaomi"
+          ],
+          "c": 2,
+          "x": "It bought into Tencent in 2001, back when Tencent was a small start-up."
+        },
+        {
+          "q": "Patrice Motsepe, now CAF president, made his fortune in\u2026",
+          "a": [
+            "Mining",
+            "Banking",
+            "Telecoms",
+            "Breweries"
+          ],
+          "c": 0,
+          "x": "He founded African Rainbow Minerals. He owns Mamelodi Sundowns too."
+        },
+        {
+          "q": "In 2021, a group led by Safaricom won the first private telecoms licence in which country?",
+          "a": [
+            "Somalia",
+            "Ethiopia",
+            "Eritrea",
+            "South Sudan"
+          ],
+          "c": 1,
+          "x": "Safaricom Ethiopia switched on its first services in 2022."
+        },
+        {
+          "q": "Which Nigerian fintech, started in 2015 as TeamApt, became a unicorn in 2024?",
+          "a": [
+            "Moniepoint",
+            "Paystack",
+            "Kuda",
+            "Opay"
+          ],
+          "c": 0,
+          "x": "It got there with a round led by Development Partners International, with Google's Africa fund also in."
+        },
+        {
+          "q": "The Daily Nation was started by\u2026",
+          "a": [
+            "Jomo Kenyatta",
+            "The Aga Khan",
+            "Lonrho",
+            "The Kenyatta family"
+          ],
+          "c": 1,
+          "x": "He bought Taifa, a Swahili paper, in 1959 and launched the Daily Nation the next year."
+        }
+      ]
+    },
+    "2026-12-17": {
+      "theme": "Countries",
+      "img": "img/nw-kls.jpg",
+      "qs": [
+        {
+          "q": "Mount Elgon sits on Kenya's border with which country?",
+          "a": [
+            "Uganda",
+            "Tanzania",
+            "Ethiopia",
+            "South Sudan"
+          ],
+          "c": 0,
+          "x": "It's an old volcano, and its highest peak, Wagagai, is on the Ugandan side."
+        },
+        {
+          "q": "Thieboudienne, rice cooked with fish and tomato, is the national dish of\u2026",
+          "a": [
+            "Ghana",
+            "Senegal",
+            "Morocco",
+            "Ethiopia"
+          ],
+          "c": 1,
+          "x": "UNESCO added it to its intangible heritage list in 2021."
+        },
+        {
+          "q": "Which country's currency is the pula?",
+          "a": [
+            "Zambia",
+            "Malawi",
+            "Botswana",
+            "Lesotho"
+          ],
+          "c": 2,
+          "x": "Pula means rain in Setswana, which tells you how much rain matters there."
+        },
+        {
+          "q": "Asmara is the capital of\u2026",
+          "a": [
+            "Djibouti",
+            "Somalia",
+            "Sudan",
+            "Eritrea"
+          ],
+          "c": 3,
+          "x": "Its 1930s modernist buildings made it a UNESCO World Heritage Site in 2017."
+        },
+        {
+          "q": "The White Nile and the Blue Nile meet in which city?",
+          "a": [
+            "Cairo",
+            "Khartoum",
+            "Juba",
+            "Jinja"
+          ],
+          "c": 1,
+          "x": "From there it's just the Nile, all the way to the Mediterranean."
+        },
+        {
+          "q": "What's Kenya's smallest county by area?",
+          "a": [
+            "Nairobi",
+            "Vihiga",
+            "Mombasa",
+            "Kisumu"
+          ],
+          "c": 2,
+          "x": "It covers only a little over 200 km\u00b2."
+        },
+        {
+          "q": "Which country calls itself \"The Warm Heart of Africa\"?",
+          "a": [
+            "Malawi",
+            "Rwanda",
+            "Zambia",
+            "Gambia"
+          ],
+          "c": 0,
+          "x": "The nickname is about how welcoming people are."
+        },
+        {
+          "q": "The name Tanzania joins Tanganyika with\u2026",
+          "a": [
+            "Zambia",
+            "Zanzibar",
+            "Nyasaland",
+            "Pemba"
+          ],
+          "c": 1,
+          "x": "The two united in April 1964."
+        },
+        {
+          "q": "What's Kenya's longest river?",
+          "a": [
+            "Athi",
+            "Tana",
+            "Ewaso Ng'iro",
+            "Nzoia"
+          ],
+          "c": 1,
+          "x": "It rises in the Aberdares and reaches the Indian Ocean in Tana River County."
+        },
+        {
+          "q": "Libreville and Freetown both mean \"free town\". Libreville is the capital of\u2026",
+          "a": [
+            "Sierra Leone",
+            "Liberia",
+            "Gabon",
+            "Guinea"
+          ],
+          "c": 2,
+          "x": "It got its name in 1849, when people freed from a slave ship were settled there. Freetown is Sierra Leone's capital."
+        }
+      ]
+    },
+    "2026-12-18": {
+      "theme": "Awards",
+      "img": "img/wr-miss-universe-2026.jpg",
+      "qs": [
+        {
+          "q": "The Odyssey's 19 Critics Choice nominations broke the record held by which film?",
+          "a": [
+            "Oppenheimer",
+            "Barbie",
+            "La La Land",
+            "Everything Everywhere All at Once"
+          ],
+          "c": 1,
+          "x": "Barbie had 18 for the 2024 show. The winners are named on 3 January.",
+          "s": "critics-choice-awards-2027-nominations"
+        },
+        {
+          "q": "Ato Essandoh, born in New York state to Ghanaian parents, is up for a Critics Choice award for which series?",
+          "a": [
+            "The Diplomat",
+            "The Pitt",
+            "Severance",
+            "Slow Horses"
+          ],
+          "c": 0,
+          "x": "He's nominated for Best Supporting Actor in a Drama Series.",
+          "s": "critics-choice-awards-2027-nominations"
+        },
+        {
+          "q": "Which African country's contestant went furthest at Miss Universe 2026, reaching the Top 12?",
+          "a": [
+            "Nigeria",
+            "DR Congo",
+            "South Africa",
+            "Kenya"
+          ],
+          "c": 1,
+          "x": "Jessi Kalambayi, 28, born in Kinshasa. Puerto Rico's Jennifer Barreto won the crown.",
+          "s": "miss-universe-2026-jennifer-barreto"
+        },
+        {
+          "q": "Damon Galgut won the Booker Prize in 2021 with\u2026",
+          "a": [
+            "The Good Doctor",
+            "In a Strange Room",
+            "The Promise",
+            "Arctic Summer"
+          ],
+          "c": 2,
+          "x": "He'd been shortlisted twice before, for The Good Doctor and In a Strange Room."
+        },
+        {
+          "q": "In 2021, Mohamed Mbougar Sarr won France's Prix Goncourt. Where is he from?",
+          "a": [
+            "Senegal",
+            "Cameroon",
+            "Mali",
+            "C\u00f4te d'Ivoire"
+          ],
+          "c": 0,
+          "x": "He was 31, and the first writer from sub-Saharan Africa to win it."
+        },
+        {
+          "q": "Desmond Tutu won the Nobel Peace Prize in which year?",
+          "a": [
+            "1976",
+            "1984",
+            "1990",
+            "1994"
+          ],
+          "c": 1,
+          "x": "He was the second South African to win it, after Albert Luthuli in 1960."
+        },
+        {
+          "q": "Which South African choir has won three Grammys?",
+          "a": [
+            "Soweto Gospel Choir",
+            "Joyous Celebration",
+            "Ndlovu Youth Choir",
+            "Drakensberg Boys Choir"
+          ],
+          "c": 0,
+          "x": "Two came back to back, in 2007 and 2008, and the third in 2019."
+        },
+        {
+          "q": "In 2015, Eddy Kenzo became the first Ugandan to win a BET award. Which song took him there?",
+          "a": [
+            "Sitya Loss",
+            "Nana",
+            "Mbilo Mbilo",
+            "Malaika"
+          ],
+          "c": 0,
+          "x": "He won Viewers' Choice Best New International Artist, after a video of kids dancing to it went viral."
+        },
+        {
+          "q": "Mati Diop's \"Dahomey\", which won the Golden Bear in Berlin in 2024, follows what?",
+          "a": [
+            "A royal wedding",
+            "Treasures returned from France to Benin",
+            "A football team",
+            "A presidential election"
+          ],
+          "c": 1,
+          "x": "France sent 26 royal treasures back to Benin in 2021, and the film follows them home."
+        },
+        {
+          "q": "Ang\u00e9lique Kidjo won Sweden's Polar Music Prize in which year?",
+          "a": [
+            "2009",
+            "2015",
+            "2023",
+            "2026"
+          ],
+          "c": 2,
+          "x": "She shared the year's prize with Island Records founder Chris Blackwell and Estonian composer Arvo P\u00e4rt."
+        }
+      ]
+    },
+    "2026-12-19": {
+      "theme": "Sport",
+      "img": "img/sp-fifa-infantino.jpg",
+      "qs": [
+        {
+          "q": "Who's the French federation president standing against Gianni Infantino for FIFA president in March?",
+          "a": [
+            "Didier Deschamps",
+            "Philippe Diallo",
+            "Zinedine Zidane",
+            "No\u00ebl Le Gra\u00ebt"
+          ],
+          "c": 1,
+          "x": "Japan's Kohzo Tashima is the other challenger. The vote is in Rabat on 18 March.",
+          "s": "fifa-presidential-race-2027"
+        },
+        {
+          "q": "The last time a sitting FIFA president lost an election was 1974. Who beat him?",
+          "a": [
+            "Sepp Blatter",
+            "Jo\u00e3o Havelange",
+            "Jules Rimet",
+            "Issa Hayatou"
+          ],
+          "c": 1,
+          "x": "The Brazilian beat England's Stanley Rous and stayed in charge for 24 years.",
+          "s": "fifa-presidential-race-2027"
+        },
+        {
+          "q": "Anthony Joshua won Olympic gold at London 2012 in which division?",
+          "a": [
+            "Heavyweight",
+            "Light heavyweight",
+            "Super heavyweight",
+            "Cruiserweight"
+          ],
+          "c": 2,
+          "x": "He turned pro the next year.",
+          "s": "anthony-joshua-business-empire"
+        },
+        {
+          "q": "Kelvin Kiptum ran a marathon world record of 2:00:35 in October 2023. In which city?",
+          "a": [
+            "Berlin",
+            "London",
+            "Valencia",
+            "Chicago"
+          ],
+          "c": 3,
+          "x": "He died in a road crash in Kenya in February 2024, aged 24. Sabastian Sawe broke his record in London in April 2026, running 1:59:30."
+        },
+        {
+          "q": "Who won the Africa Cup of Nations played in early 2024?",
+          "a": [
+            "Nigeria",
+            "C\u00f4te d'Ivoire",
+            "South Africa",
+            "Senegal"
+          ],
+          "c": 1,
+          "x": "The hosts nearly went out in the group and changed coach mid-tournament, then beat Nigeria in the final."
+        },
+        {
+          "q": "Mohamed Salah joined Liverpool in 2017 from which club?",
+          "a": [
+            "Chelsea",
+            "Fiorentina",
+            "Roma",
+            "Basel"
+          ],
+          "c": 2,
+          "x": "He'd been at Chelsea, Fiorentina and Basel before that too."
+        },
+        {
+          "q": "Wayde van Niekerk broke the 400m world record at Rio 2016 running from which lane?",
+          "a": [
+            "Lane 1",
+            "Lane 4",
+            "Lane 6",
+            "Lane 8"
+          ],
+          "c": 3,
+          "x": "He ran 43.03 and couldn't see anyone behind him. Michael Johnson's record had stood since 1999."
+        },
+        {
+          "q": "Azumah Nelson, one of the greatest boxers Africa has produced, is from which country?",
+          "a": [
+            "Nigeria",
+            "Ghana",
+            "Uganda",
+            "Zambia"
+          ],
+          "c": 1,
+          "x": "He held world titles at featherweight and super featherweight."
+        },
+        {
+          "q": "Hicham El Guerrouj's 1500m world record of 3:26.00 was set in which year?",
+          "a": [
+            "1998",
+            "2004",
+            "2008",
+            "2012"
+          ],
+          "c": 0,
+          "x": "He ran it in Rome, and it still stands."
+        },
+        {
+          "q": "Didier Drogba won the Champions League with which club?",
+          "a": [
+            "Marseille",
+            "Galatasaray",
+            "Chelsea",
+            "Arsenal"
+          ],
+          "c": 2,
+          "x": "In the 2012 final in Munich he scored the late equaliser and then the winning penalty."
+        }
+      ]
+    },
+    "2026-12-20": {
+      "theme": "History",
+      "img": "img/fr2-kenya-portrait.jpg",
+      "qs": [
+        {
+          "q": "Mekatilili wa Menza led which community against the British in 1913?",
+          "a": [
+            "The Maasai",
+            "The Giriama",
+            "The Nandi",
+            "The Kamba"
+          ],
+          "c": 1,
+          "x": "She was already an older woman when she rallied people against hut taxes and forced labour, and the British exiled her to Kisii in western Kenya."
+        },
+        {
+          "q": "The Nok culture, famous for its terracotta heads, was in present-day\u2026",
+          "a": [
+            "Ghana",
+            "Mali",
+            "Nigeria",
+            "Cameroon"
+          ],
+          "c": 2,
+          "x": "Some of the figures are well over 2,000 years old."
+        },
+        {
+          "q": "In 2005, which country finally returned the Obelisk of Axum to Ethiopia?",
+          "a": [
+            "Britain",
+            "France",
+            "Italy",
+            "Germany"
+          ],
+          "c": 2,
+          "x": "Mussolini's troops took it to Rome in 1937."
+        },
+        {
+          "q": "Kwame Nkrumah was overthrown in 1966 while he was abroad. Where was he?",
+          "a": [
+            "London",
+            "Beijing",
+            "Moscow",
+            "Cairo"
+          ],
+          "c": 1,
+          "x": "He was on his way to Hanoi. He never went back to Ghana and died in 1972."
+        },
+        {
+          "q": "Which governor declared Kenya's state of emergency in October 1952?",
+          "a": [
+            "Sir Evelyn Baring",
+            "Sir Philip Mitchell",
+            "Malcolm MacDonald",
+            "Sir Patrick Renison"
+          ],
+          "c": 0,
+          "x": "It was 20 October 1952. Kenyatta and other leaders were rounded up that night."
+        },
+        {
+          "q": "In 1972, how long did Idi Amin give Uganda's Asians to leave the country?",
+          "a": [
+            "7 days",
+            "30 days",
+            "90 days",
+            "One year"
+          ],
+          "c": 2,
+          "x": "Tens of thousands left, many of them for Britain."
+        },
+        {
+          "q": "At Isandlwana in 1879, the Zulu army defeated\u2026",
+          "a": [
+            "The British",
+            "The Boers",
+            "The Portuguese",
+            "The Germans"
+          ],
+          "c": 0,
+          "x": "Hours later, a small British garrison fought off a Zulu attack at Rorke's Drift that went on into the next morning."
+        },
+        {
+          "q": "Mbanza Kongo, capital of the old Kingdom of Kongo, is in which country today?",
+          "a": [
+            "DR Congo",
+            "Republic of Congo",
+            "Angola",
+            "Gabon"
+          ],
+          "c": 2,
+          "x": "UNESCO made it a World Heritage Site in 2017."
+        },
+        {
+          "q": "Kenya's first multiparty election after the 1991 change was held in\u2026",
+          "a": [
+            "1992",
+            "1997",
+            "2002",
+            "1988"
+          ],
+          "c": 0,
+          "x": "Moi won it, with the opposition split between several candidates."
+        },
+        {
+          "q": "The ruins of Gedi, an old Swahili town in the forest, are near which Kenyan town?",
+          "a": [
+            "Lamu",
+            "Malindi",
+            "Voi",
+            "Kisumu"
+          ],
+          "c": 1,
+          "x": "It was abandoned around the early 1600s."
+        }
+      ]
     }
   }
 }
