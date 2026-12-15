@@ -1,0 +1,116 @@
+{
+ "date": "2026-12-16",
+ "label": "16 DEC 2026",
+ "kind": "south",
+ "name": "South",
+ "line": "The biggest new songs in South Africa, Zambia, Zimbabwe and Botswana, all out in the last month.",
+ "window": 30,
+ "sources": "Apple Music most played: South Africa, Zambia, Zimbabwe, Botswana",
+ "songs": [
+  {
+   "title": "Mama",
+   "artist": "Babalwa M, Mthunzi, Nia Pearl & Stixx",
+   "apple": "6844235078",
+   "out": "2026-12-11",
+   "points": 174,
+   "where": [
+    "za",
+    "bw"
+   ]
+  },
+  {
+   "title": "Zion",
+   "artist": "Sun-El Musician, Thatohatsi & Thakzin",
+   "apple": "6837309644",
+   "out": "2026-12-11",
+   "points": 146,
+   "where": [
+    "za",
+    "bw"
+   ]
+  },
+  {
+   "title": "uMongameli",
+   "artist": "Babalwa M",
+   "apple": "6844235524",
+   "out": "2026-12-11",
+   "points": 136,
+   "where": [
+    "za",
+    "bw"
+   ]
+  },
+  {
+   "title": "Chainama (Remix)",
+   "artist": "Jay Trigga, ARI & Yo Maps",
+   "apple": "6845804502",
+   "out": "2026-12-11",
+   "points": 97,
+   "where": [
+    "zm"
+   ]
+  },
+  {
+   "title": "Standing On His Word",
+   "artist": "Sun-El Musician, Msaki & LIVIN SZ ft. Kenza",
+   "apple": "6837309638",
+   "out": "2026-12-11",
+   "points": 88,
+   "where": [
+    "bw"
+   ]
+  },
+  {
+   "title": "Woke (Umjolo)",
+   "artist": "Thatohatsi, Sjava & ShaunMusiq ft. Mo-T",
+   "apple": "6830136608",
+   "out": "2026-11-20",
+   "points": 84,
+   "where": [
+    "za",
+    "bw"
+   ]
+  },
+  {
+   "title": "Mathata",
+   "artist": "Azraq IV, Jauza814 & Djy Kp ft. MfanaTouchLine & MajorIcey",
+   "apple": "6841733675",
+   "out": "2026-12-11",
+   "points": 84,
+   "where": [
+    "bw"
+   ]
+  },
+  {
+   "title": "Siyabonga",
+   "artist": "Thatohatsi, Sjava & ShaunMusiq ft. Dladla Mshunqisi",
+   "apple": "6830136622",
+   "out": "2026-11-20",
+   "points": 83,
+   "where": [
+    "za",
+    "bw"
+   ]
+  },
+  {
+   "title": "Sugar Daddy",
+   "artist": "Mr Eazi",
+   "apple": "6834002191",
+   "out": "2026-12-11",
+   "points": 63,
+   "where": [
+    "zm"
+   ]
+  },
+  {
+   "title": "Bana Baku Gaza",
+   "artist": "Y Celeb ft. Jay Fik",
+   "apple": "6846161141",
+   "out": "2026-12-08",
+   "points": 60,
+   "where": [
+    "zm"
+   ]
+  }
+ ]
+}
