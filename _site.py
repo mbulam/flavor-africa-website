@@ -21,6 +21,7 @@ e = lambda s: html.escape(s, quote=True)
 
 # slug, sections, tag, title, teaser, image, date (YYYY-MM-DD, or YYYY-MM-DDTHH:MM to go live at a set time; Nairobi), image focus
 STORIES = [
+ ("brandy-cape-town-what-fans-deserve", ["features", "music", "live"], "Flavor Feature", "Brandy's Cape Town show has sparked a debate about what fans deserve from international acts", "Fans say they waited hours for about an hour of Brandy, with nothing from Human and new takes on the hits. Pretoria is next.", "bs-brandy-cape-town-live.jpg", "2026-12-15T19:30", "center 15%"),
  ("warren-buffett-will", ["news", "money"], "The Wrap", "Warren Buffett's will is out, and his office staff are in it", "$100 million for his wife, $20 million for each child, and at least $100,000 for every long-serving worker at Berkshire's head office.", "wr-warren-buffett-will.jpg", "2026-12-15T12:50", "center 20%"),
  ("fred-vasseur-resigns-ferrari", ["news", "sport"], "The Wrap", "Ferrari's Fred Vasseur resigns after four years with the team", "He's leaving for personal reasons, and Ferrari's CEO is running the team until a new boss is found.", "wr-fred-vasseur-ferrari.jpg", "2026-12-14T18:15", "center 20%"),
  ("diana-revenge-dress-record-sale", ["news", "fashion"], "The Wrap", "Diana's revenge dress is now the most expensive piece of clothing ever sold at auction", "Sotheby's expected up to $300,000. It sold for $7.2 million in New York on 9 December.", "wr-diana-revenge-dress.jpg", "2026-12-10T15:25", "center 25%"),
