@@ -221,26 +221,31 @@ def newest(items):
     return sorted(items, key=lambda s: s[6], reverse=True)
 
 
+def tc(tag):
+    # "The Wrap" label is hidden on cards (15 Dec 2026); kept in the HTML so the filter chips still work
+    return " tag-wrap" if tag == "The Wrap" else ""
+
+
 def card(s):
     slug, secs, tag, title, teaser, img, date, pos = s
     ed = (' data-ed="%s"' % EDITION[slug]) if slug in EDITION else ""
     return ('<a class="card" href="%s.html" data-pub="%s"%s><div class="ph img left"><img loading="lazy" src="img/%s" alt="" style="object-position:%s">'
-            '<span class="tag">%s</span></div><h3>%s</h3><p>%s</p><span class="meta">%s</span></a>'
-            % (slug, date, ed, img, pos, e(tag), e(title), e(teaser), nice(date)))
+            '<span class="tag%s">%s</span></div><h3>%s</h3><p>%s</p><span class="meta">%s</span></a>'
+            % (slug, date, ed, img, pos, tc(tag), e(tag), e(title), e(teaser), nice(date)))
 
 
 def hc(s):
     slug, secs, tag, title, teaser, img, date, pos = s
     return ('<a class="hc" href="%s.html" data-pub="%s"><div class="hc-img"><img src="img/%s" alt="" loading="lazy" style="object-position:%s"></div>'
-            '<div class="hc-txt"><span class="tag">%s</span><h3>%s</h3><p>%s</p><span class="meta">%s</span></div></a>'
-            % (slug, date, img, pos, e(tag), e(title), e(teaser), nice(date)))
+            '<div class="hc-txt"><span class="tag%s">%s</span><h3>%s</h3><p>%s</p><span class="meta">%s</span></div></a>'
+            % (slug, date, img, pos, tc(tag), e(tag), e(title), e(teaser), nice(date)))
 
 
 def hs(s):
     slug, secs, tag, title, teaser, img, date, pos = s
     return ('<a class="hs" href="%s.html" data-pub="%s"><div class="hs-img"><img loading="lazy" src="img/%s" alt="" style="object-position:%s"></div>'
-            '<div><span class="tag">%s</span><h3>%s</h3><span class="meta">%s</span></div></a>'
-            % (slug, date, img, pos, e(tag), e(title), nice(date)))
+            '<div><span class="tag%s">%s</span><h3>%s</h3><span class="meta">%s</span></div></a>'
+            % (slug, date, img, pos, tc(tag), e(tag), e(title), nice(date)))
 
 
 SCHED = ('<script>(function(){var d=new Date(Date.now()+108e5).toISOString().slice(0,16);'

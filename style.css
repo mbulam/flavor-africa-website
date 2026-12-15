@@ -554,3 +554,6 @@ footer small{grid-column:1/-1;color:var(--mute);font-size:12px;border-top:1px so
 .tk-it span{font-family:var(--body);font-weight:500;font-size:12px;letter-spacing:.02em;text-transform:uppercase;padding:13px 0}
 .tk-it i{width:5px;height:5px;border-radius:50%;background:var(--yellow);margin:0 22px;flex-shrink:0}
 @media (max-width:640px){.tk-it span{font-size:11px;padding:11px 0}.tk-it i{margin:0 16px}}
+
+/* "The Wrap" label hidden on story cards (15 Dec 2026) */
+.tag.tag-wrap{display:none!important}
