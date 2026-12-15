@@ -21,6 +21,7 @@ e = lambda s: html.escape(s, quote=True)
 
 # slug, sections, tag, title, teaser, image, date (YYYY-MM-DD, or YYYY-MM-DDTHH:MM to go live at a set time; Nairobi), image focus
 STORIES = [
+ ("warren-buffett-will", ["news", "money"], "The Wrap", "Warren Buffett's will is out, and his office staff are in it", "$100 million for his wife, $20 million for each child, and at least $100,000 for every long-serving worker at Berkshire's head office.", "wr-warren-buffett-will.jpg", "2026-12-15T12:50", "center 20%"),
  ("fred-vasseur-resigns-ferrari", ["news", "sport"], "The Wrap", "Ferrari's Fred Vasseur resigns after four years with the team", "He's leaving for personal reasons, and Ferrari's CEO is running the team until a new boss is found.", "wr-fred-vasseur-ferrari.jpg", "2026-12-14T18:15", "center 20%"),
  ("diana-revenge-dress-record-sale", ["news", "fashion"], "The Wrap", "Diana's revenge dress is now the most expensive piece of clothing ever sold at auction", "Sotheby's expected up to $300,000. It sold for $7.2 million in New York on 9 December.", "wr-diana-revenge-dress.jpg", "2026-12-10T15:25", "center 25%"),
  ("critics-choice-awards-2027-nominations", ["news", "screen"], "The Wrap", "The Odyssey breaks the Critics Choice record with 19 nominations", "Matt Damon and Anne Hathaway are in, East of Eden and The Diplomat lead TV, and the winners are named on 3 January.", "wr-cca-odyssey-cast.jpg", "2026-12-07T12:40", "center 20%"),
@@ -115,6 +116,7 @@ SECTIONS = {  # slug: (heading on page, empty message)
 }
 # The Wrap edition for each news story (filters News page chips: Local / Continental / Global)
 EDITION = {
+    "warren-buffett-will": "Global",
     "fred-vasseur-resigns-ferrari": "Global",
     "diana-revenge-dress-record-sale": "Global",
     "benni-mccarthy-leaves-harambee-stars": "Local",
