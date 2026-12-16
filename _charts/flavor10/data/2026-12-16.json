@@ -16,21 +16,21 @@
   {
    "title": "Finale",
    "artist": "Bien ft. Alikiba",
-   "points": 39,
+   "points": 37,
    "charts": "PR"
+  },
+  {
+   "title": "Chai ya Saa Kumi",
+   "artist": "Ywaya Tajiri",
+   "points": 37,
+   "charts": "PR",
+   "apple": "6796900642"
   },
   {
    "title": "Kaumbete",
    "artist": "Bien & Coster Ojwang",
    "points": 34,
    "charts": "PR"
-  },
-  {
-   "title": "Chai ya Saa Kumi",
-   "artist": "Ywaya Tajiri",
-   "points": 31,
-   "charts": "PR",
-   "apple": "6796900642"
   },
   {
    "title": "Asali",
@@ -45,14 +45,14 @@
    "charts": "R"
   },
   {
-   "title": "MONEY CONSTANT",
-   "artist": "DJ Maphorisa, DJ Tunez, Wizkid & Mavo",
-   "points": 23,
+   "title": "Forgiveness",
+   "artist": "Asake",
+   "points": 24,
    "charts": "P"
   },
   {
-   "title": "Forgiveness",
-   "artist": "Asake",
+   "title": "MONEY CONSTANT",
+   "artist": "DJ Maphorisa, DJ Tunez, Wizkid & Mavo",
    "points": 22,
    "charts": "P"
   },
