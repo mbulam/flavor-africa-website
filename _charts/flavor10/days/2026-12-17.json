@@ -1,0 +1,103 @@
+{
+ "date": "2026-12-17",
+ "label": "17 DEC 2026",
+ "kind": "east",
+ "name": "East & Central",
+ "line": "The biggest new songs in Tanzania, Uganda, Rwanda and DR Congo, all out in the last month.",
+ "window": 60,
+ "sources": "Apple Music most played: Tanzania, Uganda, Rwanda, DR Congo",
+ "songs": [
+  {
+   "title": "INFERNO",
+   "artist": "Peruzzi, Zlatan & Shoday",
+   "apple": "6826638612",
+   "out": "2026-10-29",
+   "points": 165,
+   "where": [
+    "tz",
+    "ug",
+    "rw"
+   ]
+  },
+  {
+   "title": "EBELE TE",
+   "artist": "Zozo machine king",
+   "apple": "6842957455",
+   "out": "2026-12-11",
+   "points": 79,
+   "where": [
+    "cd"
+   ]
+  },
+  {
+   "title": "Uwakunda",
+   "artist": "Chriss Eazy",
+   "apple": "6842303456",
+   "out": "2026-12-09",
+   "points": 78,
+   "where": [
+    "rw"
+   ]
+  },
+  {
+   "title": "NAA..",
+   "artist": "Zozo machine king",
+   "apple": "6842957453",
+   "out": "2026-12-11",
+   "points": 75,
+   "where": [
+    "cd"
+   ]
+  },
+  {
+   "title": "Sio Kitu",
+   "artist": "Billnass ft. Harmonize",
+   "apple": "6844250925",
+   "out": "2026-12-11",
+   "points": 74,
+   "where": [
+    "tz"
+   ]
+  },
+  {
+   "title": "MOLONGO",
+   "artist": "Moise Mbiye ft. Chœur de Koré",
+   "apple": "6844198984",
+   "out": "2026-12-07",
+   "points": 72,
+   "where": [
+    "cd"
+   ]
+  },
+  {
+   "title": "Madharau",
+   "artist": "D Voice",
+   "apple": "6840534422",
+   "out": "2026-12-05",
+   "points": 42,
+   "where": [
+    "tz"
+   ]
+  },
+  {
+   "title": "I'll Be Okay (Pt. 2)",
+   "artist": "Bien & Muni Long",
+   "apple": "6841126761",
+   "out": "2026-12-11",
+   "points": 33,
+   "where": [
+    "tz"
+   ]
+  },
+  {
+   "title": "Happiness",
+   "artist": "D Voice",
+   "apple": "6840534428",
+   "out": "2026-12-05",
+   "points": 25,
+   "where": [
+    "tz"
+   ]
+  }
+ ]
+}
