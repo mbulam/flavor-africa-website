@@ -1,0 +1,111 @@
+{
+ "date": "2026-12-18",
+ "label": "18 DEC 2026",
+ "kind": "fresh",
+ "name": "Fresh",
+ "line": "Out this week and already climbing charts across Africa.",
+ "window": 7,
+ "sources": "Apple Music most played: Kenya, Nigeria, Ghana, Côte d'Ivoire, Senegal, South Africa, Zambia, Zimbabwe, Botswana, Tanzania, Uganda, Rwanda, DR Congo",
+ "songs": [
+  {
+   "title": "Wiggle",
+   "artist": "Kwesi Arthur, O'Kenneth, reggie & Jay Bahd ft. City Boy & Dusha Billions",
+   "apple": "6843122710",
+   "out": "2026-12-11",
+   "points": 100,
+   "where": [
+    "gh"
+   ]
+  },
+  {
+   "title": "SKELELU",
+   "artist": "Ameka Zrai, Didi B & TRK. ft. Sindika & Team Paiya",
+   "apple": "6837518383",
+   "out": "2026-12-12",
+   "points": 92,
+   "where": [
+    "ci"
+   ]
+  },
+  {
+   "title": "PRESSURE $$$",
+   "artist": "Blaqbonez & JAE5",
+   "apple": "6843786429",
+   "out": "2026-12-11",
+   "points": 87,
+   "where": [
+    "ng"
+   ]
+  },
+  {
+   "title": "Korin",
+   "artist": "Seyi Vibez ft. Burna Boy",
+   "apple": "6841713901",
+   "out": "2026-12-17",
+   "points": 86,
+   "where": [
+    "ng"
+   ]
+  },
+  {
+   "title": "DONI DONI",
+   "artist": "6kohsly & Widgunz",
+   "apple": "6840878465",
+   "out": "2026-12-16",
+   "points": 80,
+   "where": [
+    "ci"
+   ]
+  },
+  {
+   "title": "Aza mi",
+   "artist": "Seyi Vibez ft. Burna Boy",
+   "apple": "6841713904",
+   "out": "2026-12-17",
+   "points": 73,
+   "where": [
+    "ng"
+   ]
+  },
+  {
+   "title": "Inyaniso",
+   "artist": "Sun-El Musician, Msaki, Simmy, Skillz & Drega",
+   "apple": "6837309645",
+   "out": "2026-12-11",
+   "points": 73,
+   "where": [
+    "bw"
+   ]
+  },
+  {
+   "title": "IZO",
+   "artist": "Mbosso, Lava Lava, S2Kizzy & Mfana Kah Gogo ft. Chino Kidd & Deestar ZA",
+   "apple": "6847273549",
+   "out": "2026-12-17",
+   "points": 71,
+   "where": [
+    "tz"
+   ]
+  },
+  {
+   "title": "DND",
+   "artist": "Kwesi Arthur",
+   "apple": "6843122712",
+   "out": "2026-12-11",
+   "points": 67,
+   "where": [
+    "gh"
+   ]
+  },
+  {
+   "title": "Ogogo",
+   "artist": "Sun-El Musician, Simmy, Blaq Seed & Classic Desire",
+   "apple": "6837309639",
+   "out": "2026-12-11",
+   "points": 66,
+   "where": [
+    "bw"
+   ]
+  }
+ ]
+}
