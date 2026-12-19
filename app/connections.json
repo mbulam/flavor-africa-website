@@ -280,6 +280,62 @@
         {"t": "Kenyan first ladies", "w": ["NGINA", "LUCY", "MARGARET", "RACHEL"], "x": "Mama Ngina Kenyatta, Lucy Kibaki, Margaret Kenyatta and Rachel Ruto."},
         {"t": "Kenyatta ___", "w": ["AVENUE", "UNIVERSITY", "MARKET", "HOSPITAL"], "x": "Kenyatta National Hospital is the biggest referral hospital in the country."}
       ]
+    },
+    "2026-12-21": {
+      "groups": [
+        {"t": "Parts of a song", "w": ["VERSE", "CHORUS", "BRIDGE", "HOOK"], "x": "The hook is the bit that gets stuck in your head."},
+        {"t": "Kenyan groups", "w": ["ELANI", "KLEPTOMANIAX", "P-UNIT", "ETHIC"], "x": "Kleptomaniax were Nyashinski, Roba and Collo."},
+        {"t": "Burna Boy albums", "w": ["OUTSIDE", "TWICE AS TALL", "LOVE DAMINI", "I TOLD THEM"], "x": "I Told Them... came out in 2023."},
+        {"t": "___BOX", "w": ["JUKE", "SOAP", "BOOM", "MUSIC"], "x": "Jukebox, soapbox, boombox and music box."}
+      ]
+    },
+    "2026-12-22": {
+      "groups": [
+        {"t": "A painter's kit", "w": ["BRUSH", "PALETTE", "OILS", "ACRYLIC"], "x": "Oils take days to dry. Acrylics dry in minutes."},
+        {"t": "Chimamanda Ngozi Adichie books", "w": ["AMERICANAH", "PURPLE HIBISCUS", "HALF OF A YELLOW SUN", "THE THING AROUND YOUR NECK"], "x": "Purple Hibiscus was her first novel."},
+        {"t": "African fabrics", "w": ["KANGA", "KIKOY", "KENTE", "BOGOLAN"], "x": "Bogolan is Mali's mud cloth, dyed with fermented mud."},
+        {"t": "___SCREEN", "w": ["SILVER", "GREEN", "SPLIT", "SUN"], "x": "Silver screen, green screen, split screen and sunscreen."}
+      ]
+    },
+    "2026-12-23": {
+      "groups": [
+        {"t": "Stock market words", "w": ["BULL", "BEAR", "BROKER", "INDEX"], "x": "A bull market is going up. A bear market is going down."},
+        {"t": "African airlines", "w": ["RWANDAIR", "EGYPTAIR", "AIR TANZANIA", "ROYAL AIR MAROC"], "x": "Royal Air Maroc flies out of Casablanca."},
+        {"t": "Safaricom products", "w": ["FULIZA", "M-SHWARI", "BONGA", "LIPA NA M-PESA"], "x": "Fuliza is the overdraft that lets you send money you don't have yet."},
+        {"t": "___ CAPITAL", "w": ["VENTURE", "SEED", "WORKING", "HUMAN"], "x": "Venture capital, seed capital, working capital and human capital."}
+      ]
+    },
+    "2026-12-24": {
+      "groups": [
+        {"t": "Kenyan national parks", "w": ["TSAVO", "AMBOSELI", "MERU", "ABERDARE"], "x": "Amboseli is the one with the Kilimanjaro views."},
+        {"t": "West African capitals", "w": ["ABUJA", "BAMAKO", "DAKAR", "LOME"], "x": "Abuja took over from Lagos as Nigeria's capital in 1991."},
+        {"t": "Kenyan Rift Valley lakes", "w": ["BARINGO", "BOGORIA", "ELEMENTAITA", "MAGADI"], "x": "Lake Magadi is a soda lake, and the company there mines soda ash from it."},
+        {"t": "Capitals named after people", "w": ["VICTORIA", "BRAZZAVILLE", "PRETORIA", "PORT LOUIS"], "x": "Queen Victoria, the explorer Pierre de Brazza, the Boer leader Andries Pretorius and France's King Louis XV."}
+      ]
+    },
+    "2026-12-25": {
+      "groups": [
+        {"t": "Things you can win", "w": ["TROPHY", "MEDAL", "PLAQUE", "ROSETTE"], "x": "Rosettes are what you win at a horse show."},
+        {"t": "Grammy winners from Africa", "w": ["WIZKID", "TEMS", "TYLA", "BLACK COFFEE"], "x": "Black Coffee's Grammy came in 2022."},
+        {"t": "Booker Prize winners (surnames)", "w": ["COETZEE", "GALGUT", "OKRI", "GORDIMER"], "x": "Coetzee won it twice, in 1983 and 1999."},
+        {"t": "___ PRIZE", "w": ["BOOBY", "RAFFLE", "DOOR", "CONSOLATION"], "x": "Booby prize, raffle prize, door prize and consolation prize."}
+      ]
+    },
+    "2026-12-26": {
+      "groups": [
+        {"t": "Swimming strokes", "w": ["FREESTYLE", "BACKSTROKE", "BUTTERFLY", "BREASTSTROKE"], "x": "Butterfly is the newest of the four."},
+        {"t": "In Formula 1", "w": ["PIT STOP", "POLE", "GRID", "CHICANE"], "x": "A chicane is a quick kink in the track to slow the cars down."},
+        {"t": "Moroccan football stars", "w": ["HAKIMI", "ZIYECH", "BOUNOU", "EN-NESYRI"], "x": "All four were at the 2022 World Cup, where Morocco reached the semi-finals."},
+        {"t": "___ KICK", "w": ["FREE", "GOAL", "BICYCLE", "PENALTY"], "x": "Free kick, goal kick, bicycle kick and penalty kick."}
+      ]
+    },
+    "2026-12-27": {
+      "groups": [
+        {"t": "Kenya's old provinces", "w": ["NYANZA", "RIFT VALLEY", "COAST", "NORTH EASTERN"], "x": "The 2010 constitution replaced the eight provinces with 47 counties, which took over in 2013."},
+        {"t": "South African presidents", "w": ["MANDELA", "MBEKI", "ZUMA", "RAMAPHOSA"], "x": "Kgalema Motlanthe held the job for about seven months in between."},
+        {"t": "Kenyan vice-presidents (surnames)", "w": ["SAITOTI", "AWORI", "MUSYOKA", "WAMALWA"], "x": "Moi and Kibaki were vice-presidents too, before they became president."},
+        {"t": "Ancient Egyptian cities", "w": ["THEBES", "MEMPHIS", "ALEXANDRIA", "AMARNA"], "x": "Amarna was the capital Akhenaten built, and it was abandoned soon after he died."}
+      ]
     }
   }
 }
