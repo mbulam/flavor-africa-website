@@ -1,0 +1,332 @@
+{
+ "_how": "One game a day, switching each day. Key = Nairobi date. g: 'hl' (Higher or Lower) or 'gy' (Guess the Year). hl items: t title, y year, v number used to compare, show what's displayed (rounded so both sources agree). gy items: k label, t moment, y year, x optional one-line note. Every figure and year is checked against 2+ sources. A day with no entry hides the card.",
+ "days": {
+  "2026-12-21": {
+   "g": "hl",
+   "label": "Box office",
+   "unit": "worldwide box office",
+   "ask": "made more or less at the box office?",
+   "items": [
+    {
+     "t": "Black Panther: Wakanda Forever",
+     "y": 2022,
+     "v": 859208836,
+     "show": "$859 million"
+    },
+    {
+     "t": "Wicked",
+     "y": 2024,
+     "v": 758759626,
+     "show": "$759 million"
+    },
+    {
+     "t": "Black Panther",
+     "y": 2018,
+     "v": 1342041582,
+     "show": "$1.3 billion"
+    },
+    {
+     "t": "Inside Out 2",
+     "y": 2024,
+     "v": 1698863816,
+     "show": "$1.7 billion"
+    },
+    {
+     "t": "Barbie",
+     "y": 2023,
+     "v": 1447411948,
+     "show": "$1.45 billion"
+    },
+    {
+     "t": "Mufasa: The Lion King",
+     "y": 2024,
+     "v": 722628920,
+     "show": "$723 million"
+    },
+    {
+     "t": "The Lion King",
+     "y": 2019,
+     "v": 1661737611,
+     "show": "$1.66 billion"
+    },
+    {
+     "t": "Moana 2",
+     "y": 2024,
+     "v": 1059242164,
+     "show": "$1.06 billion"
+    }
+   ],
+   "src": "Worldwide box office from Box Office Mojo and The Numbers. Where the two sites differ slightly, the figure is rounded so both agree."
+  },
+  "2026-12-22": {
+   "g": "gy",
+   "label": "Pop culture",
+   "lo": 2000,
+   "hi": 2026,
+   "items": [
+    {
+     "k": "Film",
+     "t": "Lupita Nyong'o wins her Oscar for 12 Years a Slave",
+     "y": 2014,
+     "x": "Best Supporting Actress, for her very first feature film role."
+    },
+    {
+     "k": "Film",
+     "t": "Black Panther hits cinemas",
+     "y": 2018,
+     "x": "It went on to make more than $1.3 billion worldwide."
+    },
+    {
+     "k": "Sport",
+     "t": "Eliud Kipchoge runs a marathon in under two hours in Vienna",
+     "y": 2019,
+     "x": "He clocked 1:59:40. It isn't an official world record because it wasn't an open race."
+    },
+    {
+     "k": "Music",
+     "t": "Wizkid releases Made in Lagos",
+     "y": 2020,
+     "x": "It was pushed back from 15 October because of the #EndSARS protests."
+    },
+    {
+     "k": "Awards",
+     "t": "Tyla wins the first ever Grammy for Best African Music Performance, with Water",
+     "y": 2024
+    }
+   ],
+   "src": "Every year here is checked against at least two sources."
+  },
+  "2026-12-23": {
+   "g": "hl",
+   "label": "Box office",
+   "unit": "worldwide box office",
+   "ask": "made more or less at the box office?",
+   "items": [
+    {
+     "t": "Joker",
+     "y": 2019,
+     "v": 1078854970,
+     "show": "$1.08 billion"
+    },
+    {
+     "t": "Spider-Man: No Way Home",
+     "y": 2021,
+     "v": 1921316330,
+     "show": "$1.92 billion"
+    },
+    {
+     "t": "Dune: Part Two",
+     "y": 2024,
+     "v": 715025276,
+     "show": "$715 million"
+    },
+    {
+     "t": "A Minecraft Movie",
+     "y": 2025,
+     "v": 960787780,
+     "show": "$960 million"
+    },
+    {
+     "t": "Avatar",
+     "y": 2009,
+     "v": 2923708367,
+     "show": "$2.92 billion"
+    },
+    {
+     "t": "Deadpool & Wolverine",
+     "y": 2024,
+     "v": 1338073645,
+     "show": "$1.34 billion"
+    },
+    {
+     "t": "Captain Marvel",
+     "y": 2019,
+     "v": 1130496270,
+     "show": "$1.13 billion"
+    },
+    {
+     "t": "Jurassic World",
+     "y": 2015,
+     "v": 1671300542,
+     "show": "$1.67 billion"
+    }
+   ],
+   "src": "Worldwide box office from Box Office Mojo and The Numbers. Where the two sites differ slightly, the figure is rounded so both agree."
+  },
+  "2026-12-24": {
+   "g": "gy",
+   "label": "Pop culture",
+   "lo": 2000,
+   "hi": 2026,
+   "items": [
+    {
+     "k": "Music",
+     "t": "Beyoncé drops Lemonade along with an hour-long film on HBO",
+     "y": 2016
+    },
+    {
+     "k": "Fashion",
+     "t": "Virgil Abloh is named artistic director of menswear at Louis Vuitton",
+     "y": 2018,
+     "x": "He was the first Black designer to hold the role."
+    },
+    {
+     "k": "Awards",
+     "t": "Beyoncé and Wizkid win the Grammy for Best Music Video with Brown Skin Girl",
+     "y": 2021
+    },
+    {
+     "k": "Sport",
+     "t": "Morocco become the first African team to reach a World Cup semi-final",
+     "y": 2022,
+     "x": "They beat Portugal 1-0 in Qatar to get there."
+    },
+    {
+     "k": "Film",
+     "t": "Barbie and Oppenheimer open on the same weekend",
+     "y": 2023
+    }
+   ],
+   "src": "Every year here is checked against at least two sources."
+  },
+  "2026-12-25": {
+   "g": "hl",
+   "label": "Box office",
+   "unit": "worldwide box office",
+   "ask": "made more or less at the box office?",
+   "items": [
+    {
+     "t": "Frozen II",
+     "y": 2019,
+     "v": 1452668396,
+     "show": "$1.45 billion"
+    },
+    {
+     "t": "Toy Story 4",
+     "y": 2019,
+     "v": 1072509304,
+     "show": "$1.07 billion"
+    },
+    {
+     "t": "Incredibles 2",
+     "y": 2018,
+     "v": 1243015513,
+     "show": "$1.24 billion"
+    },
+    {
+     "t": "Inside Out",
+     "y": 2015,
+     "v": 858914240,
+     "show": "$859 million"
+    },
+    {
+     "t": "Minions",
+     "y": 2015,
+     "v": 1158364631,
+     "show": "$1.16 billion"
+    },
+    {
+     "t": "The Dark Knight",
+     "y": 2008,
+     "v": 1009279764,
+     "show": "$1.01 billion"
+    },
+    {
+     "t": "The Avengers",
+     "y": 2012,
+     "v": 1517819374,
+     "show": "$1.52 billion"
+    },
+    {
+     "t": "Alice in Wonderland",
+     "y": 2010,
+     "v": 1025479663,
+     "show": "$1.03 billion"
+    }
+   ],
+   "src": "Worldwide box office from Box Office Mojo and The Numbers. Where the two sites differ slightly, the figure is rounded so both agree."
+  },
+  "2026-12-26": {
+   "g": "gy",
+   "label": "Pop culture",
+   "lo": 2000,
+   "hi": 2026,
+   "items": [
+    {
+     "k": "Music",
+     "t": "Beyoncé releases Formation, days before her Super Bowl show",
+     "y": 2016
+    },
+    {
+     "k": "TV",
+     "t": "Squid Game drops on Netflix",
+     "y": 2021,
+     "x": "111 million accounts watched it in its first 17 days, Netflix's biggest launch at the time."
+    },
+    {
+     "k": "Film",
+     "t": "Black Panther: Wakanda Forever opens in cinemas",
+     "y": 2022
+    },
+    {
+     "k": "Film",
+     "t": "Wicked opens in cinemas",
+     "y": 2024,
+     "x": "It became the biggest film ever made from a Broadway musical."
+    },
+    {
+     "k": "Awards",
+     "t": "Tems wins the Grammy for Best African Music Performance with Love Me JeJe",
+     "y": 2025,
+     "x": "It was only the second time the award had been given."
+    }
+   ],
+   "src": "Every year here is checked against at least two sources."
+  },
+  "2026-12-27": {
+   "g": "hl",
+   "label": "Box office",
+   "unit": "worldwide box office",
+   "ask": "made more or less at the box office?",
+   "items": [
+    {
+     "t": "Aquaman",
+     "y": 2018,
+     "v": 1150445100,
+     "show": "$1.15 billion"
+    },
+    {
+     "t": "Doctor Strange in the Multiverse of Madness",
+     "y": 2022,
+     "v": 955775804,
+     "show": "$956 million"
+    },
+    {
+     "t": "Lilo & Stitch",
+     "y": 2025,
+     "v": 1038027526,
+     "show": "$1.04 billion"
+    },
+    {
+     "t": "Avatar: The Way of Water",
+     "y": 2022,
+     "v": 2328693322,
+     "show": "$2.3 billion"
+    },
+    {
+     "t": "Frozen",
+     "y": 2013,
+     "v": 1277883352,
+     "show": "$1.3 billion"
+    },
+    {
+     "t": "Jurassic World Dominion",
+     "y": 2022,
+     "v": 1002991336,
+     "show": "$1 billion"
+    }
+   ],
+   "src": "Worldwide box office from Box Office Mojo and The Numbers. Where the two sites differ slightly, the figure is rounded so both agree."
+  }
+ }
+}
