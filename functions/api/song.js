@@ -26,7 +26,7 @@ export async function onRequestGet({ request, env }) {
     const r = await fetch("https://itunes.apple.com/search?country=ke&entity=song&limit=8&term=" + encodeURIComponent(term), {
       headers: { "user-agent": "flavor.africa (flavorafricagroup.org)" },
     });
-    if (!r.ok) return out({ ok: false, error: "apple-" + r.status }, 502, "no-store");
+    if (!r.ok) return out({ ok: false, error: "apple-" + r.status, body: (await r.text()).slice(0, 200) }, 200, "no-store");
     const d = await r.json();
     const want = norm(t);
     const hit = (d.results || []).filter((x) => {
@@ -38,6 +38,6 @@ export async function onRequestGet({ request, env }) {
     if (db) await db.prepare("INSERT OR REPLACE INTO songs (k, s, a, u, at) VALUES (?, ?, ?, ?, ?)").bind(k, res.s, res.a, res.u, Date.now()).run();
     return out({ ok: true, ...res });
   } catch (e) {
-    return out({ ok: false, error: "failed" }, 500, "no-store");
+    return out({ ok: false, error: "failed", why: String(e && e.message || e).slice(0, 200) }, 200, "no-store");
   }
 }
