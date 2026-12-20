@@ -4,7 +4,7 @@ TAG = "Flavor Feature"
 H1 = "Picking our favourite albums of 2026 took a while. Here are the 19 that made our cut"
 DEK = "Phoebe Bridgers, Ayra Starr, Tinashe, Asake, Bien and 14 more. Why each one stayed with us, where it charted, and which ones the Grammys noticed."
 META = "Flavor Feature · 20 December 2026 · 12 min read"
-LEAD = ("img/aoty26-lead.jpg", "Twelve of our 19 albums of 2026", "the artists and their labels", "Artwork")
+LEAD = ("img/aoty26-hero.jpg", "Lost Weekend by Phoebe Bridgers, first on our list", "Dead Oceans", "Artwork")
 
 BODY = [
 ("p", "We listened to a lot of albums this year, and cutting the list down was harder than we expected. This isn't a sales ranking. It's the records we kept going back to, judged on how good they are, and the numbers are here because they tell their own story. Some of these albums broke chart records. Some barely touched a chart and still ended up near the top of the critics' lists. A few did both."),
