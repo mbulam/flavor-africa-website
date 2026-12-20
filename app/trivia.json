@@ -4243,231 +4243,233 @@
       "img": "img/itw-lupita.jpg",
       "qs": [
         {
-          "q": "Wanuri Kahiu's 2009 short sci-fi film, set in a future East Africa after a devastating 'Water War', is called…",
+          "q": "Which film won Best Picture at the 2025 Oscars?",
           "a": [
-            "Kibera Kid",
-            "Pumzi",
-            "From a Whisper",
-            "Rafiki"
-          ],
-          "c": 1,
-          "x": "It played at Sundance in 2010."
-        },
-        {
-          "q": "Who directed the 2018 Ghanaian film \"The Burial of Kojo\"?",
-          "a": [
-            "Blitz Bazawule",
-            "Kwaw Ansah",
-            "Leila Djansi",
-            "Shirley Frimpong-Manso"
-          ],
-          "c": 0,
-          "x": "He went on to direct the 2023 film of The Color Purple."
-        },
-        {
-          "q": "Nigerian photographer J.D. 'Okhai Ojeikere is famous for his photos of…",
-          "a": [
-            "Women's hairstyles",
-            "Market traders",
-            "Masquerades",
-            "Lagos nightlife"
-          ],
-          "c": 0,
-          "x": "He shot them for decades, often from behind so you could see the whole style."
-        },
-        {
-          "q": "Chad's Mahamat-Saleh Haroun won the Jury Prize at Cannes in 2010 with…",
-          "a": [
-            "Timbuktu",
-            "Atlantics",
-            "Yeelen",
-            "A Screaming Man"
-          ],
-          "c": 3,
-          "x": "It was the first film from sub-Saharan Africa in competition at Cannes in 13 years."
-        },
-        {
-          "q": "\"Timbuktu\" (2014), which got an Oscar nomination for Mauritania, was directed by…",
-          "a": [
-            "Souleymane Cissé",
-            "Abderrahmane Sissako",
-            "Idrissa Ouédraogo",
-            "Mahamat-Saleh Haroun"
-          ],
-          "c": 1,
-          "x": "It won seven Césars in France, including Best Film."
-        },
-        {
-          "q": "British-Nigerian artist Yinka Shonibare is known for dressing his figures in…",
-          "a": [
-            "Dutch wax print",
-            "Barkcloth",
-            "Kente cloth",
-            "Denim"
-          ],
-          "c": 0,
-          "x": "The fabric people think of as African was first made by Dutch firms for the Indonesian market."
-        },
-        {
-          "q": "Who created Churchill Show?",
-          "a": [
-            "Fred Omondi",
-            "Felix Odiwour",
-            "Daniel Ndambuki",
-            "Eric Omondi"
+            "The Brutalist",
+            "Conclave",
+            "Anora",
+            "Wicked"
           ],
           "c": 2,
-          "x": "He launched it in 2008 as Churchill Live. The playwright Wahome Mutahi gave him the stage name."
+          "x": "It won five Oscars that night, and Sean Baker took four of them himself."
         },
         {
-          "q": "Which Egyptian actor starred in \"Lawrence of Arabia\"?",
+          "q": "Netflix's \"Blood & Water\" is set at a fancy private school in which city?",
           "a": [
-            "Adel Emam",
-            "Amr Waked",
-            "Ahmed Zaki",
-            "Omar Sharif"
-          ],
-          "c": 3,
-          "x": "It got him an Oscar nomination and two Golden Globes."
-        },
-        {
-          "q": "Who wrote the novel \"So Long a Letter\"?",
-          "a": [
-            "Tsitsi Dangarembga",
-            "Mariama Bâ",
-            "Buchi Emecheta",
-            "Ama Ata Aidoo"
+            "Johannesburg",
+            "Cape Town",
+            "Durban",
+            "Lagos"
           ],
           "c": 1,
-          "x": "It won the first Noma Award for Publishing in Africa, in 1980."
+          "x": "Parkhurst College isn't real. Much of it was filmed at the University of Cape Town."
         },
         {
-          "q": "Which South African director made \"District 9\"?",
+          "q": "Who plays Wednesday Addams in Netflix's \"Wednesday\"?",
           "a": [
-            "Neill Blomkamp",
-            "Oliver Hermanus",
-            "Gavin Hood",
-            "Jahmil X.T. Qubeka"
+            "Jenna Ortega",
+            "Zendaya",
+            "Millie Bobby Brown",
+            "Florence Pugh"
           ],
           "c": 0,
-          "x": "It's set in Johannesburg and was up for Best Picture."
+          "x": "The show follows her at Nevermore Academy, a boarding school for outcasts."
+        },
+        {
+          "q": "Who plays Elphaba, the green witch, in \"Wicked\"?",
+          "a": [
+            "Ariana Grande",
+            "Cynthia Erivo",
+            "Lupita Nyong'o",
+            "Jennifer Hudson"
+          ],
+          "c": 1,
+          "x": "Ariana Grande plays Glinda opposite her, and Erivo got a Best Actress Oscar nomination for the role."
+        },
+        {
+          "q": "Pixar's \"Inside Out 2\" brought in which big new emotion?",
+          "a": [
+            "Jealousy",
+            "Anxiety",
+            "Guilt",
+            "Pride"
+          ],
+          "c": 1,
+          "x": "Anxiety arrives with Envy, Ennui and Embarrassment when Riley turns 13."
+        },
+        {
+          "q": "In October 2025, thieves stole French crown jewels from which Paris museum?",
+          "a": [
+            "Musée d'Orsay",
+            "The Louvre",
+            "Centre Pompidou",
+            "Palace of Versailles"
+          ],
+          "c": 1,
+          "x": "They used a furniture lift to reach a window and were in and out in minutes."
+        },
+        {
+          "q": "Beyoncé's 2020 visual album \"Black Is King\" was inspired by which Disney film?",
+          "a": [
+            "Coming 2 America",
+            "The Lion King",
+            "Black Panther",
+            "Moana"
+          ],
+          "c": 1,
+          "x": "It was built on her Lion King album The Gift and shot partly in South Africa and West Africa."
+        },
+        {
+          "q": "Omar Sy plays a gentleman thief in which Netflix series?",
+          "a": [
+            "Money Heist",
+            "Lupin",
+            "Elite",
+            "Narcos"
+          ],
+          "c": 1,
+          "x": "Critics loved Part 4, though fans were more split.",
+          "s": "the-verdict-lupin-part-4"
+        },
+        {
+          "q": "\"Squid Game\" comes from which country?",
+          "a": [
+            "Japan",
+            "China",
+            "South Korea",
+            "Thailand"
+          ],
+          "c": 2,
+          "x": "The first season landed on Netflix in September 2021."
+        },
+        {
+          "q": "Who painted \"The Starry Night\"?",
+          "a": [
+            "Claude Monet",
+            "Vincent van Gogh",
+            "Pablo Picasso",
+            "Salvador Dalí"
+          ],
+          "c": 1,
+          "x": "He painted it in 1889 from his room at an asylum in Saint-Rémy, in the south of France."
         }
       ]
     },
     "2026-12-23": {
-      "theme": "African Business",
-      "img": "img/lfw-business-opening.jpg",
+      "theme": "Pop Culture",
+      "img": "img/hn-party.jpg",
       "qs": [
         {
-          "q": "In Warren Buffett's will, everyone who's worked at Berkshire's Omaha head office for six months gets at least…",
+          "q": "Princess Diana's \"revenge dress\" just became the priciest piece of clothing ever sold at auction. Roughly how much did it go for?",
           "a": [
-            "$10,000",
-            "$50,000",
-            "$100,000",
-            "$1 million"
+            "$720,000",
+            "$2.5 million",
+            "$7.2 million",
+            "$15 million"
           ],
           "c": 2,
-          "x": "It's what he paid himself every year for more than four decades as chief executive.",
-          "s": "warren-buffett-will"
+          "x": "Sotheby's expected up to $300,000. It sold in New York on 9 December.",
+          "s": "diana-revenge-dress-record-sale"
         },
         {
-          "q": "Who was Safaricom's chief executive when M-Pesa launched in 2007?",
+          "q": "Miss Universe 2026 was crowned at home. Which country was it?",
           "a": [
-            "Nicholas Nganga",
-            "Bob Collymore",
-            "Peter Ndegwa",
-            "Michael Joseph"
-          ],
-          "c": 3,
-          "x": "He came back as acting boss in 2019 after Collymore died."
-        },
-        {
-          "q": "Mohammed Dewji, Tanzania's richest man, runs which group?",
-          "a": [
-            "MeTL",
-            "Bakhresa Group",
-            "IPP",
-            "Azam Media"
-          ],
-          "c": 0,
-          "x": "MeTL makes everything from drinks to textiles, and he's a big shareholder in Simba SC."
-        },
-        {
-          "q": "In 2020, which company bought Nairobi-founded payments firm DPO Group?",
-          "a": [
-            "Visa",
-            "Network International",
-            "Flutterwave",
-            "Stripe"
-          ],
-          "c": 1,
-          "x": "The deal was worth about $288 million."
-        },
-        {
-          "q": "James Mwangi is the long-time boss of which bank?",
-          "a": [
-            "Co-op Bank",
-            "NCBA",
-            "KCB",
-            "Equity"
-          ],
-          "c": 3,
-          "x": "He's been chief executive since 2004."
-        },
-        {
-          "q": "Folorunsho Alakija made most of her fortune in…",
-          "a": [
-            "Banking",
-            "Oil",
-            "Fashion",
-            "Telecoms"
-          ],
-          "c": 1,
-          "x": "She ran a fashion label, Supreme Stitches, before her company Famfa Oil got an oil block licence in 1993."
-        },
-        {
-          "q": "Who won the 2024 takeover battle for Bamburi Cement, beating a rival offer from Savannah Clinker?",
-          "a": [
-            "Amsons Group",
-            "Holcim",
-            "Dangote Cement",
-            "Simba Cement"
-          ],
-          "c": 0,
-          "x": "Amsons is from Tanzania. Holcim, the Swiss giant, was the one selling."
-        },
-        {
-          "q": "In 2023, KCB bought a majority stake in which DR Congo bank?",
-          "a": [
-            "Equity BCDC",
-            "Ecobank RDC",
-            "Trust Merchant Bank",
-            "Rawbank"
+            "Mexico",
+            "Philippines",
+            "Puerto Rico",
+            "Thailand"
           ],
           "c": 2,
-          "x": "It was KCB's first move into the DRC."
+          "x": "Jennifer Barreto took the 75th crown and is the first mother to win it.",
+          "s": "miss-universe-2026-jennifer-barreto"
         },
         {
-          "q": "Indomie noodles are made in Nigeria by…",
+          "q": "The Jerusalema dance challenge went global after a video by dancers from which country?",
           "a": [
-            "Dufil Prima Foods",
-            "Olam",
-            "Dangote",
-            "Nestlé"
+            "South Africa",
+            "Angola",
+            "Nigeria",
+            "DR Congo"
           ],
-          "c": 0,
-          "x": "Indomie is actually an Indonesian brand."
+          "c": 1,
+          "x": "Fenómenos do Semba filmed it in a Luanda backyard in February 2020, dancing with their lunch plates in hand."
         },
         {
-          "q": "Ethiopian Airlines flies out of which Addis Ababa airport?",
+          "q": "\"Rizz\" was Oxford's Word of the Year in…",
           "a": [
-            "Jomo Kenyatta",
-            "Menelik II",
-            "Kotoka",
-            "Bole"
+            "2021",
+            "2022",
+            "2023",
+            "2024"
           ],
-          "c": 3,
-          "x": "The airline has been flying since 1946."
+          "c": 2,
+          "x": "It beat \"Swiftie\" and \"situationship\" to the title."
+        },
+        {
+          "q": "In Nairobi, what's a \"nganya\"?",
+          "a": [
+            "A street food stall",
+            "A pimped-out matatu",
+            "A dance move",
+            "A football chant"
+          ],
+          "c": 1,
+          "x": "Graffiti, neon lights and a sound system loud enough to feel in your chest."
+        },
+        {
+          "q": "\"Hakuna matata\", made famous by The Lion King, comes from which language?",
+          "a": [
+            "Zulu",
+            "Yoruba",
+            "Swahili",
+            "Amharic"
+          ],
+          "c": 2,
+          "x": "It means \"no worries\", or more literally \"there are no troubles\"."
+        },
+        {
+          "q": "Kim Kardashian's shapewear and clothing brand is called…",
+          "a": [
+            "Fenty",
+            "SKIMS",
+            "Good American",
+            "Savage X"
+          ],
+          "c": 1,
+          "x": "Good American is Khloé's denim label, and Savage X Fenty is Rihanna's lingerie line."
+        },
+        {
+          "q": "Rihanna's beauty brand is…",
+          "a": [
+            "Rare Beauty",
+            "Fenty Beauty",
+            "Kylie Cosmetics",
+            "Haus Labs"
+          ],
+          "c": 1,
+          "x": "Rare Beauty is Selena Gomez's and Haus Labs is Lady Gaga's."
+        },
+        {
+          "q": "Which video game has sold more copies than any other?",
+          "a": [
+            "GTA V",
+            "Tetris",
+            "Minecraft",
+            "Fortnite"
+          ],
+          "c": 2,
+          "x": "Guinness puts it at more than 350 million copies."
+        },
+        {
+          "q": "Ghana's famous jollof rivalry is with which country?",
+          "a": [
+            "Senegal",
+            "Nigeria",
+            "Cameroon",
+            "Sierra Leone"
+          ],
+          "c": 1,
+          "x": "The dish itself is usually traced back to the Wolof people of Senegal."
         }
       ]
     },
@@ -4476,114 +4478,114 @@
       "img": "img/nns-matatu.jpg",
       "qs": [
         {
-          "q": "Lake Malawi goes by Lake Nyasa in which other country?",
+          "q": "Since 2023, which country has the most people in the world?",
           "a": [
-            "Tanzania",
-            "Kenya",
-            "Zambia",
-            "Zimbabwe"
-          ],
-          "c": 0,
-          "x": "In Mozambique it's Lago Niassa."
-        },
-        {
-          "q": "The Okavango Delta is in…",
-          "a": [
-            "Namibia",
-            "Angola",
-            "Botswana",
-            "Zambia"
-          ],
-          "c": 2,
-          "x": "It's an inland delta. The river never reaches the sea and fades out in the Kalahari."
-        },
-        {
-          "q": "Hell's Gate National Park is next to which lake?",
-          "a": [
-            "Naivasha",
-            "Bogoria",
-            "Baringo",
-            "Nakuru"
-          ],
-          "c": 0,
-          "x": "It's one of the few Kenyan parks where you can walk or cycle among the animals."
-        },
-        {
-          "q": "Kenya, Uganda and Tanzania all use a shilling. Which other country does?",
-          "a": [
-            "Malawi",
-            "Somalia",
-            "Rwanda",
-            "Ethiopia"
+            "China",
+            "India",
+            "United States",
+            "Indonesia"
           ],
           "c": 1,
-          "x": "The Somali shilling has been around since 1962."
+          "x": "UN figures had India passing China in April 2023."
         },
         {
-          "q": "On Lamu Island, people and loads get around mostly by…",
+          "q": "Which country is home to Machu Picchu?",
           "a": [
-            "Camel",
-            "Matatu",
-            "Donkey",
-            "Tuk-tuk"
+            "Mexico",
+            "Peru",
+            "Chile",
+            "Colombia"
+          ],
+          "c": 1,
+          "x": "The Inca citadel sits high in the Andes above the Urubamba valley."
+        },
+        {
+          "q": "What's the capital of Australia?",
+          "a": [
+            "Sydney",
+            "Melbourne",
+            "Canberra",
+            "Perth"
           ],
           "c": 2,
-          "x": "There are hardly any cars on the island."
+          "x": "Canberra was picked partly as a compromise between Sydney and Melbourne."
         },
         {
-          "q": "Bwindi Impenetrable National Park, home to nearly half the world's mountain gorillas, is in…",
+          "q": "Which country is made up of more than 17,000 islands?",
           "a": [
-            "Rwanda",
-            "DR Congo",
+            "Philippines",
+            "Japan",
+            "Indonesia",
+            "Maldives"
+          ],
+          "c": 2,
+          "x": "It's the biggest archipelago on Earth, though nobody agrees on the exact count."
+        },
+        {
+          "q": "The 2026 World Cup final was played in which country?",
+          "a": [
+            "Mexico",
+            "Canada",
+            "United States",
+            "Brazil"
+          ],
+          "c": 2,
+          "x": "It was at MetLife Stadium in New Jersey, in front of more than 80,000 people."
+        },
+        {
+          "q": "Which African country has three capital cities?",
+          "a": [
+            "Nigeria",
+            "South Africa",
             "Tanzania",
-            "Uganda"
+            "Egypt"
           ],
-          "c": 3,
-          "x": "Rwanda's gorillas live up in the Volcanoes National Park."
+          "c": 1,
+          "x": "Pretoria, Cape Town and Bloemfontein share the job."
         },
         {
-          "q": "What's the capital of Cabo Verde?",
+          "q": "Which country is shaped like a boot?",
           "a": [
-            "Bissau",
-            "São Tomé",
-            "Mindelo",
-            "Praia"
+            "Greece",
+            "Spain",
+            "Italy",
+            "Portugal"
           ],
-          "c": 3,
-          "x": "It's on Santiago, the biggest of the islands."
+          "c": 2,
+          "x": "Sicily is the ball it looks like it's about to kick."
         },
         {
-          "q": "The northern tip of Lake Turkana is in which country?",
+          "q": "Which is Africa's most populous country?",
           "a": [
-            "Somalia",
             "Ethiopia",
-            "Uganda",
-            "South Sudan"
-          ],
-          "c": 1,
-          "x": "The Omo River flows in from Ethiopia and brings most of the lake's water."
-        },
-        {
-          "q": "What's Kenya's biggest county by area?",
-          "a": [
-            "Wajir",
-            "Garissa",
-            "Turkana",
-            "Marsabit"
+            "Egypt",
+            "Nigeria",
+            "DR Congo"
           ],
           "c": 2,
-          "x": "Marsabit comes second, about 5,000 square kilometres smaller."
+          "x": "It has more than 200 million people, by UN estimates."
         },
         {
-          "q": "What's Ethiopia's currency called?",
+          "q": "Which city is nicknamed \"the Green City in the Sun\"?",
           "a": [
-            "Birr",
-            "Dalasi",
-            "Nakfa",
-            "Ariary"
+            "Kampala",
+            "Nairobi",
+            "Kigali",
+            "Addis Ababa"
           ],
-          "c": 0,
-          "x": "The nakfa is next door in Eritrea."
+          "c": 1,
+          "x": "It's also the only capital with a national park inside the city."
+        },
+        {
+          "q": "Kigali is the capital of which country?",
+          "a": [
+            "Burundi",
+            "Uganda",
+            "Rwanda",
+            "Malawi"
+          ],
+          "c": 2,
+          "x": "It's often called one of the cleanest cities in Africa."
         }
       ]
     },
@@ -4592,114 +4594,116 @@
       "img": "img/fv-gr27-ayra.jpg",
       "qs": [
         {
-          "q": "In 2014, Sauti Sol won which international award?",
+          "q": "Who won the men's Ballon d'Or in 2026?",
           "a": [
-            "MTV EMA Best African Act",
-            "Grammy for Best World Music Album",
-            "Kora Award for Best Group",
-            "BET Best International Act"
+            "Kylian Mbappé",
+            "Lamine Yamal",
+            "Harry Kane",
+            "Mohamed Salah"
+          ],
+          "c": 2,
+          "x": "It ended England's long wait, and Alexia Putellas won the women's award for a third time.",
+          "s": "ballon-dor-2026"
+        },
+        {
+          "q": "And who won the men's Ballon d'Or the year before, in 2025?",
+          "a": [
+            "Ousmane Dembélé",
+            "Lamine Yamal",
+            "Vinícius Júnior",
+            "Rodri"
           ],
           "c": 0,
-          "x": "They beat Davido and Mafikizolo, among others."
+          "x": "He'd just led PSG to their first Champions League title."
         },
         {
-          "q": "Tsitsi Dangarembga made the 2020 Booker shortlist with which novel?",
+          "q": "At the 2026 African Entertainment Awards USA, Wizkid and which singer each won three awards?",
           "a": [
-            "Nervous Conditions",
-            "The Book of Not",
-            "This Mournable Body",
-            "We Need New Names"
+            "Tems",
+            "Ayra Starr",
+            "Tyla",
+            "Yemi Alade"
+          ],
+          "c": 1,
+          "x": "Wizkid also took Artist of the Year.",
+          "s": "wizkid-ayra-starr-aeausa-2026-winners"
+        },
+        {
+          "q": "Beyoncé finally won Album of the Year at the 2025 Grammys. For which album?",
+          "a": [
+            "Renaissance",
+            "Lemonade",
+            "Cowboy Carter",
+            "Beyoncé"
           ],
           "c": 2,
-          "x": "It finishes the story she started in Nervous Conditions in 1988."
+          "x": "It was her first win in the category, and the album also took Best Country Album."
         },
         {
-          "q": "Miriam Makeba won a Grammy in 1966, sharing it with…",
+          "q": "Who won Best Actor at the 2025 Oscars?",
           "a": [
-            "Paul Simon",
-            "Nina Simone",
-            "Harry Belafonte",
-            "Hugh Masekela"
+            "Timothée Chalamet",
+            "Adrien Brody",
+            "Ralph Fiennes",
+            "Colman Domingo"
+          ],
+          "c": 1,
+          "x": "It was for The Brutalist, his second Best Actor Oscar after The Pianist."
+        },
+        {
+          "q": "Which film won Best Picture at the 2024 Oscars?",
+          "a": [
+            "Barbie",
+            "Oppenheimer",
+            "Poor Things",
+            "Killers of the Flower Moon"
+          ],
+          "c": 1,
+          "x": "It took seven Oscars that night, including Best Director for Christopher Nolan."
+        },
+        {
+          "q": "Brazil won its first Best International Feature Oscar in 2025 with which film?",
+          "a": [
+            "City of God",
+            "Central Station",
+            "I'm Still Here",
+            "Bacurau"
           ],
           "c": 2,
-          "x": "It was for their album An Evening with Belafonte/Makeba."
+          "x": "Walter Salles directed it."
         },
         {
-          "q": "From 2020 to 2022, the Caine Prize for African Writing was officially called…",
+          "q": "Tems got an Oscar nomination for co-writing which song?",
           "a": [
-            "The Commonwealth Caine Prize",
-            "The Jalada Prize",
-            "The Mo Ibrahim Caine Prize",
-            "The AKO Caine Prize"
+            "Lift Me Up",
+            "Free Mind",
+            "Essence",
+            "Born in the Wild"
           ],
-          "c": 3,
-          "x": "The name came from a three-year grant from the AKO Foundation. It has since gone back to plain Caine Prize."
+          "c": 0,
+          "x": "Rihanna sang it for Black Panther: Wakanda Forever, as a tribute to Chadwick Boseman."
         },
         {
-          "q": "Chimamanda Ngozi Adichie won the Orange Prize in 2007 with…",
+          "q": "In 2024, which show set a record with 18 Emmys in a single season?",
           "a": [
-            "The Thing Around Your Neck",
-            "Half of a Yellow Sun",
+            "The Bear",
+            "Succession",
+            "Shōgun",
+            "Game of Thrones"
+          ],
+          "c": 2,
+          "x": "Its first season won 18 of its 25 nominations."
+        },
+        {
+          "q": "Chimamanda Ngozi Adichie won the 2007 Orange Prize for which novel?",
+          "a": [
+            "Purple Hibiscus",
             "Americanah",
-            "Purple Hibiscus"
-          ],
-          "c": 1,
-          "x": "The prize is now called the Women's Prize for Fiction."
-        },
-        {
-          "q": "\"Bayethe\", which won a Grammy in 2023, came from which country?",
-          "a": [
-            "Ghana",
-            "South Africa",
-            "Kenya",
-            "Nigeria"
-          ],
-          "c": 1,
-          "x": "It was by Wouter Kellerman, Zakes Bantwini and Nomcebo Zikode, and won Best Global Music Performance."
-        },
-        {
-          "q": "Festus Mogae won the Ibrahim Prize for African leadership in 2008. Which country did he lead?",
-          "a": [
-            "Zambia",
-            "Namibia",
-            "Ghana",
-            "Botswana"
-          ],
-          "c": 3,
-          "x": "He stepped down in 2008 after ten years in charge."
-        },
-        {
-          "q": "Which Kenyan was World Athletics' male athlete of the year in both 2018 and 2019?",
-          "a": [
-            "Eliud Kipchoge",
-            "Emmanuel Korir",
-            "Timothy Cheruiyot",
-            "Geoffrey Kamworor"
-          ],
-          "c": 0,
-          "x": "In 2018 he took more than a minute off the marathon world record in Berlin."
-        },
-        {
-          "q": "Zambia's Barbra Banda was named BBC Women's Footballer of the Year in…",
-          "a": [
-            "2022",
-            "2023",
-            "2024",
-            "2025"
+            "Half of a Yellow Sun",
+            "The Thing Around Your Neck"
           ],
           "c": 2,
-          "x": "She'd scored the winner for Orlando Pride in the NWSL final that year."
-        },
-        {
-          "q": "The AMVCAs, Nigeria's big screen awards, are run by which channel?",
-          "a": [
-            "EbonyLife TV",
-            "Africa Magic",
-            "Showmax",
-            "Channels TV"
-          ],
-          "c": 1,
-          "x": "AMVCA stands for Africa Magic Viewers' Choice Awards."
+          "x": "It's set during the Biafran War, and she was the first African to win the prize."
         }
       ]
     },
@@ -4708,115 +4712,118 @@
       "img": "img/teg-sydney.jpg",
       "qs": [
         {
-          "q": "Fred Vasseur's ART Grand Prix won the 2006 GP2 title with which 21-year-old?",
+          "q": "Who won the 2026 World Cup?",
           "a": [
-            "Robert Kubica",
-            "Sebastian Vettel",
-            "Lewis Hamilton",
-            "Nico Rosberg"
+            "Argentina",
+            "France",
+            "Spain",
+            "Brazil"
           ],
           "c": 2,
-          "x": "Vasseur brought him to Ferrari nearly 20 years later, and resigned as Ferrari boss on 14 December.",
+          "x": "Ferran Torres scored in extra time to beat Argentina 1-0. It's Spain's second title, after 2010."
+        },
+        {
+          "q": "In 2025, Beatrice Chebet became the first woman to run the 5000m in under…",
+          "a": [
+            "13 minutes",
+            "14 minutes",
+            "15 minutes",
+            "16 minutes"
+          ],
+          "c": 1,
+          "x": "She ran 13:58.06 in Eugene, and Faith Kipyegon broke the 1500m world record at the same meet."
+        },
+        {
+          "q": "Who won the Formula 1 world title in 2025?",
+          "a": [
+            "Max Verstappen",
+            "Oscar Piastri",
+            "Lando Norris",
+            "Lewis Hamilton"
+          ],
+          "c": 2,
+          "x": "He beat Verstappen by just two points at the final race in Abu Dhabi."
+        },
+        {
+          "q": "Which club won its first Champions League in 2025?",
+          "a": [
+            "Arsenal",
+            "Paris Saint-Germain",
+            "Inter Milan",
+            "Aston Villa"
+          ],
+          "c": 1,
+          "x": "They beat Inter 5-0 in the final, the biggest winning margin ever."
+        },
+        {
+          "q": "Emmanuel Wanyonyi won Olympic gold for Kenya at Paris 2024 in which event?",
+          "a": [
+            "400m",
+            "800m",
+            "1500m",
+            "Steeplechase"
+          ],
+          "c": 1,
+          "x": "At 20, he became the youngest ever Olympic 800m champion."
+        },
+        {
+          "q": "Which Kenyan won the women's marathon at the 2025 World Championships in Tokyo?",
+          "a": [
+            "Hellen Obiri",
+            "Peres Jepchirchir",
+            "Brigid Kosgei",
+            "Sharon Lokedi"
+          ],
+          "c": 1,
+          "x": "She outsprinted Ethiopia's Tigst Assefa inside the stadium and won by two seconds."
+        },
+        {
+          "q": "Cristiano Ronaldo ended his Portugal career with how many international goals?",
+          "a": [
+            "116",
+            "128",
+            "146",
+            "153"
+          ],
+          "c": 2,
+          "x": "No man has scored more for his country.",
+          "s": "ronaldo-retires-portugal"
+        },
+        {
+          "q": "Who took over as Manchester United manager in November 2026?",
+          "a": [
+            "Mauricio Pochettino",
+            "Xavi",
+            "Gareth Southgate",
+            "Zinedine Zidane"
+          ],
+          "c": 0,
+          "x": "He inherited a team sitting 18th, with Liverpool away first.",
+          "s": "pochettino-manchester-united"
+        },
+        {
+          "q": "Fred Vasseur resigned this month as team principal of which F1 team?",
+          "a": [
+            "Mercedes",
+            "Red Bull",
+            "McLaren",
+            "Ferrari"
+          ],
+          "c": 3,
+          "x": "He left after four years, and the team's CEO is running things for now.",
           "s": "fred-vasseur-resigns-ferrari"
         },
         {
-          "q": "Which Kenyan won the men's 800m at Paris 2024?",
+          "q": "The 2027 Women's World Cup will be held in which country?",
           "a": [
-            "Ferguson Rotich",
-            "Emmanuel Wanyonyi",
-            "Wycliffe Kinyamal",
-            "Emmanuel Korir"
-          ],
-          "c": 1,
-          "x": "He beat Canada's Marco Arop by one hundredth of a second."
-        },
-        {
-          "q": "Senegal beat Egypt on penalties to win their first AFCON. When was that final?",
-          "a": [
-            "2002",
-            "2019",
-            "2022",
-            "2024"
-          ],
-          "c": 2,
-          "x": "Sadio Mané scored the winning penalty."
-        },
-        {
-          "q": "Tanzania's Filbert Bayi set a 1500m world record in 1974 at…",
-          "a": [
-            "The All-Africa Games in Lagos",
-            "A meet in Oslo",
-            "The European Championships in Rome",
-            "The Commonwealth Games in Christchurch"
-          ],
-          "c": 3,
-          "x": "He led from the gun and nobody caught him."
-        },
-        {
-          "q": "Simba and Young Africans play their derby in which city?",
-          "a": [
-            "Zanzibar",
-            "Dar es Salaam",
-            "Dodoma",
-            "Arusha"
-          ],
-          "c": 1,
-          "x": "It's called the Kariakoo derby, after the Dar neighbourhood where both clubs have their headquarters."
-        },
-        {
-          "q": "In 2016, Kenya Sevens won their first World Series tournament in…",
-          "a": [
-            "Dubai",
-            "Hong Kong",
-            "Cape Town",
-            "Singapore"
-          ],
-          "c": 3,
-          "x": "They beat Fiji in the final."
-        },
-        {
-          "q": "Letsile Tebogo won the Olympic 200m in Paris for which country?",
-          "a": [
-            "Botswana",
-            "Namibia",
-            "Zimbabwe",
-            "South Africa"
+            "Brazil",
+            "Australia",
+            "Spain",
+            "USA"
           ],
           "c": 0,
-          "x": "It was Botswana's first Olympic gold."
-        },
-        {
-          "q": "Which Egyptian club is nicknamed the White Knights?",
-          "a": [
-            "Ismaily",
-            "Zamalek",
-            "Al Ahly",
-            "Pyramids"
-          ],
-          "c": 1,
-          "x": "Al Ahly, their big rivals, are the Red Devils."
-        },
-        {
-          "q": "Which event did Nigeria's Tobi Amusan win at the 2022 World Championships in Eugene?",
-          "a": [
-            "400m hurdles",
-            "100m hurdles",
-            "200m",
-            "Long jump"
-          ],
-          "c": 1,
-          "x": "She ran 12.12 there, a world record until America's Masai Russell ran 12.09 in Zurich in August 2026."
-        },
-        {
-          "q": "Eliud Kipchoge won his first Olympic marathon gold at which Games?",
-          "a": [
-            "London 2012",
-            "Rio 2016",
-            "Beijing 2008",
-            "Tokyo 2020"
-          ],
-          "c": 1,
-          "x": "He won it again at the Tokyo Games, where the marathon was run in Sapporo."
+          "x": "Jamaica have already qualified, for a third tournament in a row.",
+          "s": "jamaica-reggae-girlz-world-cup-2027"
         }
       ]
     },
@@ -4825,114 +4832,115 @@
       "img": "img/gmg-sankofa.jpg",
       "qs": [
         {
-          "q": "The Kingdom of Buganda is in present-day…",
+          "q": "Michael Jackson's \"Thriller\" album came out in which year?",
           "a": [
-            "Kenya",
-            "Rwanda",
-            "Uganda",
-            "Tanzania"
+            "1979",
+            "1982",
+            "1985",
+            "1987"
+          ],
+          "c": 1,
+          "x": "It's still the best-selling album of all time."
+        },
+        {
+          "q": "Apollo 11 landed on the moon in which year?",
+          "a": [
+            "1965",
+            "1969",
+            "1972",
+            "1975"
+          ],
+          "c": 1,
+          "x": "Neil Armstrong and Buzz Aldrin walked on it while Michael Collins stayed in orbit."
+        },
+        {
+          "q": "James Cameron's \"Titanic\" came out in 1997. When did the real ship sink?",
+          "a": [
+            "1898",
+            "1905",
+            "1912",
+            "1921"
           ],
           "c": 2,
-          "x": "Its king is called the Kabaka."
+          "x": "It went down on its first voyage, after hitting an iceberg in the North Atlantic."
         },
         {
-          "q": "Julius Nyerere's African socialism had a Swahili name meaning 'familyhood'. What was it?",
+          "q": "Which was the first YouTube video to reach a billion views?",
           "a": [
-            "Ujamaa",
-            "Nyayo",
-            "Uhuru",
-            "Harambee"
-          ],
-          "c": 0,
-          "x": "He set it out in the Arusha Declaration of 1967."
-        },
-        {
-          "q": "Wangari Maathai was the first woman in East and Central Africa to earn…",
-          "a": [
-            "A law degree",
-            "A PhD",
-            "A pilot's licence",
-            "A seat in cabinet"
+            "Baby",
+            "Gangnam Style",
+            "Despacito",
+            "See You Again"
           ],
           "c": 1,
-          "x": "She got her doctorate in 1971 from what is now the University of Nairobi."
+          "x": "Psy got there on 21 December 2012, five months after it was posted."
         },
         {
-          "q": "Thomas Sankara renamed Upper Volta as Burkina Faso in which year?",
+          "q": "The final episode of \"Friends\" aired in which year?",
           "a": [
-            "1960",
-            "1975",
-            "1984",
-            "1991"
-          ],
-          "c": 2,
-          "x": "He'd taken power the year before."
-        },
-        {
-          "q": "Before independence, Namibia was known as…",
-          "a": [
-            "South West Africa",
-            "Rhodesia",
-            "Bechuanaland",
-            "German East Africa"
-          ],
-          "c": 0,
-          "x": "It became independent in 1990."
-        },
-        {
-          "q": "In colonial Kenya, the kipande that African men had to carry was…",
-          "a": [
-            "An ID and work pass",
-            "A voting card",
-            "A tax receipt",
-            "A land title"
-          ],
-          "c": 0,
-          "x": "It carried their fingerprints and work record, and had to be worn on a chain round the neck."
-        },
-        {
-          "q": "The Anglo-Zanzibar war, often called the shortest war in history, was fought in which year?",
-          "a": [
-            "1856",
-            "1896",
-            "1914",
-            "1964"
+            "2001",
+            "2004",
+            "2007",
+            "2010"
           ],
           "c": 1,
-          "x": "It's usually said to have lasted under an hour."
+          "x": "More than 50 million Americans tuned in to watch it."
         },
         {
-          "q": "Who was Kenya's first African chief justice?",
+          "q": "Shakira's \"Waka Waka\" was the song of the 2010 World Cup. Where was it held?",
           "a": [
-            "Kitili Mwendwa",
-            "Charles Njonjo",
-            "Willy Mutunga",
-            "Cecil Miller"
-          ],
-          "c": 0,
-          "x": "He took the job in 1968."
-        },
-        {
-          "q": "Kenyans voted for the current constitution in a referendum on…",
-          "a": [
-            "12 December 2008",
-            "4 August 2010",
-            "27 August 2012",
-            "1 June 2010"
-          ],
-          "c": 1,
-          "x": "It was signed into law later that month, on 27 August."
-        },
-        {
-          "q": "Lucy, the famous 3.2-million-year-old skeleton, was found in 1974 in…",
-          "a": [
-            "Kenya",
-            "Tanzania",
+            "Nigeria",
+            "Egypt",
             "South Africa",
-            "Ethiopia"
+            "Morocco"
           ],
-          "c": 3,
-          "x": "The team named her after the Beatles' \"Lucy in the Sky with Diamonds\"."
+          "c": 2,
+          "x": "It was the first World Cup on African soil."
+        },
+        {
+          "q": "In 1974, Muhammad Ali beat George Foreman in the \"Rumble in the Jungle\". Which city hosted it?",
+          "a": [
+            "Lagos",
+            "Kinshasa",
+            "Nairobi",
+            "Accra"
+          ],
+          "c": 1,
+          "x": "The fight started at around 4am local time, in front of a packed stadium."
+        },
+        {
+          "q": "In the opening game of the 2002 World Cup, debutants Senegal beat the defending champions. Who were they?",
+          "a": [
+            "Brazil",
+            "Germany",
+            "France",
+            "Italy"
+          ],
+          "c": 2,
+          "x": "Papa Bouba Diop scored the only goal, and Senegal went on to reach the quarter-finals."
+        },
+        {
+          "q": "The first iPhone came out in which year?",
+          "a": [
+            "2004",
+            "2007",
+            "2009",
+            "2011"
+          ],
+          "c": 1,
+          "x": "Steve Jobs unveiled it in January that year."
+        },
+        {
+          "q": "2Pac's album \"Makaveli\" came out in which year?",
+          "a": [
+            "1994",
+            "1996",
+            "1998",
+            "2000"
+          ],
+          "c": 1,
+          "x": "It came out about two months after his death, and it turned 30 this year.",
+          "s": "makaveli-at-30"
         }
       ]
     }
