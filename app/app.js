@@ -529,7 +529,7 @@
       var box = document.getElementById("fa-today");
       if (!box) { box = el("div", "fx fx-screen"); box.id = "fa-today"; main.insertBefore(box, main.firstChild); }
       var pk = feed.picks || {}, fol = follows(), html = "";
-      html += ttl("<span>Today's</span> <b>picks</b>", "Three things. About a minute.") + '<div class="fx-rows">';
+      html += ttl("Today's picks", (function () { var t = new Date(Date.now() + 108e5); return ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"][t.getUTCDay()] + " " + t.getUTCDate() + " " + ["January","February","March","April","May","June","July","August","September","October","November","December"][t.getUTCMonth()]; })()) + '<div class="fx-rows">';
       if (feed.f10) html += '<a class="fx-row" href="#flavor-10" data-f10><span class="fx-th n1">1</span><span class="fx-tx"><i>Play this</i><b>' + esc(feed.f10.t) + "</b><em>" + esc(feed.f10.a) + ' · No. 1 on today\'s Flavor 10' + (feed.f10.name ? " · " + esc(feed.f10.name) : "") + '</em></span><span class="fx-ix y">' + ICON.play + "</span></a>";
       var kn = pk.know && bySlug[pk.know];
       if (kn) html += '<a class="fx-row" href="/' + kn.s + '.html">' + th(kn.i, kn.o) + '<span class="fx-tx"><i>Know this name</i><b>' + esc(pk.know_name || kn.h) + "</b><em>" + esc(pk.know_line || kn.d) + '</em></span><span class="fx-ix">' + ICON.go + "</span></a>";
@@ -538,7 +538,7 @@
       html += "</div>";
       // Flavor Daily: swipe through today's stories
       var d0 = live[0];
-      if (d0) html += '<button type="button" class="fx-card" data-daily style="height:300px;background-image:url(\'/' + esc(d0.i) + '\');background-position:' + esc(d0.o) + '"><span class="in"><span class="k">Flavor Daily · ' + Math.min(live.length, 5) + ' stories</span><h2 class="fx-cap"><span>Today in</span> <b>two minutes</b></h2><p>Swipe through the day, one story at a time.</p><span class="fx-btns"><span class="fx-btn">' + ICON.play + "Start</span></span></span></button>";
+      if (d0) html += '<button type="button" class="fx-card" data-daily style="height:300px;background-image:url(\'/' + esc(d0.i) + '\');background-position:' + esc(d0.o) + '"><span class="in"><span class="k">Flavor Daily · ' + Math.min(live.length, 5) + ' stories</span><h2 class="fx-cap">Today in two minutes</h2><p>Swipe through today\'s ' + (["", "one story", "two stories", "three stories", "four stories", "five stories"][Math.min(live.length, 5)]) + '.</p><span class="fx-btns"><span class="fx-btn">' + ICON.play + "Start</span></span></span></button>";
       var mine = fol.length ? live.filter(function (s) { return fol.indexOf(s.t) > -1; }).slice(0, 3) : [];
       if (mine.length) html += sec("<b>For</b> <span>you</span>", '<button type="button" data-tab-disc>Edit</button>') + '<div class="fx-rows">' + mine.map(function (s) { return storyRow(s); }).join("") + "</div>";
       var rest = live.filter(function (s) { return mine.indexOf(s) < 0; }).slice(0, 4);

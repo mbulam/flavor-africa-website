@@ -86,3 +86,21 @@ html[data-theme="dark"]{--fx-bg:#000;--fx-ink:#f2f2f2;--fx-mute:#9a9a9a;--fx-lin
 .fa-cxc .fx-btns{margin-top:16px}
 .fa-cx-rem:not(:empty){margin-top:14px}
 .fa-cx-rem .fx-btn{min-height:38px;padding:0 16px;font-size:13px}
+
+/* 20 Dec 2026: new font (Schibsted Grotesk), titles in sentence case with one weight (no bold/light mix),
+   no yellow (No. 1 tile, play buttons, saved/pressed states go black), no purple labels on rows,
+   no darkening fade on photo cards (soft shadow on the letters instead). */
+:root{--fx-font:"Schibsted Grotesk","Segoe UI",system-ui,-apple-system,sans-serif;--fx-yellow:var(--fx-ink);--fx-label:var(--fx-mute)}
+html[data-theme="dark"]{--fx-label:var(--fx-mute)}
+@media (prefers-color-scheme:dark){html:not([data-theme="light"]){--fx-label:var(--fx-mute)}}
+.fx-cap{text-transform:none;letter-spacing:-.02em;line-height:1.02}
+.fx-cap b,.fx-cap strong,.fx-cap span{font-weight:700}
+.fx-tx i{display:none}
+.fx-th.n1{background:var(--fx-soft);color:var(--fx-ink);font-size:28px}
+.fx-btn[aria-pressed="true"],.fx-ix.y,.fx-row.on .fx-ix,.fx-hbar .fa-save[aria-pressed="true"]{background:var(--fx-ink);border-color:var(--fx-ink);color:var(--fx-bg)}
+.fa-d-f10 .art.has .n{color:#fff}
+.fx-card::after{display:none}
+.fx-card>.in{text-shadow:0 1px 2px rgba(0,0,0,.65),0 0 14px rgba(0,0,0,.4)}
+.fx-card .k{display:none}
+.fx-card .fx-btn{text-shadow:none}
+.fx-card h2{font-size:28px;line-height:1.05}

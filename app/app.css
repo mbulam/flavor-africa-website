@@ -487,3 +487,18 @@ html.app .art figcaption,html.app .art .credit{font-family:var(--fx-font);font-s
 .fa-d-body,.fa-d-head,.fa-cv .cvt,.fx-hero .in,.fx-card,.fa-bl-card{text-shadow:0 1px 2px rgba(0,0,0,.6),0 0 12px rgba(0,0,0,.35)}
 .fx-hero p{color:#fff}
 .fx-btns,.fx-btns *,.fa-d-go,.fa-d-card button,.fx-card button,.fa-bl-card button{text-shadow:none}
+.fx-hbar .fa-save[aria-pressed="true"]{background:var(--fx-ink);color:var(--fx-bg)} /* 20 Dec 2026: no yellow */
+/* 20 Dec 2026: the last yellow and all-caps bits in the app go neutral (Daily stories, Flavor FM, mini player) */
+.fa-d-body h2{text-transform:none;letter-spacing:-.02em;font-weight:700}
+.fa-d-f10 .n{color:#fff}
+.fa-d-f10 .k,.fa-vote .k{color:inherit;text-transform:none;letter-spacing:0;font-size:13px}
+.fa-d-go,.fa-vote button,.fa-fy-done{background:#fff;color:#0b0b0b;text-transform:none;letter-spacing:0}
+.fa-save[aria-pressed="true"]{background:var(--fx-ink);color:var(--fx-bg)}
+.fa-now .ph i,.fa-now [data-pp],.fa-fm li.one .n,.fa-fm li.one button.on .tx b{color:inherit}
+.fa-now .pr{background:currentColor}
+.fa-fm li.one .pp,.fa-mix-v .pl{background:var(--fx-ink);color:var(--fx-bg)}
+html.app header .fa-today span{background:var(--fx-ink);color:var(--fx-bg)}
+html.app header .fa-today.seen span i,.fa-today span i{color:inherit}
+.fa-date{color:var(--fx-mute);text-transform:none;letter-spacing:0;font-size:12px}
+.fa-n1{border-color:var(--fx-line)}
+.fa-pick button[aria-pressed="true"]{box-shadow:inset 3px 0 0 var(--fx-ink)}
