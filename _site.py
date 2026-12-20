@@ -21,6 +21,7 @@ e = lambda s: html.escape(s, quote=True)
 
 # slug, sections, tag, title, teaser, image, date (YYYY-MM-DD, or YYYY-MM-DDTHH:MM to go live at a set time; Nairobi), image focus
 STORIES = [
+ ("nairobi-this-weekend-18-20-dec", ["live"], "Nairobi This Weekend", "Nairobi this weekend: 18–20 December", "Konshens at Sarit, SolFest's electronic night, Eric Wainaina's Love + Protest, Odeal and a free Octopizzo block party.", "nw4-odeal-thumb.jpg", "2026-12-18T10:00", "center 30%"),
     ("wizkid-ayra-starr-aeausa-2026-winners", ["news", "music"], "The Wrap", "Wizkid and Ayra Starr each win three at AEAUSA 2026", "Wizkid is Artist of the Year at the 12th African Entertainment Awards USA. Here's every winner.", "wr-wizkid-aeausa-2026.jpg", "2026-12-20T20:45", "center 25%"),
  ("albums-of-the-year-2026", ["features", "music"], "Flavor Feature", "Picking our favourite albums of 2026 took a while. Here are the 19 that made our cut", "Phoebe Bridgers, Ayra Starr, Tinashe, Asake, Bien and 14 more, with where each one charted and what the Grammys made of it.", "aoty26-thumb.jpg", "2026-12-20T17:30", "center 50%"),
  ("wizkid-album-ready-detty-december", ["news", "music"], "The Wrap", "The album is ready. Wizkid just hasn't told us when we're getting it", "He told Lagos on Friday, five days after telling Abuja. His seventh album, Sexy, still has no release date.", "wr-wizkid-album-ready.jpg", "2026-12-20T09:30", "center 30%"),
