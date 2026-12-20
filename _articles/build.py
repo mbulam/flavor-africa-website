@@ -37,7 +37,7 @@ def render(m):
             out.append('<div class="facts2">%s</div>' % "".join('<div><span>%s</span><span>%s</span></div>' % (e(a), e(v)) for a, v in b[1]))
         elif k == "list":  # numbered picks: (n, img or None, title, who, line, text)
             rows = []
-            cls = "tracks posters" if b[1] == "posters" else "tracks"
+            cls = {"posters": "tracks posters", "covers": "tracks posters covers"}.get(b[1], "tracks")
             for it in b[2]:
                 n, img, title, who, line, text = it
                 im = '<img src="%s" alt="%s" loading="lazy">' % (img, e(title)) if img else '<span></span>'

@@ -557,3 +557,5 @@ footer small{grid-column:1/-1;color:var(--mute);font-size:12px;border-top:1px so
 
 /* "The Wrap" label hidden on story cards (15 Dec 2026) */
 .tag.tag-wrap{display:none!important}
+
+.tracks.covers img{box-shadow:none;outline:1px solid rgba(127,127,127,.25)}

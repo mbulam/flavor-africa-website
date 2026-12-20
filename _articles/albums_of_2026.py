@@ -19,7 +19,7 @@ BODY = [
   ("Grammys ceremony", "Sunday 7 February 2027, Los Angeles"),
 ]),
 
-("list", "posters", [
+("list", "covers", [
  ("01", "img/aoty26-phoebe.jpg", "Lost Weekend", "Phoebe Bridgers", "Album · out 14 August · Dead Oceans", [
    "Six years is a long time to wait for a solo record, and <em>Lost Weekend</em> made the wait count. It's her first solo album since <em>Punisher</em> in 2020, and NPR Music put it at No. 1 on its list of the year's best albums.",
    "It's also the biggest commercial moment of her career. The album gave her a first solo No. 1 on the UK Official Albums Chart, the first ever for Dead Oceans, and she celebrated it from a hospital bed while recovering from appendicitis. In America it opened at No. 2 on the Billboard 200 with 118,000 units, behind KATSEYE's <em>WILD</em>. It's up for Album of the Year at the Grammys, one of her seven nominations."]),
