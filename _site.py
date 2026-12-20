@@ -21,6 +21,7 @@ e = lambda s: html.escape(s, quote=True)
 
 # slug, sections, tag, title, teaser, image, date (YYYY-MM-DD, or YYYY-MM-DDTHH:MM to go live at a set time; Nairobi), image focus
 STORIES = [
+ ("albums-of-the-year-2026", ["features", "music"], "Flavor Feature", "Picking our favourite albums of 2026 took a while. Here are the 19 that made our cut", "Phoebe Bridgers, Ayra Starr, Tinashe, Asake, Bien and 14 more, with where each one charted and what the Grammys made of it.", "aoty26-thumb.jpg", "2026-12-20T17:30", "center 50%"),
  ("wizkid-album-ready-detty-december", ["news", "music"], "The Wrap", "The album is ready. Wizkid just hasn't told us when we're getting it", "He told Lagos on Friday, five days after telling Abuja. His seventh album, Sexy, still has no release date.", "wr-wizkid-album-ready.jpg", "2026-12-20T09:30", "center 30%"),
  ("brandy-cape-town-what-fans-deserve", ["features", "music", "live"], "Flavor Feature", "Brandy's Cape Town show has sparked a debate about what fans deserve from international acts", "Fans say they waited hours for about an hour of Brandy, with nothing from Human and new takes on the hits. Pretoria is next.", "bs-brandy-cape-town-live.jpg", "2026-12-15T19:30", "center 15%"),
  ("warren-buffett-will", ["news", "money"], "The Wrap", "Warren Buffett's will is out, and his office staff are in it", "$100 million for his wife, $20 million for each child, and at least $100,000 for every long-serving worker at Berkshire's head office.", "wr-warren-buffett-will.jpg", "2026-12-15T12:50", "center 20%"),
