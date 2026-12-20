@@ -419,18 +419,27 @@
 
     // find each song's preview and cover on Apple Music, three at a time
     var queue = tracks.filter(function (t, i) { return tracks.findIndex(function (u) { return u.k === t.k; }) === i; }), busy = 0, n = 0;
+    // 20 Dec 2026: Apple only answers so many lookups from one phone in a short time, so a song's preview and
+    // cover are saved on the phone for 7 days once found, and a failed lookup is tried once more a bit later.
+    var FMK = "fa-fm-cache", fmc = {};
+    try { fmc = JSON.parse(localStorage.getItem(FMK) || "{}") || {}; } catch (e) { fmc = {}; }
+    function fmSave(k, r) { try { fmc[k] = { s: r.previewUrl, a: r.artworkUrl100 || "", u: r.trackViewUrl || "", d: Date.now() }; localStorage.setItem(FMK, JSON.stringify(fmc)); } catch (e) {} }
+    var retried = {};
     function look(t) {
+      var c = fmc[t.k];
+      if (c && c.s && Date.now() - c.d < 6048e5) {
+        busy++;
+        setTimeout(function () { busy--; apply(t, { previewUrl: c.s, artworkUrl100: c.a, trackViewUrl: c.u }); next(); }, 0);
+        return;
+      }
       busy++;
       var cb = "faFm" + (n++) + Date.now(), s = document.createElement("script"), done = false;
       var want = t.t.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
       var end = function (r) {
         if (done) return; done = true; busy--; try { delete window[cb]; } catch (e) {} s.remove();
-        if (r) {
-          info[t.k] = { src: r.previewUrl, art: (r.artworkUrl100 || "").replace("100x100", "600x600"), url: r.trackViewUrl };
-          var q = t.k.replace(/"/g, '\\"');
-          [].forEach.call(box.querySelectorAll('[data-art="' + q + '"]'), function (a) { if (info[t.k].art && !a.classList.contains("n1")) a.style.backgroundImage = "url('" + info[t.k].art + "')"; });
-          [].forEach.call(box.querySelectorAll('[data-art-bg="' + q + '"]'), function (a) { if (info[t.k].art) a.style.backgroundImage = "url('" + info[t.k].art + "')"; });
-        } else info[t.k] = {};
+        if (r) { fmSave(t.k, r); apply(t, r); }
+        else if (!retried[t.k]) { retried[t.k] = 1; setTimeout(function () { queue.push(t); next(); }, 4000); }
+        else info[t.k] = {};
         next();
       };
       window[cb] = function (d) {
@@ -440,6 +449,14 @@
       s.onerror = function () { end(null); };
       s.src = "https://itunes.apple.com/search?country=ke&entity=song&limit=8&term=" + encodeURIComponent(t.t + " " + t.a.split(/ ft\. | feat\. |, | & /)[0]) + "&callback=" + cb;
       document.body.appendChild(s); setTimeout(function () { end(null); }, 8000);
+    }
+    function apply(t, r) {
+        {
+          info[t.k] = { src: r.previewUrl, art: (r.artworkUrl100 || "").replace("100x100", "600x600"), url: r.trackViewUrl };
+          var q = t.k.replace(/"/g, '\\"');
+          [].forEach.call(box.querySelectorAll('[data-art="' + q + '"]'), function (a) { if (info[t.k].art && !a.classList.contains("n1")) a.style.backgroundImage = "url('" + info[t.k].art + "')"; });
+          [].forEach.call(box.querySelectorAll('[data-art-bg="' + q + '"]'), function (a) { if (info[t.k].art) a.style.backgroundImage = "url('" + info[t.k].art + "')"; });
+        }
     }
     function next() { while (busy < 3 && queue.length) look(queue.shift()); }
     next();
@@ -476,7 +493,7 @@
       if (ti) ti.textContent = t.t; if (ar) ar.textContent = t.a;
       if (im && x.art) { im.src = x.art; im.hidden = false; }
       au.src = x.src; au.currentTime = 0;
-      au.play().catch(function () { toast("Couldn't play that one. Try again."); });
+      au.play().catch(function () { try { au.src = x.src; au.load(); } catch (e) {} au.play().catch(function () { toast("Couldn't play that one. Try again."); }); });
     });
     // "Play this" on Today lands here and starts the No. 1
     window.faPlayNo1 = function () {
