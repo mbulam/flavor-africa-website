@@ -1,5 +1,5 @@
 {
-  "_how": "Flavor Trivia (added 16 Nov 2026). One set per date (Nairobi time). Each set: theme, img (photo for the card), qs = 10 questions. Each question: q, a (4 options), c (index of the right option, 0-3), x (one line shown after answering), s (optional story slug for 'Read our story'). Every answer checked against 2+ sources before it goes in. Week: Mon Music, Tue Art & Film, Wed African Business, Thu Countries, Fri Awards, Sat Sport, Sun History. A day with no set simply hides the Trivia card.",
+  "_how": "Flavor Trivia (added 16 Nov 2026). One set per date (Nairobi time). Each set: theme, img (photo for the card), qs = 10 questions. Each question: q, a (4 options), c (index of the right option, 0-3), x (one line shown after answering), s (optional story slug for 'Read our story'). Every answer checked against 2+ sources before it goes in. Week: Mon Music, Tue Art & Film, Wed Pop Culture, Thu Countries, Fri Awards, Sat Sport, Sun History. A day with no set simply hides the Trivia card.",
   "sets": {
     "2026-11-16": {
       "theme": "Music",
@@ -3300,7 +3300,7 @@
       "img": "img/dn-wizkid.jpg",
       "qs": [
         {
-          "q": "Wizkid and Rema's first official song together is called\u2026",
+          "q": "Wizkid and Rema's first official song together is called…",
           "a": [
             "Feel Alright",
             "Calm Down Again",
@@ -3368,18 +3368,18 @@
           "x": "He was born with albinism and traces his family back to Sundiata Keita, who founded the Mali Empire."
         },
         {
-          "q": "Ces\u00e1ria \u00c9vora, the barefoot diva of morna, was from which country?",
+          "q": "Cesária Évora, the barefoot diva of morna, was from which country?",
           "a": [
             "Cabo Verde",
             "Angola",
             "Mozambique",
-            "S\u00e3o Tom\u00e9 and Pr\u00edncipe"
+            "São Tomé and Príncipe"
           ],
           "c": 0,
           "x": "She won a Grammy in 2004 for the album Voz d'Amor."
         },
         {
-          "q": "Eric Wainaina's \"Nchi ya Kitu Kidogo\" is a song about\u2026",
+          "q": "Eric Wainaina's \"Nchi ya Kitu Kidogo\" is a song about…",
           "a": [
             "Love",
             "Drought",
@@ -3403,7 +3403,7 @@
         {
           "q": "Magic System, the group behind \"Premier Gaou\", is from which country?",
           "a": [
-            "C\u00f4te d'Ivoire",
+            "Côte d'Ivoire",
             "Cameroon",
             "Ghana",
             "Togo"
@@ -3418,7 +3418,7 @@
       "img": "img/wr-cca-odyssey-cast.jpg",
       "qs": [
         {
-          "q": "Sophie Okonedo, up for a Critics Choice award this year, was Oscar-nominated for playing Tatiana Rusesabagina in\u2026",
+          "q": "Sophie Okonedo, up for a Critics Choice award this year, was Oscar-nominated for playing Tatiana Rusesabagina in…",
           "a": [
             "The Constant Gardener",
             "Blood Diamond",
@@ -3441,7 +3441,7 @@
           "x": "Isaac Nabwana made it in Wakaliga, a slum in Kampala, for under $200. Hence the name Wakaliwood."
         },
         {
-          "q": "Beyonc\u00e9 sampled Chimamanda Ngozi Adichie's talk \"We Should All Be Feminists\" on which song?",
+          "q": "Beyoncé sampled Chimamanda Ngozi Adichie's talk \"We Should All Be Feminists\" on which song?",
           "a": [
             "Formation",
             "***Flawless",
@@ -3452,7 +3452,7 @@
           "x": "The talk was a TEDx talk, and it later became a short book."
         },
         {
-          "q": "\"The River and the Source\", a Kenyan set book for years, was written by\u2026",
+          "q": "\"The River and the Source\", a Kenyan set book for years, was written by…",
           "a": [
             "Grace Ogot",
             "Marjorie Oludhe Macgoye",
@@ -3485,7 +3485,7 @@
           "x": "EbonyLife has signed deals with Netflix, Sony and AMC."
         },
         {
-          "q": "Ben Enwonwu's portrait nicknamed the \"African Mona Lisa\" is called\u2026",
+          "q": "Ben Enwonwu's portrait nicknamed the \"African Mona Lisa\" is called…",
           "a": [
             "Tutu",
             "Anyanwu",
@@ -3493,10 +3493,10 @@
             "Negritude"
           ],
           "c": 0,
-          "x": "It's a 1974 painting of an Ife princess. A version turned up in a London flat and sold at Bonhams in 2018 for \u00a31.2 million."
+          "x": "It's a 1974 painting of an Ife princess. A version turned up in a London flat and sold at Bonhams in 2018 for £1.2 million."
         },
         {
-          "q": "Daniel Kaluuya, whose parents are Ugandan, won his Oscar for\u2026",
+          "q": "Daniel Kaluuya, whose parents are Ugandan, won his Oscar for…",
           "a": [
             "Get Out",
             "Black Panther",
@@ -3535,7 +3535,7 @@
       "img": "img/aj-dazn.jpg",
       "qs": [
         {
-          "q": "Anthony Joshua's 2022 deal with DAZN didn't just move his fights. It also made him\u2026",
+          "q": "Anthony Joshua's 2022 deal with DAZN didn't just move his fights. It also made him…",
           "a": [
             "A shareholder in DAZN",
             "Sky Sports' boxing pundit",
@@ -3570,7 +3570,7 @@
           "x": "He stepped down after 12 years, the most the rules allow. His foundation gives $5,000 seed grants to young African entrepreneurs."
         },
         {
-          "q": "Equity Bank started out in 1984 as a\u2026",
+          "q": "Equity Bank started out in 1984 as a…",
           "a": [
             "Building society",
             "Savings club for teachers",
@@ -3603,7 +3603,7 @@
           "x": "It bought into Tencent in 2001, back when Tencent was a small start-up."
         },
         {
-          "q": "Patrice Motsepe, now CAF president, made his fortune in\u2026",
+          "q": "Patrice Motsepe, now CAF president, made his fortune in…",
           "a": [
             "Mining",
             "Banking",
@@ -3636,7 +3636,7 @@
           "x": "It got there with a round led by Development Partners International, with Google's Africa fund also in."
         },
         {
-          "q": "The Daily Nation was started by\u2026",
+          "q": "The Daily Nation was started by…",
           "a": [
             "Jomo Kenyatta",
             "The Aga Khan",
@@ -3664,7 +3664,7 @@
           "x": "It's an old volcano, and its highest peak, Wagagai, is on the Ugandan side."
         },
         {
-          "q": "Thieboudienne, rice cooked with fish and tomato, is the national dish of\u2026",
+          "q": "Thieboudienne, rice cooked with fish and tomato, is the national dish of…",
           "a": [
             "Ghana",
             "Senegal",
@@ -3686,7 +3686,7 @@
           "x": "Pula means rain in Setswana, which tells you how much rain matters there."
         },
         {
-          "q": "Asmara is the capital of\u2026",
+          "q": "Asmara is the capital of…",
           "a": [
             "Djibouti",
             "Somalia",
@@ -3716,7 +3716,7 @@
             "Kisumu"
           ],
           "c": 2,
-          "x": "It covers only a little over 200 km\u00b2."
+          "x": "It covers only a little over 200 km²."
         },
         {
           "q": "Which country calls itself \"The Warm Heart of Africa\"?",
@@ -3730,7 +3730,7 @@
           "x": "The nickname is about how welcoming people are."
         },
         {
-          "q": "The name Tanzania joins Tanganyika with\u2026",
+          "q": "The name Tanzania joins Tanganyika with…",
           "a": [
             "Zambia",
             "Zanzibar",
@@ -3752,7 +3752,7 @@
           "x": "It rises in the Aberdares and reaches the Indian Ocean in Tana River County."
         },
         {
-          "q": "Libreville and Freetown both mean \"free town\". Libreville is the capital of\u2026",
+          "q": "Libreville and Freetown both mean \"free town\". Libreville is the capital of…",
           "a": [
             "Sierra Leone",
             "Liberia",
@@ -3805,7 +3805,7 @@
           "s": "miss-universe-2026-jennifer-barreto"
         },
         {
-          "q": "Damon Galgut won the Booker Prize in 2021 with\u2026",
+          "q": "Damon Galgut won the Booker Prize in 2021 with…",
           "a": [
             "The Good Doctor",
             "In a Strange Room",
@@ -3821,7 +3821,7 @@
             "Senegal",
             "Cameroon",
             "Mali",
-            "C\u00f4te d'Ivoire"
+            "Côte d'Ivoire"
           ],
           "c": 0,
           "x": "He was 31, and the first writer from sub-Saharan Africa to win it."
@@ -3871,7 +3871,7 @@
           "x": "France sent 26 royal treasures back to Benin in 2021, and the film follows them home."
         },
         {
-          "q": "Ang\u00e9lique Kidjo won Sweden's Polar Music Prize in which year?",
+          "q": "Angélique Kidjo won Sweden's Polar Music Prize in which year?",
           "a": [
             "2009",
             "2015",
@@ -3879,7 +3879,7 @@
             "2026"
           ],
           "c": 2,
-          "x": "She shared the year's prize with Island Records founder Chris Blackwell and Estonian composer Arvo P\u00e4rt."
+          "x": "She shared the year's prize with Island Records founder Chris Blackwell and Estonian composer Arvo Pärt."
         }
       ]
     },
@@ -3893,7 +3893,7 @@
             "Didier Deschamps",
             "Philippe Diallo",
             "Zinedine Zidane",
-            "No\u00ebl Le Gra\u00ebt"
+            "Noël Le Graët"
           ],
           "c": 1,
           "x": "Japan's Kohzo Tashima is the other challenger. The vote is in Rabat on 18 March.",
@@ -3903,7 +3903,7 @@
           "q": "The last time a sitting FIFA president lost an election was 1974. Who beat him?",
           "a": [
             "Sepp Blatter",
-            "Jo\u00e3o Havelange",
+            "João Havelange",
             "Jules Rimet",
             "Issa Hayatou"
           ],
@@ -3938,7 +3938,7 @@
           "q": "Who won the Africa Cup of Nations played in early 2024?",
           "a": [
             "Nigeria",
-            "C\u00f4te d'Ivoire",
+            "Côte d'Ivoire",
             "South Africa",
             "Senegal"
           ],
@@ -4018,7 +4018,7 @@
           "x": "She was already an older woman when she rallied people against hut taxes and forced labour, and the British exiled her to Kisii in western Kenya."
         },
         {
-          "q": "The Nok culture, famous for its terracotta heads, was in present-day\u2026",
+          "q": "The Nok culture, famous for its terracotta heads, was in present-day…",
           "a": [
             "Ghana",
             "Mali",
@@ -4073,7 +4073,7 @@
           "x": "Tens of thousands left, many of them for Britain."
         },
         {
-          "q": "At Isandlwana in 1879, the Zulu army defeated\u2026",
+          "q": "At Isandlwana in 1879, the Zulu army defeated…",
           "a": [
             "The British",
             "The Boers",
@@ -4095,7 +4095,7 @@
           "x": "UNESCO made it a World Heritage Site in 2017."
         },
         {
-          "q": "Kenya's first multiparty election after the 1991 change was held in\u2026",
+          "q": "Kenya's first multiparty election after the 1991 change was held in…",
           "a": [
             "1992",
             "1997",
@@ -4123,115 +4123,118 @@
       "img": "img/sm-manu-stage.jpg",
       "qs": [
         {
-          "q": "Brandy opened her South African run on 14 December at which Cape Town venue?",
+          "q": "Billboard's year-end charts are out. Who's the Top Artist of 2026?",
           "a": [
-            "Cape Town Stadium",
-            "Kirstenbosch Gardens",
-            "Artscape Theatre",
-            "GrandWest's Grand Arena"
-          ],
-          "c": 3,
-          "x": "It was the first of three shows. A lot of fans said they waited hours for about an hour of Brandy.",
-          "s": "brandy-cape-town-what-fans-deserve"
-        },
-        {
-          "q": "Koffi Olomide's band, the one Fally Ipupa came up through, is called…",
-          "a": [
-            "Wenge Musica",
-            "Quartier Latin",
-            "Zaïko Langa Langa",
-            "TPOK Jazz"
+            "Sabrina Carpenter",
+            "Taylor Swift",
+            "Bad Bunny",
+            "Morgan Wallen"
           ],
           "c": 1,
-          "x": "Koffi started Quartier Latin International in 1986."
+          "x": "Swift took the top spot again, and Tyla ruled the Afrobeats charts for another year.",
+          "s": "billboard-year-end-charts-2026"
         },
         {
-          "q": "\"Jambo Bwana\", the song every visitor to the coast ends up hearing, was first recorded in 1982 by…",
+          "q": "Rosé's 2024 smash \"APT.\" is a duet with which singer?",
           "a": [
-            "Safari Sound Band",
-            "Simba Wanyika",
-            "Them Mushrooms",
-            "Les Wanyika"
-          ],
-          "c": 2,
-          "x": "Boney M. put out their own version, \"Jambo – Hakuna Matata\", in 1983."
-        },
-        {
-          "q": "Burna Boy's 2019 album, his first to get a Grammy nomination, was called…",
-          "a": [
-            "Timeless",
-            "Made in Lagos",
-            "Mr Money with the Vibe",
-            "African Giant"
-          ],
-          "c": 3,
-          "x": "It lost Best World Music Album to Angélique Kidjo, who dedicated her win to him."
-        },
-        {
-          "q": "Benga legend D.O. Misiani led which band?",
-          "a": [
-            "Super Mazembe",
-            "Shirati Jazz",
-            "Orchestra Virunga",
-            "Maroon Commandos"
-          ],
-          "c": 1,
-          "x": "Misiani was born in Tanzania but made his name in Kenya."
-        },
-        {
-          "q": "Orchestra Super Mazembe, famous in Kenya for \"Shauri Yako\" and \"Kasongo\", came to Nairobi from which country, then called Zaire?",
-          "a": [
-            "Tanzania",
-            "Uganda",
-            "DR Congo",
-            "Rwanda"
-          ],
-          "c": 2,
-          "x": "They arrived in the mid-1970s and became one of Nairobi's best-known Congolese bands."
-        },
-        {
-          "q": "Wizkid's \"Ojuelegba\" is named after a busy part of which city?",
-          "a": [
-            "Accra",
-            "Ibadan",
-            "Abuja",
-            "Lagos"
-          ],
-          "c": 3,
-          "x": "Drake and Skepta got on the remix in 2015."
-        },
-        {
-          "q": "Stromae grew up in Belgium. Where was his father from?",
-          "a": [
-            "DR Congo",
-            "Rwanda",
-            "Burundi",
-            "Cameroon"
-          ],
-          "c": 1,
-          "x": "His father was killed in the 1994 genocide, and Stromae has sung about growing up without him."
-        },
-        {
-          "q": "Mulatu Astatke is known as the father of…",
-          "a": [
-            "Highlife",
-            "Ethio-jazz",
-            "Soukous",
-            "Afrobeat"
-          ],
-          "c": 1,
-          "x": "His music is all over Jim Jarmusch's 2005 film Broken Flowers."
-        },
-        {
-          "q": "What's Nameless's real name?",
-          "a": [
-            "David Mathenge",
-            "Kevin Bahati",
-            "Charles Njagua",
-            "Paul Nunda"
+            "Bruno Mars",
+            "Ed Sheeran",
+            "The Weeknd",
+            "Charlie Puth"
           ],
           "c": 0,
-          "x": "He studied architecture at the University of Nairobi while his music took off."
+          "x": "The song is named after a Korean drinking game Rosé plays with her friends back home."
+        },
+        {
+          "q": "\"That's that me espresso\" is a line from whose 2024 hit?",
+          "a": [
+            "Olivia Rodrigo",
+            "Chappell Roan",
+            "Sabrina Carpenter",
+            "Doja Cat"
+          ],
+          "c": 2,
+          "x": "She first performed it at Coachella, and it went to No. 1 on Spotify's global chart within weeks."
+        },
+        {
+          "q": "Which Kendrick Lamar song won Record and Song of the Year at the 2025 Grammys?",
+          "a": [
+            "HUMBLE.",
+            "Not Like Us",
+            "Euphoria",
+            "Squabble Up"
+          ],
+          "c": 1,
+          "x": "The Drake diss swept all five categories it was up for that night."
+        },
+        {
+          "q": "Jay-Z is headlining the halftime show at which Super Bowl?",
+          "a": [
+            "Super Bowl LIX",
+            "Super Bowl LX",
+            "Super Bowl LXI",
+            "Super Bowl LXII"
+          ],
+          "c": 2,
+          "x": "It lands in the 30th-anniversary year of his debut album, Reasonable Doubt.",
+          "s": "jay-z-super-bowl-lxi"
+        },
+        {
+          "q": "In June 2023, Burna Boy became the first African artist to sell out which 80,000-capacity venue?",
+          "a": [
+            "Wembley Stadium",
+            "London Stadium",
+            "The O2",
+            "Emirates Stadium"
+          ],
+          "c": 1,
+          "x": "It was also the first time an African artist had headlined a UK stadium on their own."
+        },
+        {
+          "q": "Ayra Starr's breakout hit \"Rush\" came out in which year?",
+          "a": [
+            "2020",
+            "2021",
+            "2022",
+            "2023"
+          ],
+          "c": 2,
+          "x": "It dropped in September 2022 and got her a first Grammy nomination."
+        },
+        {
+          "q": "Davido's 2023 album, the one with \"Unavailable\" on it, is called…",
+          "a": [
+            "A Better Time",
+            "Timeless",
+            "5ive",
+            "Good Time"
+          ],
+          "c": 1,
+          "x": "It came out on 31 March 2023 and passed a billion streams within months."
+        },
+        {
+          "q": "Tems set a Billboard record for a solo African song with 30 weeks on the Hot 100. Which song?",
+          "a": [
+            "Free Mind",
+            "Me & U",
+            "Love Me JeJe",
+            "What You Need"
+          ],
+          "c": 3,
+          "x": "No solo African song had stayed on the Hot 100 that long before.",
+          "s": "tems-what-you-need-record"
+        },
+        {
+          "q": "Wizkid says his seventh album is finished. What's it called?",
+          "a": [
+            "Morayo",
+            "Sexy",
+            "Ayo",
+            "Starboy"
+          ],
+          "c": 1,
+          "x": "He's told fans in Abuja and Lagos it's done, but there's still no release date.",
+          "s": "wizkid-album-ready-detty-december"
         }
       ]
     },
