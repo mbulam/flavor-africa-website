@@ -91,7 +91,7 @@
   var X = "";
 
   // Trivia's own page (v3, 16 Nov 2026): the app's photo card, numbers strip and rows, plus "Remind me"
-  // new week from 28 Dec 2026; "Coming up" uses the theme of the set already loaded for that date when there is one
+  // new week from 21 Dec 2026; "Coming up" uses the theme of the set already loaded for that date when there is one
   var WEEK = [["Sunday", "Mixed Bag", "Weekly leaderboard results"], ["Monday", "KE Music", ""], ["Tuesday", "Sitcom Night", ""], ["Wednesday", "Pop Culture", ""], ["Thursday", "Magical Kenya", ""], ["Friday", "Movie Night", ""], ["Saturday", "Sport", ""]];
   var BELL = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16V11a6 6 0 1 1 12 0v5l1.5 2h-15z"/><path d="M10 20.5a2 2 0 0 0 4 0"/></svg>';
   function remindable() { return R.classList.contains("app") && window.faRemind && window.faRemind.ok; }

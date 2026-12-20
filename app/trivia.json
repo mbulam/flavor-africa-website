@@ -1,5 +1,5 @@
 {
-  "_how": "Flavor Trivia (added 16 Nov 2026). One set per date (Nairobi time). Each set: theme, img (photo for the card), qs = 10 questions. Each question: q, a (4 options), c (index of the right option, 0-3), x (one line shown after answering), s (optional story slug for 'Read our story'). Every answer checked against 2+ sources before it goes in. Week (from 28 Dec 2026): Mon KE Music, Tue Sitcom Night (one show per week, global or Kenyan; theme label stays 'Sitcom Night', the show is named in the questions), Wed Pop Culture, Thu Magical Kenya, Fri Movie Night, Sat Sport, Sun Mixed Bag (leaderboard day). Before 28 Dec: Mon Music, Tue Art & Film, Wed Pop Culture, Thu Countries, Fri Awards, Sat Sport, Sun History. A day with no set simply hides the Trivia card.",
+  "_how": "Flavor Trivia (added 16 Nov 2026). One set per date (Nairobi time). Each set: theme, img (photo for the card), qs = 10 questions. Each question: q, a (4 options), c (index of the right option, 0-3), x (one line shown after answering), s (optional story slug for 'Read our story'). Every answer checked against 2+ sources before it goes in. Week (from 21 Dec 2026): Mon KE Music, Tue Sitcom Night (one show per week, global or Kenyan; theme label stays 'Sitcom Night', the show is named in the questions), Wed Pop Culture, Thu Magical Kenya, Fri Movie Night, Sat Sport, Sun Mixed Bag (leaderboard day). Before 21 Dec: Mon Music, Tue Art & Film, Wed Pop Culture, Thu Countries, Fri Awards, Sat Sport, Sun History. A day with no set simply hides the Trivia card.",
   "sets": {
     "2026-11-16": {
       "theme": "Music",
@@ -4119,239 +4119,234 @@
       ]
     },
     "2026-12-21": {
-      "theme": "Music",
-      "img": "img/sm-manu-stage.jpg",
+      "theme": "KE Music",
+      "img": "img/nns-bien.jpg",
       "qs": [
         {
-          "q": "Billboard's year-end charts are out. Who's the Top Artist of 2026?",
+          "q": "Sauti Sol's collab album Afrikan Sauce, with Burna Boy and Tiwa Savage on it, came out in which year?",
           "a": [
-            "Sabrina Carpenter",
-            "Taylor Swift",
-            "Bad Bunny",
-            "Morgan Wallen"
+            "2015",
+            "2017",
+            "2019",
+            "2021"
           ],
-          "c": 1,
-          "x": "Swift took the top spot again, and Tyla ruled the Afrobeats charts for another year.",
-          "s": "billboard-year-end-charts-2026"
+          "c": 2,
+          "x": "It landed on 31 January 2019, led by the Patoranking single \"Melanin\"."
         },
         {
-          "q": "Rosé's 2024 smash \"APT.\" is a duet with which singer?",
+          "q": "Sauti Sol's \"Melanin\" features which Nigerian star?",
           "a": [
-            "Bruno Mars",
-            "Ed Sheeran",
-            "The Weeknd",
-            "Charlie Puth"
+            "Burna Boy",
+            "Patoranking",
+            "Tiwa Savage",
+            "Davido"
+          ],
+          "c": 1,
+          "x": "It dropped in November 2017 as the first single from Afrikan Sauce."
+        },
+        {
+          "q": "\"Wamlambez\" had the whole country shouting back \"Wamnyonyez\". Which group made it?",
+          "a": [
+            "Ethic",
+            "Mbogi Genje",
+            "Sailors",
+            "Boondocks Gang"
+          ],
+          "c": 2,
+          "x": "Sailors dropped it in April 2019 and it became gengetone's biggest anthem."
+        },
+        {
+          "q": "Otile Brown's \"Dusuma\" is a duet with which singer?",
+          "a": [
+            "Meddy",
+            "Rayvanny",
+            "Jux",
+            "Harmonize"
           ],
           "c": 0,
-          "x": "The song is named after a Korean drinking game Rosé plays with her friends back home."
+          "x": "It was Kenya's most-watched song on YouTube in 2020, helped along by the Dusuma dance challenge."
         },
         {
-          "q": "\"That's that me espresso\" is a line from whose 2024 hit?",
+          "q": "What's the name of Bien's debut solo album?",
           "a": [
-            "Olivia Rodrigo",
-            "Chappell Roan",
-            "Sabrina Carpenter",
-            "Doja Cat"
+            "Midnight Train",
+            "Alusa Why Are You Topless?",
+            "Afrikan Sauce",
+            "Live and Die in Afrika"
+          ],
+          "c": 1,
+          "x": "It came out in November 2023. The other three are Sauti Sol albums."
+        },
+        {
+          "q": "Femi One's viral hit \"Utawezana\" features which rapper?",
+          "a": [
+            "Khaligraph Jones",
+            "Trio Mio",
+            "Mejja",
+            "Ssaru"
           ],
           "c": 2,
-          "x": "She first performed it at Coachella, and it went to No. 1 on Spotify's global chart within weeks."
+          "x": "It blew up in 2020, with a dance challenge going everywhere."
         },
         {
-          "q": "Which Kendrick Lamar song won Record and Song of the Year at the 2025 Grammys?",
+          "q": "Bien's song \"Finale\" is a collab with which Tanzanian star?",
           "a": [
-            "HUMBLE.",
-            "Not Like Us",
-            "Euphoria",
-            "Squabble Up"
+            "Diamond Platnumz",
+            "Alikiba",
+            "Harmonize",
+            "Marioo"
           ],
           "c": 1,
-          "x": "The Drake diss swept all five categories it was up for that night."
+          "x": "Bien and Alikiba wrote it together. It's a late-night, football-and-friends kind of song."
         },
         {
-          "q": "Jay-Z is headlining the halftime show at which Super Bowl?",
+          "q": "\"Mungu Pekee\" was part of whose big 2016 comeback?",
           "a": [
-            "Super Bowl LIX",
-            "Super Bowl LX",
-            "Super Bowl LXI",
-            "Super Bowl LXII"
+            "Nameless",
+            "Jua Cali",
+            "Nyashinski",
+            "Khaligraph Jones"
           ],
           "c": 2,
-          "x": "It lands in the 30th-anniversary year of his debut album, Reasonable Doubt.",
-          "s": "jay-z-super-bowl-lxi"
+          "x": "He'd spent years in the US after Kleptomaniax before coming back with \"Now You Know\" and \"Mungu Pekee\"."
         },
         {
-          "q": "In June 2023, Burna Boy became the first African artist to sell out which 80,000-capacity venue?",
+          "q": "Tanasha Donna's hit \"Gere\" features which Tanzanian star?",
           "a": [
-            "Wembley Stadium",
-            "London Stadium",
-            "The O2",
-            "Emirates Stadium"
+            "Diamond Platnumz",
+            "Alikiba",
+            "Rayvanny",
+            "Mbosso"
           ],
-          "c": 1,
-          "x": "It was also the first time an African artist had headlined a UK stadium on their own."
+          "c": 0,
+          "x": "It came out in 2020 and pulled a million YouTube views in about 14 hours."
         },
         {
-          "q": "Ayra Starr's breakout hit \"Rush\" came out in which year?",
+          "q": "Kaka Empire, home to Femi One, is the label started by which rapper?",
           "a": [
-            "2020",
-            "2021",
-            "2022",
-            "2023"
+            "Khaligraph Jones",
+            "Octopizzo",
+            "King Kaka",
+            "Nonini"
           ],
           "c": 2,
-          "x": "It dropped in September 2022 and got her a first Grammy nomination."
-        },
-        {
-          "q": "Davido's 2023 album, the one with \"Unavailable\" on it, is called…",
-          "a": [
-            "A Better Time",
-            "Timeless",
-            "5ive",
-            "Good Time"
-          ],
-          "c": 1,
-          "x": "It came out on 31 March 2023 and passed a billion streams within months."
-        },
-        {
-          "q": "Tems set a Billboard record for a solo African song with 30 weeks on the Hot 100. Which song?",
-          "a": [
-            "Free Mind",
-            "Me & U",
-            "Love Me JeJe",
-            "What You Need"
-          ],
-          "c": 3,
-          "x": "No solo African song had stayed on the Hot 100 that long before.",
-          "s": "tems-what-you-need-record"
-        },
-        {
-          "q": "Wizkid says his seventh album is finished. What's it called?",
-          "a": [
-            "Morayo",
-            "Sexy",
-            "Ayo",
-            "Starboy"
-          ],
-          "c": 1,
-          "x": "He's told fans in Abuja and Lagos it's done, but there's still no release date.",
-          "s": "wizkid-album-ready-detty-december"
+          "x": "King Kaka, real name Kennedy Ombima, built it into a label, a clothing line and even a water brand. It signed a deal with Universal Music East Africa in 2026."
         }
       ]
     },
     "2026-12-22": {
-      "theme": "Art & Film",
-      "img": "img/itw-lupita.jpg",
+      "theme": "Sitcom Night",
+      "img": "img/mil-crowd.jpg",
       "qs": [
         {
-          "q": "Which film won Best Picture at the 2025 Oscars?",
+          "q": "Friends first. What's the name of the coffee shop where the gang hangs out?",
           "a": [
-            "The Brutalist",
-            "Conclave",
-            "Anora",
-            "Wicked"
-          ],
-          "c": 2,
-          "x": "It won five Oscars that night, and Sean Baker took four of them himself."
-        },
-        {
-          "q": "Netflix's \"Blood & Water\" is set at a fancy private school in which city?",
-          "a": [
-            "Johannesburg",
-            "Cape Town",
-            "Durban",
-            "Lagos"
+            "MacLaren's",
+            "Central Perk",
+            "Monk's Café",
+            "The Max"
           ],
           "c": 1,
-          "x": "Parkhurst College isn't real. Much of it was filmed at the University of Cape Town."
+          "x": "The famous orange couch was found in a Warner Bros. basement."
         },
         {
-          "q": "Who plays Wednesday Addams in Netflix's \"Wednesday\"?",
+          "q": "In Friends, what does Ross do for a living?",
           "a": [
-            "Jenna Ortega",
-            "Zendaya",
-            "Millie Bobby Brown",
-            "Florence Pugh"
+            "Paleontologist",
+            "Chef",
+            "Masseur",
+            "Actor"
           ],
           "c": 0,
-          "x": "The show follows her at Nevermore Academy, a boarding school for outcasts."
+          "x": "He works at a museum first, then teaches paleontology at NYU."
         },
         {
-          "q": "Who plays Elphaba, the green witch, in \"Wicked\"?",
+          "q": "Which Friends character's chat-up line is \"How you doin'?\"",
           "a": [
-            "Ariana Grande",
-            "Cynthia Erivo",
-            "Lupita Nyong'o",
-            "Jennifer Hudson"
-          ],
-          "c": 1,
-          "x": "Ariana Grande plays Glinda opposite her, and Erivo got a Best Actress Oscar nomination for the role."
-        },
-        {
-          "q": "Pixar's \"Inside Out 2\" brought in which big new emotion?",
-          "a": [
-            "Jealousy",
-            "Anxiety",
-            "Guilt",
-            "Pride"
-          ],
-          "c": 1,
-          "x": "Anxiety arrives with Envy, Ennui and Embarrassment when Riley turns 13."
-        },
-        {
-          "q": "In October 2025, thieves stole French crown jewels from which Paris museum?",
-          "a": [
-            "Musée d'Orsay",
-            "The Louvre",
-            "Centre Pompidou",
-            "Palace of Versailles"
-          ],
-          "c": 1,
-          "x": "They used a furniture lift to reach a window and were in and out in minutes."
-        },
-        {
-          "q": "Beyoncé's 2020 visual album \"Black Is King\" was inspired by which Disney film?",
-          "a": [
-            "Coming 2 America",
-            "The Lion King",
-            "Black Panther",
-            "Moana"
-          ],
-          "c": 1,
-          "x": "It was built on her Lion King album The Gift and shot partly in South Africa and West Africa."
-        },
-        {
-          "q": "Omar Sy plays a gentleman thief in which Netflix series?",
-          "a": [
-            "Money Heist",
-            "Lupin",
-            "Elite",
-            "Narcos"
-          ],
-          "c": 1,
-          "x": "Critics loved Part 4, though fans were more split.",
-          "s": "the-verdict-lupin-part-4"
-        },
-        {
-          "q": "\"Squid Game\" comes from which country?",
-          "a": [
-            "Japan",
-            "China",
-            "South Korea",
-            "Thailand"
+            "Chandler",
+            "Ross",
+            "Joey",
+            "Gunther"
           ],
           "c": 2,
-          "x": "The first season landed on Netflix in September 2021."
+          "x": "Joey Tribbiani, the soap actor, uses it on pretty much everyone."
         },
         {
-          "q": "Who painted \"The Starry Night\"?",
+          "q": "Rachel leaves Central Perk for fashion. Which big label does she end up at?",
           "a": [
-            "Claude Monet",
-            "Vincent van Gogh",
-            "Pablo Picasso",
-            "Salvador Dalí"
+            "Gucci",
+            "Calvin Klein",
+            "Ralph Lauren",
+            "Versace"
+          ],
+          "c": 2,
+          "x": "She starts at Bloomingdale's first. Ralph Lauren even makes a cameo."
+        },
+        {
+          "q": "Phoebe's most famous Friends song is about a smelly what?",
+          "a": [
+            "Dog",
+            "Cat",
+            "Goat",
+            "Roommate"
           ],
           "c": 1,
-          "x": "He painted it in 1889 from his room at an asylum in Saint-Rémy, in the south of France."
+          "x": "\"Smelly Cat\" is only a few simple chords. Lisa Kudrow wasn't big on guitar lessons."
+        },
+        {
+          "q": "What's Chandler's surname?",
+          "a": [
+            "Geller",
+            "Bing",
+            "Tribbiani",
+            "Buffay"
+          ],
+          "c": 1,
+          "x": "Geller is Ross and Monica, Tribbiani is Joey and Buffay is Phoebe."
+        },
+        {
+          "q": "How many seasons of Friends were there?",
+          "a": [
+            "8",
+            "9",
+            "10",
+            "12"
+          ],
+          "c": 2,
+          "x": "It ran on NBC from September 1994 to May 2004."
+        },
+        {
+          "q": "Joey and Chandler share their flat with two pets. What are they?",
+          "a": [
+            "A cat and a dog",
+            "A chick and a duck",
+            "Two goldfish",
+            "A monkey and a parrot"
+          ],
+          "c": 1,
+          "x": "Joey bought the chick, and Chandler came home from the shelter with a duck too."
+        },
+        {
+          "q": "Who played Rachel Green?",
+          "a": [
+            "Courteney Cox",
+            "Lisa Kudrow",
+            "Jennifer Aniston",
+            "Jennifer Lopez"
+          ],
+          "c": 2,
+          "x": "Courteney Cox played Monica and Lisa Kudrow played Phoebe."
+        },
+        {
+          "q": "When Ross shouts \"Pivot!\", what is he trying to get up the stairs?",
+          "a": [
+            "A couch",
+            "A fridge",
+            "A piano",
+            "A bed"
+          ],
+          "c": 0,
+          "x": "The couch ends up cut in half, and the shop gives him four dollars' credit."
         }
       ]
     },
@@ -4474,236 +4469,234 @@
       ]
     },
     "2026-12-24": {
-      "theme": "Countries",
-      "img": "img/nns-matatu.jpg",
+      "theme": "Magical Kenya",
+      "img": "img/nw-skyline.jpg",
       "qs": [
         {
-          "q": "Since 2023, which country has the most people in the world?",
+          "q": "Diani Beach is in which county?",
           "a": [
-            "China",
-            "India",
-            "United States",
-            "Indonesia"
+            "Mombasa",
+            "Kilifi",
+            "Kwale",
+            "Lamu"
+          ],
+          "c": 2,
+          "x": "It's about 30 km south of Mombasa, and it's won Africa's Leading Beach Destination more than once."
+        },
+        {
+          "q": "During the Great Migration, wildebeest brave crocodiles to cross which river?",
+          "a": [
+            "Tana",
+            "Athi",
+            "Mara",
+            "Galana"
+          ],
+          "c": 2,
+          "x": "The crossings usually peak in the Maasai Mara between July and October."
+        },
+        {
+          "q": "In Sheng, your \"mbogi\" is your…",
+          "a": [
+            "Crew",
+            "Money",
+            "Phone",
+            "Shoes"
+          ],
+          "c": 0,
+          "x": "Crew, squad, your people. Mbogi Genje took the word all the way to the charts."
+        },
+        {
+          "q": "In which park near Naivasha can you cycle past zebras and giraffes?",
+          "a": [
+            "Tsavo East",
+            "Hell's Gate",
+            "Amboseli",
+            "Meru"
           ],
           "c": 1,
-          "x": "UN figures had India passing China in April 2023."
+          "x": "It's one of the few parks in Kenya you can explore on foot or by bike."
         },
         {
-          "q": "Which country is home to Machu Picchu?",
+          "q": "True or cap: Mount Kenya is Africa's second-highest mountain.",
           "a": [
-            "Mexico",
-            "Peru",
-            "Chile",
-            "Colombia"
+            "True",
+            "Cap, it's the highest",
+            "Cap, it's third",
+            "Cap, it's fifth"
+          ],
+          "c": 0,
+          "x": "It stands at 5,199 m. Only Kilimanjaro is higher."
+        },
+        {
+          "q": "Which town has a big arch reading \"Home of Champions\"?",
+          "a": [
+            "Kericho",
+            "Iten",
+            "Nyeri",
+            "Machakos"
           ],
           "c": 1,
-          "x": "The Inca citadel sits high in the Andes above the Urubamba valley."
+          "x": "Iten in Elgeyo-Marakwet. World Athletics made it a Heritage Landmark in 2019."
         },
         {
-          "q": "What's the capital of Australia?",
+          "q": "Which lake's national park is best known for its huge flamingo flocks?",
           "a": [
-            "Sydney",
-            "Melbourne",
-            "Canberra",
-            "Perth"
+            "Lake Nakuru",
+            "Lake Naivasha",
+            "Lake Victoria",
+            "Lake Turkana"
           ],
-          "c": 2,
-          "x": "Canberra was picked partly as a compromise between Sydney and Melbourne."
+          "c": 0,
+          "x": "Rising water since 2014 pushed many flamingos to other lakes, but Nakuru is still the name everyone thinks of."
         },
         {
-          "q": "Which country is made up of more than 17,000 islands?",
+          "q": "Where can you see lions and giraffes with skyscrapers behind them?",
           "a": [
-            "Philippines",
-            "Japan",
-            "Indonesia",
-            "Maldives"
+            "Nairobi National Park",
+            "Maasai Mara",
+            "Samburu",
+            "Tsavo West"
           ],
-          "c": 2,
-          "x": "It's the biggest archipelago on Earth, though nobody agrees on the exact count."
+          "c": 0,
+          "x": "It was gazetted in 1946, Kenya's first national park, right on the edge of the capital."
         },
         {
-          "q": "The 2026 World Cup final was played in which country?",
+          "q": "Which is Kenya's third-largest city?",
           "a": [
-            "Mexico",
-            "Canada",
-            "United States",
-            "Brazil"
-          ],
-          "c": 2,
-          "x": "It was at MetLife Stadium in New Jersey, in front of more than 80,000 people."
-        },
-        {
-          "q": "Which African country has three capital cities?",
-          "a": [
-            "Nigeria",
-            "South Africa",
-            "Tanzania",
-            "Egypt"
+            "Nakuru",
+            "Kisumu",
+            "Eldoret",
+            "Thika"
           ],
           "c": 1,
-          "x": "Pretoria, Cape Town and Bloemfontein share the job."
+          "x": "Kisumu, on Lake Victoria, comes after Nairobi and Mombasa."
         },
         {
-          "q": "Which country is shaped like a boot?",
+          "q": "Lake Victoria, on Kenya's western side, is Africa's ___ lake.",
           "a": [
-            "Greece",
-            "Spain",
-            "Italy",
-            "Portugal"
+            "Largest",
+            "Deepest",
+            "Saltiest",
+            "Highest"
           ],
-          "c": 2,
-          "x": "Sicily is the ball it looks like it's about to kick."
-        },
-        {
-          "q": "Which is Africa's most populous country?",
-          "a": [
-            "Ethiopia",
-            "Egypt",
-            "Nigeria",
-            "DR Congo"
-          ],
-          "c": 2,
-          "x": "It has more than 200 million people, by UN estimates."
-        },
-        {
-          "q": "Which city is nicknamed \"the Green City in the Sun\"?",
-          "a": [
-            "Kampala",
-            "Nairobi",
-            "Kigali",
-            "Addis Ababa"
-          ],
-          "c": 1,
-          "x": "It's also the only capital with a national park inside the city."
-        },
-        {
-          "q": "Kigali is the capital of which country?",
-          "a": [
-            "Burundi",
-            "Uganda",
-            "Rwanda",
-            "Malawi"
-          ],
-          "c": 2,
-          "x": "It's often called one of the cleanest cities in Africa."
+          "c": 0,
+          "x": "It's the biggest lake on the continent. Lake Tanganyika is the deepest."
         }
       ]
     },
     "2026-12-25": {
-      "theme": "Awards",
-      "img": "img/fv-gr27-ayra.jpg",
+      "theme": "Movie Night",
+      "img": "img/itw-lupita.jpg",
       "qs": [
         {
-          "q": "Who won the men's Ballon d'Or in 2026?",
+          "q": "Christmas classic time. In Home Alone, Kevin's family flies off to which city without him?",
           "a": [
-            "Kylian Mbappé",
-            "Lamine Yamal",
-            "Harry Kane",
-            "Mohamed Salah"
+            "London",
+            "Paris",
+            "Rome",
+            "New York"
           ],
-          "c": 2,
-          "x": "It ended England's long wait, and Alexia Putellas won the women's award for a third time.",
-          "s": "ballon-dor-2026"
+          "c": 1,
+          "x": "They're off to Paris for Christmas, and his mum only realises mid-flight."
         },
         {
-          "q": "And who won the men's Ballon d'Or the year before, in 2025?",
+          "q": "After its 2026 re-release, which film is back at No. 1 on the all-time worldwide box office?",
           "a": [
-            "Ousmane Dembélé",
-            "Lamine Yamal",
-            "Vinícius Júnior",
-            "Rodri"
+            "Avatar",
+            "Avengers: Endgame",
+            "Titanic",
+            "Avatar: The Way of Water"
+          ],
+          "c": 1,
+          "x": "Endgame Encore pushed it to about $2.93 billion in October, just ahead of Avatar."
+        },
+        {
+          "q": "Which film won Best Picture at the 2025 Oscars?",
+          "a": [
+            "Conclave",
+            "Wicked",
+            "Anora",
+            "Dune: Part Two"
+          ],
+          "c": 2,
+          "x": "It won five Oscars that night, and Sean Baker took four of them himself."
+        },
+        {
+          "q": "Lupita Nyong'o voices which character in The Wild Robot?",
+          "a": [
+            "Fink the fox",
+            "Brightbill",
+            "Roz",
+            "Pinktail"
+          ],
+          "c": 2,
+          "x": "Roz is a robot who washes up on a wild island and ends up raising a gosling."
+        },
+        {
+          "q": "Michael B. Jordan plays twin brothers in which 2025 Ryan Coogler film?",
+          "a": [
+            "Sinners",
+            "Creed III",
+            "Black Panther",
+            "Fruitvale Station"
           ],
           "c": 0,
-          "x": "He'd just led PSG to their first Champions League title."
+          "x": "The twins are Smoke and Stack, back in 1932 Mississippi to open a juke joint."
         },
         {
-          "q": "At the 2026 African Entertainment Awards USA, Wizkid and which singer each won three awards?",
+          "q": "\"Barbenheimer\" was the 2023 double bill of Barbie and which film?",
           "a": [
-            "Tems",
-            "Ayra Starr",
-            "Tyla",
-            "Yemi Alade"
-          ],
-          "c": 1,
-          "x": "Wizkid also took Artist of the Year.",
-          "s": "wizkid-ayra-starr-aeausa-2026-winners"
-        },
-        {
-          "q": "Beyoncé finally won Album of the Year at the 2025 Grammys. For which album?",
-          "a": [
-            "Renaissance",
-            "Lemonade",
-            "Cowboy Carter",
-            "Beyoncé"
-          ],
-          "c": 2,
-          "x": "It was her first win in the category, and the album also took Best Country Album."
-        },
-        {
-          "q": "Who won Best Actor at the 2025 Oscars?",
-          "a": [
-            "Timothée Chalamet",
-            "Adrien Brody",
-            "Ralph Fiennes",
-            "Colman Domingo"
-          ],
-          "c": 1,
-          "x": "It was for The Brutalist, his second Best Actor Oscar after The Pianist."
-        },
-        {
-          "q": "Which film won Best Picture at the 2024 Oscars?",
-          "a": [
-            "Barbie",
             "Oppenheimer",
-            "Poor Things",
-            "Killers of the Flower Moon"
-          ],
-          "c": 1,
-          "x": "It took seven Oscars that night, including Best Director for Christopher Nolan."
-        },
-        {
-          "q": "Brazil won its first Best International Feature Oscar in 2025 with which film?",
-          "a": [
-            "City of God",
-            "Central Station",
-            "I'm Still Here",
-            "Bacurau"
-          ],
-          "c": 2,
-          "x": "Walter Salles directed it."
-        },
-        {
-          "q": "Tems got an Oscar nomination for co-writing which song?",
-          "a": [
-            "Lift Me Up",
-            "Free Mind",
-            "Essence",
-            "Born in the Wild"
+            "Dune",
+            "Tenet",
+            "Interstellar"
           ],
           "c": 0,
-          "x": "Rihanna sang it for Black Panther: Wakanda Forever, as a tribute to Chadwick Boseman."
+          "x": "Both opened on 21 July 2023, and Oppenheimer went on to win Best Picture."
         },
         {
-          "q": "In 2024, which show set a record with 18 Emmys in a single season?",
+          "q": "Who plays Wolverine in Deadpool & Wolverine?",
           "a": [
-            "The Bear",
-            "Succession",
-            "Shōgun",
-            "Game of Thrones"
+            "Chris Hemsworth",
+            "Hugh Jackman",
+            "Henry Cavill",
+            "Ryan Reynolds"
           ],
-          "c": 2,
-          "x": "Its first season won 18 of its 25 nominations."
+          "c": 1,
+          "x": "Ryan Reynolds is Deadpool. Jackman was back in the claws for the first time since Logan in 2017."
         },
         {
-          "q": "Chimamanda Ngozi Adichie won the 2007 Orange Prize for which novel?",
+          "q": "Mufasa: The Lion King was directed by the man behind which Oscar winner?",
           "a": [
-            "Purple Hibiscus",
-            "Americanah",
-            "Half of a Yellow Sun",
-            "The Thing Around Your Neck"
+            "Moonlight",
+            "Parasite",
+            "CODA",
+            "Green Book"
           ],
-          "c": 2,
-          "x": "It's set during the Biafran War, and she was the first African to win the prize."
+          "c": 0,
+          "x": "Barry Jenkins, who made Moonlight, took on the Lion King prequel in 2024."
+        },
+        {
+          "q": "In Wicked, who plays Elphaba, the green witch?",
+          "a": [
+            "Ariana Grande",
+            "Cynthia Erivo",
+            "Michelle Yeoh",
+            "Idina Menzel"
+          ],
+          "c": 1,
+          "x": "Ariana Grande plays Glinda. Idina Menzel was Broadway's original Elphaba."
+        },
+        {
+          "q": "Which Pixar film takes place inside a girl's head, with Joy and Sadness running the show?",
+          "a": [
+            "Soul",
+            "Inside Out",
+            "Luca",
+            "Elemental"
+          ],
+          "c": 1,
+          "x": "Riley's five emotions run Headquarters as she moves to San Francisco."
         }
       ]
     },
@@ -4828,119 +4821,118 @@
       ]
     },
     "2026-12-27": {
-      "theme": "History",
-      "img": "img/gmg-sankofa.jpg",
+      "theme": "Mixed Bag",
+      "img": "img/fva-stage.jpg",
       "qs": [
         {
-          "q": "Michael Jackson's \"Thriller\" album came out in which year?",
+          "q": "Which Big Bang Theory character's catchphrase is \"Bazinga\"?",
           "a": [
-            "1979",
-            "1982",
-            "1985",
-            "1987"
+            "Leonard",
+            "Sheldon",
+            "Howard",
+            "Raj"
           ],
           "c": 1,
-          "x": "It's still the best-selling album of all time."
+          "x": "Jim Parsons' Sheldon first said it in 2009, and it stuck."
         },
         {
-          "q": "Apollo 11 landed on the moon in which year?",
+          "q": "In The Office, Michael Scott runs a branch of which paper company?",
           "a": [
-            "1965",
-            "1969",
-            "1972",
-            "1975"
+            "Dunder Mifflin",
+            "Sabre",
+            "Staples",
+            "Vance Refrigeration"
+          ],
+          "c": 0,
+          "x": "The Scranton branch. \"Dunder Mifflin, this is Pam.\""
+        },
+        {
+          "q": "Squid Game comes from which country?",
+          "a": [
+            "Japan",
+            "South Korea",
+            "China",
+            "Thailand"
           ],
           "c": 1,
-          "x": "Neil Armstrong and Buzz Aldrin walked on it while Michael Collins stayed in orbit."
+          "x": "Hwang Dong-hyuk created it for Netflix, and it became one of the platform's biggest shows ever."
         },
         {
-          "q": "James Cameron's \"Titanic\" came out in 1997. When did the real ship sink?",
+          "q": "Which city is nicknamed \"the Green City in the Sun\"?",
           "a": [
-            "1898",
-            "1905",
-            "1912",
-            "1921"
-          ],
-          "c": 2,
-          "x": "It went down on its first voyage, after hitting an iceberg in the North Atlantic."
-        },
-        {
-          "q": "Which was the first YouTube video to reach a billion views?",
-          "a": [
-            "Baby",
-            "Gangnam Style",
-            "Despacito",
-            "See You Again"
-          ],
-          "c": 1,
-          "x": "Psy got there on 21 December 2012, five months after it was posted."
-        },
-        {
-          "q": "The final episode of \"Friends\" aired in which year?",
-          "a": [
-            "2001",
-            "2004",
-            "2007",
-            "2010"
-          ],
-          "c": 1,
-          "x": "More than 50 million Americans tuned in to watch it."
-        },
-        {
-          "q": "Shakira's \"Waka Waka\" was the song of the 2010 World Cup. Where was it held?",
-          "a": [
-            "Nigeria",
-            "Egypt",
-            "South Africa",
-            "Morocco"
-          ],
-          "c": 2,
-          "x": "It was the first World Cup on African soil."
-        },
-        {
-          "q": "In 1974, Muhammad Ali beat George Foreman in the \"Rumble in the Jungle\". Which city hosted it?",
-          "a": [
-            "Lagos",
-            "Kinshasa",
+            "Kampala",
+            "Kigali",
             "Nairobi",
-            "Accra"
-          ],
-          "c": 1,
-          "x": "The fight started at around 4am local time, in front of a packed stadium."
-        },
-        {
-          "q": "In the opening game of the 2002 World Cup, debutants Senegal beat the defending champions. Who were they?",
-          "a": [
-            "Brazil",
-            "Germany",
-            "France",
-            "Italy"
+            "Addis Ababa"
           ],
           "c": 2,
-          "x": "Papa Bouba Diop scored the only goal, and Senegal went on to reach the quarter-finals."
+          "x": "Mild weather and lots of green space earned Nairobi the name."
         },
         {
-          "q": "The first iPhone came out in which year?",
+          "q": "Who's behind the global hit \"Love Nwantiti\"?",
           "a": [
-            "2004",
-            "2007",
-            "2009",
-            "2011"
+            "Rema",
+            "CKay",
+            "Joeboy",
+            "Fireboy DML"
           ],
           "c": 1,
-          "x": "Steve Jobs unveiled it in January that year."
+          "x": "It first dropped in 2019, then TikTok took it worldwide in 2021."
         },
         {
-          "q": "2Pac's album \"Makaveli\" came out in which year?",
+          "q": "Who directed Barbie (2023)?",
           "a": [
-            "1994",
-            "1996",
-            "1998",
-            "2000"
+            "Margot Robbie",
+            "Greta Gerwig",
+            "Sofia Coppola",
+            "Olivia Wilde"
           ],
           "c": 1,
-          "x": "It came out about two months after his death, and it turned 30 this year.",
-          "s": "makaveli-at-30"
+          "x": "Margot Robbie starred. Gerwig's film shared its opening day with Oppenheimer."
+        },
+        {
+          "q": "In Modern Family, which country is Gloria from?",
+          "a": [
+            "Mexico",
+            "Colombia",
+            "Venezuela",
+            "Spain"
+          ],
+          "c": 1,
+          "x": "Sofía Vergara, who plays her, is Colombian too."
+        },
+        {
+          "q": "Ugali is mostly made from which flour?",
+          "a": [
+            "Wheat",
+            "Maize",
+            "Rice",
+            "Cassava"
+          ],
+          "c": 1,
+          "x": "Some homes use millet, sorghum or cassava, but maize flour is the classic."
+        },
+        {
+          "q": "Which group took \"Dynamite\" to No. 1 on the Billboard Hot 100?",
+          "a": [
+            "BLACKPINK",
+            "BTS",
+            "Stray Kids",
+            "NewJeans"
+          ],
+          "c": 1,
+          "x": "In 2020 it became the first No. 1 by an all-South Korean act."
+        },
+        {
+          "q": "Who plays Michael Scott in the US version of The Office?",
+          "a": [
+            "Rainn Wilson",
+            "John Krasinski",
+            "Steve Carell",
+            "Ricky Gervais"
+          ],
+          "c": 2,
+          "x": "Ricky Gervais played the boss in the original UK version, under a different name."
         }
       ]
     }
