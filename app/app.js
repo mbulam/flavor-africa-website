@@ -433,6 +433,16 @@
         return;
       }
       busy++;
+      // ask the site first (it keeps Apple's answers for everyone); only if that fails, ask Apple straight from the phone
+      var viaSite = false;
+      try {
+        fetch("/api/song?t=" + encodeURIComponent(t.t) + "&a=" + encodeURIComponent(t.a)).then(function (r) { return r.json(); }).then(function (d) {
+          if (d && d.ok && d.s) { viaSite = true; busy--; var r2 = { previewUrl: d.s, artworkUrl100: d.a, trackViewUrl: d.u }; fmSave(t.k, r2); apply(t, r2); next(); }
+          else direct();
+        }).catch(direct);
+      } catch (e) { direct(); }
+      function direct() {
+      if (viaSite) return; viaSite = true;
       var cb = "faFm" + (n++) + Date.now(), s = document.createElement("script"), done = false;
       var want = t.t.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
       var end = function (r) {
@@ -449,6 +459,7 @@
       s.onerror = function () { end(null); };
       s.src = "https://itunes.apple.com/search?country=ke&entity=song&limit=8&term=" + encodeURIComponent(t.t + " " + t.a.split(/ ft\. | feat\. |, | & /)[0]) + "&callback=" + cb;
       document.body.appendChild(s); setTimeout(function () { end(null); }, 8000);
+      }
     }
     function apply(t, r) {
         {
