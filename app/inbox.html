@@ -19,7 +19,7 @@ h+="<h2>Fans' pick, by week</h2>";if(!d.votes.length)h+='<p class="s">No picks y
 Object.keys(weeks).forEach(function(k){h+='<p class="s"><b>Week of '+e(k)+"</b></p><table>";weeks[k].forEach(function(v){h+="<tr><td>"+e(v.song)+"</td><td>"+v.n+"</td></tr>"});h+="</table>"});
 o.innerHTML=h;alerts();games()}).catch(function(){s.textContent="Couldn't load. Check your connection."})
 function games(){var w=document.createElement("div");o.insertBefore(w,o.firstChild);
-var NAME={trivia:"Flavor Trivia",connections:"Flavor Connections",mini:"Flavor Mini",finish:"Flavor Fill-In",hilo:"Higher or Lower",year:"Guess the Year",vicerun:"The Vice Run",heist:"The Heist (Vice Run hard mode)"},ORDER=["trivia","connections","mini","finish","hilo","year","vicerun","heist"];
+var NAME={trivia:"Flavor Trivia",connections:"Flavor Connections",finish:"Flavor Fill-In",hilo:"Higher or Lower",year:"Guess the Year",vicerun:"The Vice Run",heist:"The Heist (Vice Run hard mode)"},ORDER=["trivia","connections","finish","hilo","year","vicerun","heist"];
 function n(x){return Number(x||0).toLocaleString("en-KE")}
 function avg(g){if(g.avg==null)return"–";if(g.game==="trivia")return g.avg+"/10";if(g.game==="connections")return Math.round(g.avg*100)+"% solved";if(g.game==="vicerun"||g.game==="heist")return"$"+n(Math.round(g.avg));if(g.game==="hilo")return g.avg+" in a row";if(g.game==="year")return Math.round(g.avg)+" pts";return"–"}
 function day(d){return new Date(d+"T12:00:00Z").toLocaleDateString("en-KE",{weekday:"short",day:"numeric",month:"short",timeZone:"UTC"})}

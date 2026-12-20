@@ -56,7 +56,7 @@
   }
 
   // The card on Today
-  // The card on the Games page (v4, 16 Nov 2026): the same white card as Connections and Mini. The ten dots are the ten
+  // The card on the Games page (v4, 16 Nov 2026): the same white card as Connections. The ten dots are the ten
   // questions; once you've played, the ones you got right fill in.
   window.faTriviaSlot = function () {
     var slot = document.querySelector(".fa-tv-slot");
@@ -126,7 +126,7 @@
       next += '<div class="fx-row"><span class="fx-th">' + w[0].slice(0, 2) + '</span><span class="fx-tx"><i>' + (d === 1 ? "Tomorrow" : w[0]) + "</i><b>" + esc(w[1]) + "</b><em>" + (w[2] || "Ten questions") + "</em></span></div>";
     }
     box.innerHTML = '<div class="fx fx-games"><div class="fx-ttl"><h1 class="fx-cap"><span>Flavor</span> <b>Trivia</b></h1><p>A new ten every day. Same questions for everyone.</p></div>' + card + stats() +
-      '<div class="fx-sec"><h2 class="fx-cap"><b>Also</b> <span>today</span></h2></div><a class="fx-row" href="/connections.html"><span class="fx-th">?</span><span class="fx-tx"><i>Flavor Connections</i><b>Today\'s puzzle</b><em>Find the four groups of four.</em></span><span class="fx-ix"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="fx-row" href="/mini.html"><span class="fx-th">#</span><span class="fx-tx"><i>Flavor Mini</i><b>Today\'s crossword</b><em>Five across, five down, on today\'s theme.</em></span><span class="fx-ix"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>' +
+      '<div class="fx-sec"><h2 class="fx-cap"><b>Also</b> <span>today</span></h2></div><a class="fx-row" href="/connections.html"><span class="fx-th">?</span><span class="fx-tx"><i>Flavor Connections</i><b>Today\'s puzzle</b><em>Find the four groups of four.</em></span><span class="fx-ix"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>' +
       '<div class="fx-sec"><h2 class="fx-cap"><b>Coming</b> <span>up</span></h2></div>' + next + "</div>";
   }
   document.addEventListener("fa-remind-ready", function () { if (box && box.querySelector(".fx-games")) drawIntro(); if (window.faTriviaSlot) window.faTriviaSlot(); });

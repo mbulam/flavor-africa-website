@@ -8,7 +8,7 @@
 // Lives in the D1 database bound as DB (the same one as the Flavor 10 fans' pick), table "plays".
 const H = { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" };
 const out = (o, status = 200) => new Response(JSON.stringify(o), { status, headers: H });
-const GAMES = ["trivia", "connections", "mini", "vicerun", "heist", "finish", "hilo", "year"];
+const GAMES = ["trivia", "connections", "vicerun", "heist", "finish", "hilo", "year"];
 
 async function hash(text) {
   const d = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text));

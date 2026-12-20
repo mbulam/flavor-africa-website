@@ -193,10 +193,7 @@ FLAVOR CONNECTIONS (added 16 Nov 2026)
 - Code: app/connections.js + app/connections.css. Both are in sw.js, app.js's update list and _site.py's
   write_version, so phones pick up changes on their own.
 
-FLAVOR MINI (added 16 Nov 2026)
-A 5x5 crossword a day on the Games page, on the same theme as that day's Flavor Trivia but never reusing a trivia
-question. Page: mini.html. Code: app/mini.js, app/mini.css. Puzzles: app/mini.json, one per Nairobi date (how to
-write one is at the top of that file). A day with no puzzle hides the card. Reminders work like Trivia and Connections.
+FLAVOR MINI crossword: removed from the site and app on 21 Dec 2026 (mini.html now redirects to games.html).
 
 THE FLAVOR BALLOT (added 16 Nov 2026)
 - Grammys 2027 prediction game. Page: ballot.html. Code: app/ballot.js, app/ballot.css. Nominees: app/ballot.json.
@@ -237,7 +234,7 @@ SECURITY (19 Nov 2026)
   so it stays out of request logs. The functions compare it in constant time.
 
 GAME PLAY COUNTS (added 20 Nov 2026)
-- functions/api/plays.js counts how many people play each game: Flavor Trivia, Connections, Mini, The Vice Run and
+- functions/api/plays.js counts how many people play each game: Flavor Trivia, Connections, The Vice Run and
   The Heist. Each game tells /api/plays when someone starts and when they finish (score sent: Trivia right answers
   out of 10, Connections solved 1/0, Vice Run/Heist cash). One row per phone, per game, per Nairobi day (D1 table
   "plays"), so refreshing or replaying never counts the same person twice in a day. Phones that tapped "No thanks"

@@ -1,5 +1,5 @@
 /* Higher or Lower + Guess the Year (added 20 Dec 2026). Loaded by app/duo.js on duo.html (website and app) and on the Games page.
-   Same look as Fill-In, Connections and Mini: white, black type, black pill buttons, green/red only for right and wrong. */
+   Same look as Fill-In and Connections: white, black type, black pill buttons, green/red only for right and wrong. */
 .fa-dy-page{max-width:560px;margin:0 auto;padding-top:14px;padding-bottom:44px;font-family:var(--fx-font,var(--body));color:var(--fx-ink,var(--ink));min-height:70vh}
 html.app .fa-dy-page{padding-left:16px;padding-right:16px}
 .fa-dy-page button,.fa-dy-page input{font-family:inherit}

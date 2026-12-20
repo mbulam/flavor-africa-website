@@ -133,7 +133,6 @@ async function games(request, env, day) {
   const on = {};
   try { const d = await (await env.ASSETS.fetch(new URL("/app/trivia.json", request.url))).json(); const s = d && d.sets && d.sets[day]; if (s && s.qs && s.qs.length) on.trivia = s; } catch (e) {}
   try { const d = await (await env.ASSETS.fetch(new URL("/app/connections.json", request.url))).json(); const z = d && d.puzzles && d.puzzles[day]; if (z && z.groups) on.connections = z; } catch (e) {}
-  try { const d = await (await env.ASSETS.fetch(new URL("/app/mini.json", request.url))).json(); const m = d && d.puzzles && d.puzzles[day]; if (m && m.g) on.mini = m; } catch (e) {}
   try { const d = await (await env.ASSETS.fetch(new URL("/app/finish.json", request.url))).json(); const f = d && d.days && d.days[day]; if (f && f.items && f.items.length) on.finish = f; } catch (e) {}
   try { const d = await (await env.ASSETS.fetch(new URL("/app/duo.json", request.url))).json(); const g = d && d.days && d.days[day]; if (g && g.items && g.items.length) on.duo = g; } catch (e) {}
   return on;
@@ -143,7 +142,7 @@ async function due(db, request, env) {
   const now = nairobi(), day = now.slice(0, 10), hour = +now.slice(11, 13);
   const on = await games(request, env, day);
   let more = false;
-  for (const game of ["trivia", "connections", "mini", "finish", "duo"]) {
+  for (const game of ["trivia", "connections", "finish", "duo"]) {
     if (!on[game]) continue;
     const rows = (await db.prepare("SELECT endpoint FROM rem WHERE game = ? AND hour <= ? AND sent <> ? AND last <> ? LIMIT ?").bind(game, hour, day, day, BATCH).all()).results || [];
     if (!rows.length) continue;
@@ -178,12 +177,6 @@ async function reminderWords(r, request, env) {
     return { n: "dy-" + day, url: "/duo",
       title: alive ? "Your " + r.streak + "-day streak ends at midnight" : hl ? "Today's Higher or Lower is waiting" : "Today's Guess the Year is waiting",
       body: hl ? "More or less? One wrong call ends your run." : "Five moments. Drag the slider to the year." };
-  }
-  if (r.game === "mini") {
-    const on = await games(request, env, day), m = on.mini;
-    return { n: "mn-" + day, url: "/mini",
-      title: alive ? "Your " + r.streak + "-day Mini streak ends at midnight" : r.started === day ? "Your crossword is half done" : "Today's Mini is still blank",
-      body: (m ? clean(m.theme, 30) + " theme. " : "") + "Five across, five down, and the grid closes at midnight." };
   }
   return { n: "cx-" + day, url: "/connections",
     title: alive ? "Your " + r.streak + "-day Connections streak ends at midnight" : r.started === day ? "Your Connections puzzle is still open" : "Sixteen tiles. Four groups. Zero found.",
@@ -283,7 +276,7 @@ export async function onRequest({ request, env }) {
     if (endpoint.length > 1000 || !allowed(endpoint, env)) return out({ ok: false, error: "bad-endpoint" }, 400);
     if (b.off) { await db.prepare("DELETE FROM subs WHERE endpoint = ?").bind(endpoint).run(); return out({ ok: true, on: false }); }
     const id = /^[a-z0-9]{16,40}$/.test(String(b.id || "")) ? String(b.id) : "";
-    const game = b.game === "connections" ? "connections" : b.game === "mini" ? "mini" : b.game === "finish" ? "finish" : b.game === "duo" ? "duo" : b.game === "trivia" || b.remind !== undefined ? "trivia" : "";
+    const game = b.game === "connections" ? "connections" : b.game === "finish" ? "finish" : b.game === "duo" ? "duo" : b.game === "trivia" || b.remind !== undefined ? "trivia" : "";
     if (game && b.played) {   // the phone finished (or started) today's game
       const p = b.played, day = /^\d{4}-\d\d-\d\d$/.test(String(p.day || "")) ? String(p.day) : nairobi().slice(0, 10);
       const n = Math.max(0, Math.min(9999, parseInt(p.streak, 10) || 0));
