@@ -200,7 +200,7 @@ HERO = {"grammys-2027-nominations"}   # the big top story (hand-set in index.htm
 TODAYS_PICKS = {"know": "tg-blk", "know_name": "tg.blk",
                 "know_line": "The Mombasa bedroom producer opening doors for alternative music.",
                 "show": {"t": "Ngoma na Marafiki", "d": "Ayrosh is on the line-up. Saturday 13 February.",
-                         "i": "img/ay-live.jpg", "o": "center 40%", "href": "/live.html"}}
+                         "i": "img/ngoma-thumb.jpg", "o": "center", "href": "/live.html"}}
 # Editor's picks (changed 17 Nov 2026): three a day, never repeating anything shown in the
 # last two days. Two slots go to the newest stories not shown recently, so a new story
 # shows up on its first day; the third slot rotates through older stories in the pool.
@@ -380,7 +380,7 @@ def add_pwa(h):
 
 # ---- Ngoma na Marafiki season (added 21 Dec 2026) ----
 # Green theme on every page (app/ngoma.css), a strip above the header, the poster in the Ngoma block on Home and Live,
-# and a countdown screen that opens the app and the website's Home once a day per phone. The countdown screen stops by itself after the show day;
+# and a countdown screen that opens the app and the website's Home (app: every open; website: once a day). The countdown screen stops by itself after the show day;
 # the colours stay until NGOMA is set to None (then rebuild), which puts the purple back.
 NGOMA = {"date": "2027-02-13", "date_text": "Saturday 13 February 2027", "venue": "To be announced", "tickets": "Coming soon"}
 NG_ALT = "Ngoma na Marafiki, Lovers &amp; Friends Edition. Save the date: February 13th 2027"
@@ -398,25 +398,37 @@ def add_ngoma(f, h):
     h = re.sub(r"<!--ngoma-->.*?<!--/ngoma-->", "", h, flags=re.S)
     if not NGOMA:
         return h
-    # The head code runs before anything is drawn, so the countdown is the first thing on screen. It also marks today's
-    # Flavor Daily as seen, so the Daily doesn't open on top of it (it still opens from its card on Today).
+    # The head code runs before anything is drawn, so the countdown is the first thing on screen (Home only).
+    # App: every time the app is opened, or brought back after 30 minutes away (fixed 21 Dec 2026: iPhones bring an open app
+    # back without loading a page, so the check also runs in the body script when the app returns to the front).
+    # Website: once a day, and not for people already on the list. In the app it also marks today's Flavor Daily as seen,
+    # so the Daily doesn't open on top (it still opens from its card on Today).
     head = ('<!--ngoma--><link rel="stylesheet" href="/app/ngoma.css"><script>(function(){var r=document.documentElement;r.classList.add("ngoma");'
             'var m=document.querySelector("meta[name=theme-color]");if(m)m.content="#3CB69A";')
     if f == "index.html":
-        head += ('var app=r.classList.contains("app");if(location.hash||/bot|crawl|spider|lighthouse|preview|facebookexternalhit/i.test(navigator.userAgent))return;var t=new Date(Date.now()+108e5).toISOString().slice(0,10);if(t>"%s")return;'
-                 'try{if(localStorage.getItem("fa-ngoma")===t||(!app&&localStorage.getItem("fa-first")))return;if(app)localStorage.setItem("fa-daily",JSON.stringify(t))}catch(e){return}r.classList.add("ng-on")' % NGOMA["date"])
+        head += ('var app=r.classList.contains("app"),t=new Date(Date.now()+108e5).toISOString().slice(0,10);if(t>"%s")return;'
+                 'if(app){try{if(sessionStorage.getItem("fa-ng")&&Date.now()-(+localStorage.getItem("fa-away")||Date.now())<18e5)return}catch(e){}'
+                 'try{localStorage.setItem("fa-daily",JSON.stringify(t))}catch(e){}}'
+                 'else{if(location.hash||/bot|crawl|spider|lighthouse|preview|facebookexternalhit/i.test(navigator.userAgent))return;'
+                 'try{if(localStorage.getItem("fa-ngoma")===t||localStorage.getItem("fa-first"))return}catch(e){return}}r.classList.add("ng-on")' % NGOMA["date"])
     head += "})();</script><!--/ngoma-->"
     h = h.replace("</head>", head + "</head>", 1)
     body = ('<!--ngoma--><a class="ng-strip" href="/first-access"><span>Ngoma na Marafiki, 13 Feb</span><b>Get first access</b></a>'
-            '<script>try{if(localStorage.getItem("fa-first"))document.querySelector(".ng-strip b").textContent="You\u2019re on the list"}catch(e){}</script>')
-    if f == "index.html":
-        body += ('<div class="ng-open" role="dialog" aria-label="Ngoma na Marafiki"><img src="/img/ngoma-poster.webp" width="1200" height="1089" alt="%s">'
-                 '<div class="ng-count"><b></b><span></span></div><div class="ng-go"><a href="/first-access">Get first access</a><button type="button">Go to Flavor</button></div></div>'
-                 '<script>(function(){var r=document.documentElement;if(!r.classList.contains("ng-on"))return;var o=document.querySelector(".ng-open"),t=new Date(Date.now()+108e5).toISOString().slice(0,10),'
-                 'n=Math.round((Date.parse("%s")-Date.parse(t))/864e5),b=o.querySelector("b"),s=o.querySelector(".ng-count span");'
-                 'if(n>0){b.textContent=n;s.textContent=n===1?"day to go":"days to go"}else{b.className="w";b.textContent="It\u2019s today"}'
-                 'function seen(){try{localStorage.setItem("fa-ngoma",t)}catch(e){}}try{if(localStorage.getItem("fa-first"))o.querySelector("a").remove()}catch(e){}'
-                 'o.addEventListener("click",function(e){if(e.target.closest("a"))seen();else if(e.target.closest("button")){seen();r.classList.remove("ng-on")}})})();</script>' % (NG_ALT, NGOMA["date"]))
+            '<script>try{if(localStorage.getItem("fa-first"))document.querySelector(".ng-strip b").textContent="You\u2019re on the list"}catch(e){}</script>'
+            '<div class="ng-open" role="dialog" aria-label="Ngoma na Marafiki"><img src="/img/ngoma-poster.webp" width="1200" height="1089"%s alt="%s">'
+            '<div class="ng-count"><b></b><span></span></div><div class="ng-go"><a href="/first-access">Get first access</a><button type="button">Go to Flavor</button></div></div>'
+            '<script>(function(){var r=document.documentElement,app=r.classList.contains("app"),o=document.querySelector(".ng-open"),b=o.querySelector("b"),s=o.querySelector(".ng-count span"),END="%s";'
+            'function day(){return new Date(Date.now()+108e5).toISOString().slice(0,10)}'
+            'function fill(){var n=Math.round((Date.parse(END)-Date.parse(day()))/864e5);b.className=n>0?"":"w";b.textContent=n>0?n:"It\u2019s today";s.textContent=n>0?(n===1?"day to go":"days to go"):"";'
+            'try{o.querySelector("a").style.display=localStorage.getItem("fa-first")?"none":""}catch(e){}}'
+            'function seen(){try{sessionStorage.setItem("fa-ng","1")}catch(e){}try{localStorage.setItem("fa-ngoma",day());localStorage.setItem("fa-away",Date.now())}catch(e){}}'
+            'if(r.classList.contains("ng-on"))fill();'
+            'o.addEventListener("click",function(e){if(e.target.closest("a"))seen();else if(e.target.closest("button")){seen();r.classList.remove("ng-on")}});'
+            'if(!app)return;var gone=0,game=/^\\/(games|trivia|connections|finish|duo|ballot|gta|run|mini)/.test(location.pathname);'
+            'function left(){if(r.classList.contains("ng-on"))return;gone=Date.now();try{localStorage.setItem("fa-away",gone)}catch(e){}}'
+            'function back(){if(gone&&Date.now()-gone>=18e5&&!game&&day()<=END){fill();r.classList.add("ng-on")}gone=0}'
+            'document.addEventListener("visibilitychange",function(){document.hidden?left():back()});addEventListener("pagehide",left);addEventListener("pageshow",function(e){if(e.persisted)back()})})();</script>'
+            % ("" if f == "index.html" else ' loading="lazy"', NG_ALT, NGOMA["date"]))
     h = re.sub(r"(<body[^>]*>)", lambda m: m.group(1) + body + "<!--/ngoma-->", h, count=1)
     if '<section class="band">' in h:
         h = re.sub(r'<section class="band">.*?</section>', lambda m: ngoma_band(), h, count=1, flags=re.S)

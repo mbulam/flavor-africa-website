@@ -701,7 +701,11 @@
     var facts = band ? [].map.call(band.querySelectorAll(".facts>div"), function (d) { var s = d.querySelectorAll("span"); return [s[0] ? s[0].textContent : "", s[1] ? s[1].textContent : ""]; }).filter(function (f) { return f[0] && f[0] !== "First to know"; }) : [];
     var box = el("div", "fx fx-screen"); box.id = "fa-live";
     var html = ttl("<b>Live</b>", "Our own shows and the best of Nairobi each weekend.");
-    if (name) {
+    if (name && R.classList.contains("ngoma") && band && band.querySelector(".ng-poster")) {   // Ngoma season: the poster itself (21 Dec 2026)
+      html += '<div class="ng-card"><img src="/img/ngoma-poster.webp" width="1200" height="1089" alt="' + esc(band.querySelector(".ng-poster").alt) + '"><div class="fx-btns"><a class="fx-btn" href="/first-access">Get first access</a>' +
+        (push.ok ? '<button type="button" class="fx-btn o" data-alerts>Get alerts</button>' : "") + (navigator.share ? '<button type="button" class="fx-btn o" data-share>Share</button>' : "") + "</div></div>";
+      if (facts.length) html += '<div class="fx-stats">' + facts.map(function (f) { return '<div><span>' + esc(f[0]) + '</span><b style="font-size:14px;font-weight:600;margin-top:3px">' + esc(f[1]) + "</b></div>"; }).join("") + "</div>";
+    } else if (name) {
       html += '<div class="fx-card" style="height:430px;background-image:url(\'/' + esc(sh.i || "img/ay-live.jpg") + '\');background-position:' + esc(sh.o || "center 40%") + '"><div class="in"><span class="k">Next from Flavor Africa</span><h2 class="fx-cap">' + capHtml(name) + "</h2><p>" + esc(line) + '</p><div class="fx-btns">' +
         (band && band.querySelector('a[href="/first-access"]') ? '<a class="fx-btn" href="/first-access">Get first access</a>' : "") +
         (push.ok ? '<button type="button" class="fx-btn o" data-alerts>Get alerts</button>' : "") + (navigator.share ? '<button type="button" class="fx-btn o" data-share>Share</button>' : "") + "</div></div></div>";

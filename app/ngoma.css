@@ -29,7 +29,7 @@ html.ngoma .band{background:var(--ng) url(/img/ngoma-pattern.jpg) center top/cov
 html.ngoma .band .ng-poster{display:block;width:100%;max-width:560px;height:auto;margin:0 auto}
 html.ngoma .band .tag,html.ngoma .band h2,html.ngoma .band p{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);margin:0!important}
 html.ngoma .band .facts{font-weight:600}html.ngoma .band .facts div{border-color:rgba(11,42,34,.35)}
-/* the first screen, app and website Home: once a day, until the show */
+/* the first screen of the app (every open) and of the website's Home (once a day), until the show */
 .ng-open{display:none}
 html.ng-on,html.ng-on body{overflow:hidden!important;background:#3CB69A!important}
 html.ng-on .ng-open{position:fixed;inset:0;z-index:1100;display:flex;flex-direction:column;align-items:center;justify-content:space-between;background:#3CB69A url(/img/ngoma-pattern.jpg) center/cover no-repeat;color:#fff;
@@ -44,3 +44,6 @@ padding:calc(env(safe-area-inset-top,0px) + 7vh) 0 calc(env(safe-area-inset-bott
 .ng-go a:focus-visible,.ng-go button:focus-visible{outline:3px solid #0B2A22;outline-offset:3px}
 @media (max-height:700px){.ng-open img{width:min(100vw,48vh)}html.ng-on .ng-open{padding-top:calc(env(safe-area-inset-top,0px) + 4vh)}}
 html.ngoma .fx-stats>div{padding-right:10px}
+/* the poster card on the app's Live tab */
+.ng-card{margin-top:18px;border-radius:6px;overflow:hidden;background:#3CB69A url(/img/ngoma-pattern.jpg) center/cover;padding:26px 18px 20px}.ng-card img{display:block;width:calc(100% + 36px);max-width:none;height:auto;margin:0 -18px}
+.ng-card .fx-btns{justify-content:center;margin-top:20px;flex-wrap:wrap}
