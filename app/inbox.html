@@ -21,7 +21,7 @@ o.innerHTML=h;alerts();games()}).catch(function(){s.textContent="Couldn't load. 
 function games(){var w=document.createElement("div");o.insertBefore(w,o.firstChild);
 var NAME={trivia:"Flavor Trivia",connections:"Flavor Connections",finish:"Flavor Fill-In",hilo:"Higher or Lower",year:"Guess the Year",vicerun:"The Vice Run",heist:"The Heist (Vice Run hard mode)"},ORDER=["trivia","connections","finish","hilo","year","vicerun","heist"];
 function n(x){return Number(x||0).toLocaleString("en-KE")}
-function avg(g){if(g.avg==null)return"–";if(g.game==="trivia")return g.avg+"/10";if(g.game==="connections")return Math.round(g.avg*100)+"% solved";if(g.game==="vicerun"||g.game==="heist")return"$"+n(Math.round(g.avg));if(g.game==="hilo")return g.avg+" in a row";if(g.game==="year")return Math.round(g.avg)+" pts";return"–"}
+function avg(g){if(g.avg==null)return"–";if(g.game==="trivia")return g.avg+"/10";if(g.game==="connections")return Math.round(g.avg*100)+"% solved";if(g.game==="vicerun"||g.game==="heist")return"$"+n(Math.round(g.avg));if(g.game==="hilo")return g.avg+" right";if(g.game==="year")return Math.round(g.avg)+" pts";return"–"}
 function day(d){return new Date(d+"T12:00:00Z").toLocaleDateString("en-KE",{weekday:"short",day:"numeric",month:"short",timeZone:"UTC"})}
 fetch("/api/plays",{headers:{"x-admin-key":key},cache:"no-store"}).then(function(r){return r.json()}).then(function(d){if(!d.ok)return;
 var by={};d.games.forEach(function(g){by[g.game]=g});

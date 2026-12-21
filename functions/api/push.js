@@ -176,7 +176,7 @@ async function reminderWords(r, request, env) {
     const on = await games(request, env, day), g = on.duo, hl = !g || g.g === "hl";
     return { n: "dy-" + day, url: "/duo",
       title: alive ? "Your " + r.streak + "-day streak ends at midnight" : hl ? "Today's Higher or Lower is waiting" : "Today's Guess the Year is waiting",
-      body: hl ? "More or less? One wrong call ends your run." : "Five moments. Drag the slider to the year." };
+      body: hl ? "More or less? See how many you can call right." : "Five moments. Drag the slider to the year." };
   }
   return { n: "cx-" + day, url: "/connections",
     title: alive ? "Your " + r.streak + "-day Connections streak ends at midnight" : r.started === day ? "Your Connections puzzle is still open" : "Sixteen tiles. Four groups. Zero found.",

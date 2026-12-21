@@ -1,6 +1,6 @@
 // Higher or Lower + Guess the Year (added 20 Dec 2026). One game a day, switching each day: duo.json says which.
 //  - Higher or Lower ("g": "hl"): a chain of films (or songs, artists...). You see the first one's number and say whether
-//    the next one's is higher or lower. One wrong answer ends the run. Score = right answers in a row.
+//    the next one's is higher or lower. A wrong answer doesn't end it: everyone plays the whole chain (changed 21 Dec 2026). Score = right answers out of the lot.
 //  - Guess the Year ("g": "gy"): five moments. Drag the slider to the year. Exact = 100 points, minus 20 a year out.
 // Page: duo.html (website and app). The Games page shows today's card in .fa-dy-slot. A day with nothing in duo.json hides it.
 // One go a day; progress, result and the shared daily streak stay on the phone (localStorage).
@@ -61,7 +61,7 @@
     var slot = document.querySelector(".fa-dy-slot");
     if (!slot || !day) return;
     var r = store.get(KEY, null), line, btn, done = r && r.done;
-    if (day.g === "hl") line = done ? "You got " + r.right + " in a row. Guess the Year is on tomorrow." : "Did it make more or less? One wrong answer ends your run.";
+    if (day.g === "hl") line = done ? "You got " + r.right + " out of " + (day.items.length - 1) + ". Guess the Year is on tomorrow." : "Did it make more or less? " + (day.items.length - 1) + " calls to make.";
     else line = done ? "You scored " + r.pts + " out of " + day.items.length * 100 + ". Higher or Lower is on tomorrow." : "Five moments. Drag the slider to the year they happened.";
     btn = done ? "See your result" : r && r.started ? "Carry on" : "Play now";
     slot.innerHTML = '<div class="fa-cxc fx"><a href="/duo.html" class="fa-cxc-in"><span class="tx"><span class="k">Today · ' + esc(day.label || NAMES[day.g]) + '</span><span class="t">' + TITLES[day.g] + '</span><span class="s">' + line +
@@ -71,9 +71,14 @@
   fetch("/app/duo.json").then(function (x) { return x.json(); }).then(function (d) {
     day = d && d.days && d.days[today];
     if (!(day && (day.g === "hl" || day.g === "gy") && day.items && day.items.length > 1)) day = null;
-    if (day) window.faDySlot();
+    if (day) { unfinish(store.get(KEY, null)); window.faDySlot(); }
     if (PAGE) open();
   }).catch(function () { if (PAGE) PAGE.innerHTML = '<p class="fa-dy-note">Couldn\'t load today\'s game. Check your connection and try again.</p>'; });
+
+  // Anyone cut off by a wrong answer before the 21 Dec 2026 change gets to carry on with the rest of the chain.
+  function unfinish(r) {
+    if (r && r.done && r.g === "hl" && day.g === "hl" && r.picks.length < day.items.length - 1) { r.done = false; r.i = r.picks.length; store.set(KEY, r); }
+  }
 
   function open() {
     if (!day) { PAGE.innerHTML = head("", "<span class=\"l\">Back</span> <b>tomorrow</b>", "Today's game isn't ready yet. Try the other games in the meantime.") + '<a class="fa-dy-go" href="/games.html">All games</a>'; return; }
@@ -95,10 +100,10 @@
   function intro() {
     var hl = day.g === "hl";
     PAGE.innerHTML = head("Today · " + esc(day.label || NAMES[day.g]), TITLES[day.g],
-      hl ? "Here's a " + esc(day.unit || "number") + ". Is the next one higher or lower? Keep going until you get one wrong."
+      hl ? "Here's a " + esc(day.unit || "number") + ". Is the next one higher or lower? Get as many right as you can."
          : "Five moments from music, film, fashion and sport. Drag the slider to the year each one happened.") +
       '<div class="fa-dy-rules">' + (hl
-        ? "<div><b>" + (day.items.length - 1) + "</b>calls to make, one after another</div><div><b>1</b>wrong answer and your run is over</div><div><b>1</b>go a day. Guess the Year is on tomorrow</div>"
+        ? "<div><b>" + (day.items.length - 1) + "</b>calls to make, one after another</div><div><b>1</b>point for each one you get right. A wrong answer doesn't end your game</div><div><b>1</b>go a day. Guess the Year is on tomorrow</div>"
         : "<div><b>100</b>points for the exact year</div><div><b>−20</b>for every year you're out</div><div><b>1</b>go a day. Higher or Lower is on tomorrow</div>") +
       "</div>" + stat("Daily streak", streak() ? streak() + (streak() === 1 ? " day" : " days") : "Start one today") +
       '<button type="button" class="fa-dy-go" data-a="start">Play</button><div class="fa-dy-rem">' + remindBtn("l") + "</div>";
@@ -111,7 +116,7 @@
   }
   function drawHL() {
     var a = day.items[st.i], b = day.items[st.i + 1], last = st.picks[st.i];
-    var h = '<div class="fa-dy-top"><span>' + esc(day.unit ? day.unit.charAt(0).toUpperCase() + day.unit.slice(1) : "") + "</span><b>" + st.right + " in a row</b></div>" + card(a, true) + '<div class="fa-dy-vs">VS</div>';
+    var h = '<div class="fa-dy-top"><span>' + esc(day.unit ? day.unit.charAt(0).toUpperCase() + day.unit.slice(1) : "") + " · " + (st.i + 1) + " of " + (day.items.length - 1) + "</span><b>" + st.right + " right</b></div>" + card(a, true) + '<div class="fa-dy-vs">VS</div>';
     if (last == null) {
       h += '<div class="fa-dy-card"><span class="k">' + esc(b.y || "") + '</span><h2 class="fa-dy-cap"><b>' + esc(b.t) + '</b></h2><p class="q">' + esc(day.ask || "made more or less?") +
         '</p><div class="fa-dy-two"><button type="button" class="fa-dy-go" data-a="hi">Higher</button><button type="button" class="fa-dy-go l" data-a="lo">Lower</button></div></div>';
@@ -119,7 +124,7 @@
       var up = b.v > a.v, ok = last === (up ? "hi" : "lo");
       h += '<div class="fa-dy-card"><span class="k">' + esc(b.y || "") + '</span><h2 class="fa-dy-cap"><b>' + esc(b.t) + '</b></h2><div class="fa-dy-num ' + (ok ? "y" : "n") + '">' + esc(b.show) + "</div>" +
         '<p class="fa-dy-res"><b>' + (ok ? "Correct." : "Not quite.") + "</b> " + esc(b.t) + " made " + (up ? "more" : "less") + " than " + esc(a.t) + ".</p>" +
-        '<button type="button" class="fa-dy-go" data-a="next">' + (ok && st.i + 2 < day.items.length ? "Next" : "See your result") + "</button></div>";
+        '<button type="button" class="fa-dy-go" data-a="next">' + (st.i + 2 < day.items.length ? "Next" : "See your result") + "</button></div>";
     }
     PAGE.innerHTML = h;
   }
@@ -147,7 +152,7 @@
   function result() {
     var hl = day.g === "hl", max = hl ? day.items.length - 1 : day.items.length * 100, n = streak();
     var big = hl ? st.right : st.pts;
-    var line = hl ? (st.right === max ? "Clean sweep. You called every one." : "in a row before the run ended.") : "points out of " + max + ".";
+    var line = hl ? (st.right === max ? "Clean sweep. You called every one." : "right out of " + max + ".") : "points out of " + max + ".";
     var h = head("Today · " + esc(day.label || NAMES[day.g]), TITLES[day.g], "") +
       '<div class="fa-dy-card fa-dy-done"><div class="big">' + big + "</div><p>" + line + "</p></div>" +
       stat("Daily streak", n + (n === 1 ? " day" : " days")) + stat("Tomorrow", hl ? "Guess the Year" : "Higher or Lower");
@@ -169,7 +174,7 @@
 
   function share() {
     var url = location.origin + "/duo.html";
-    var text = day.g === "hl" ? "Flavor Higher or Lower: I got " + st.right + " in a row today. Can you beat that?" : "Flavor Guess the Year: I scored " + st.pts + " out of " + day.items.length * 100 + " today. Can you beat that?";
+    var text = day.g === "hl" ? "Flavor Higher or Lower: I got " + st.right + " out of " + (day.items.length - 1) + " today. Can you beat that?" : "Flavor Guess the Year: I scored " + st.pts + " out of " + day.items.length * 100 + " today. Can you beat that?";
     if (navigator.share) { navigator.share({ text: text, url: url }).catch(function () {}); return; }
     try { navigator.clipboard.writeText(text + "\n" + url).then(function () { var b = PAGE.querySelector('[data-a="share"]'); if (b) b.textContent = "Copied"; }); } catch (e) {}
   }
@@ -193,8 +198,7 @@
         st.picks[st.i] = g; st.pts += Math.max(0, 100 - Math.abs(g - m.y) * 20); save();
       } else if (x === "next") {
         if (day.g === "hl") {
-          var a2 = day.items[st.i], b2 = day.items[st.i + 1], ok = st.picks[st.i] === (b2.v > a2.v ? "hi" : "lo");
-          if (ok && st.i + 2 < day.items.length) { st.i++; save(); } else finish();
+          if (st.i + 2 < day.items.length) { st.i++; save(); } else finish();
         } else {
           if (st.i + 1 < day.items.length) { st.i++; st.guess = 2015; save(); } else finish();
         }
