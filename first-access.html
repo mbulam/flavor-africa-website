@@ -41,4 +41,4 @@ if(!n)return bad("name");if(p.replace(/\D/g,"").length<9)return bad("phone");if(
 fetch("/api/firstaccess",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({name:n,phone:p,party:c.value,web:f.elements.web.value})}).then(function(r){return r.json()}).then(function(r){if(r.ok){set(n);done(n,1)}else bad(r.error)}).catch(function(){bad()}).then(function(){b.disabled=false;b.textContent="Put me on the list"})});
 document.getElementById("sh").addEventListener("click",function(){if(navigator.share)navigator.share({title:"Ngoma na Marafiki",text:T,url:U}).catch(function(){});else location.href="https://wa.me/?text="+encodeURIComponent(T+" "+U)});
 document.getElementById("ch").addEventListener("click",function(){d.hidden=true;f.hidden=false;document.body.classList.remove("done");f.elements.name.value=get();f.elements.phone.focus()});
-if(get())done(get())})();</script></body></html>
+try{localStorage.setItem("fa-ngoma",new Date(Date.now()+108e5).toISOString().slice(0,10))}catch(e){}if(get())done(get())})();</script></body></html>

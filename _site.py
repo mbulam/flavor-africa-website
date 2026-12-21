@@ -380,7 +380,7 @@ def add_pwa(h):
 
 # ---- Ngoma na Marafiki season (added 21 Dec 2026) ----
 # Green theme on every page (app/ngoma.css), a strip above the header, the poster in the Ngoma block on Home and Live,
-# and a countdown screen that opens the app once a day per phone. The countdown screen stops by itself after the show day;
+# and a countdown screen that opens the app and the website's Home once a day per phone. The countdown screen stops by itself after the show day;
 # the colours stay until NGOMA is set to None (then rebuild), which puts the purple back.
 NGOMA = {"date": "2027-02-13", "date_text": "Saturday 13 February 2027", "venue": "To be announced", "tickets": "Coming soon"}
 NG_ALT = "Ngoma na Marafiki, Lovers &amp; Friends Edition. Save the date: February 13th 2027"
@@ -389,7 +389,7 @@ NG_ALT = "Ngoma na Marafiki, Lovers &amp; Friends Edition. Save the date: Februa
 def ngoma_band():
     return ('<section class="band"><div class="wrap"><div><img class="ng-poster" src="/img/ngoma-poster.webp" width="1200" height="1089" alt="%s"><span class="tag">Coming soon</span><h2 style="margin-top:16px">Ngoma na <b>Marafiki</b></h2>'
             '<p>Save the date. Venue and tickets are on the way.</p></div><div class="facts"><div><span>Date</span><span>%s</span></div><div><span>Venue</span><span>%s</span></div>'
-            '<div><span>Tickets</span><span>%s</span></div><div><span>First to know</span><span><a href="/first-access" style="text-decoration:underline;text-underline-offset:3px">Get first access</a></span></div></div></div></section>'
+            '<div><span>Tickets</span><span>%s</span></div><a class="ng-cta" href="/first-access">Get first access</a></div></div></section>'
             % (NG_ALT, NGOMA["date_text"], NGOMA["venue"], NGOMA["tickets"]))
 
 
@@ -403,11 +403,12 @@ def add_ngoma(f, h):
     head = ('<!--ngoma--><link rel="stylesheet" href="/app/ngoma.css"><script>(function(){var r=document.documentElement;r.classList.add("ngoma");'
             'var m=document.querySelector("meta[name=theme-color]");if(m)m.content="#3CB69A";')
     if f == "index.html":
-        head += ('if(!r.classList.contains("app")||location.hash)return;var t=new Date(Date.now()+108e5).toISOString().slice(0,10);if(t>"%s")return;'
-                 'try{if(localStorage.getItem("fa-ngoma")===t)return;localStorage.setItem("fa-daily",JSON.stringify(t))}catch(e){return}r.classList.add("ng-on")' % NGOMA["date"])
+        head += ('var app=r.classList.contains("app");if(location.hash||/bot|crawl|spider|lighthouse|preview|facebookexternalhit/i.test(navigator.userAgent))return;var t=new Date(Date.now()+108e5).toISOString().slice(0,10);if(t>"%s")return;'
+                 'try{if(localStorage.getItem("fa-ngoma")===t||(!app&&localStorage.getItem("fa-first")))return;if(app)localStorage.setItem("fa-daily",JSON.stringify(t))}catch(e){return}r.classList.add("ng-on")' % NGOMA["date"])
     head += "})();</script><!--/ngoma-->"
     h = h.replace("</head>", head + "</head>", 1)
-    body = '<!--ngoma--><a class="ng-strip" href="/live.html"><span>Ngoma na Marafiki</span><span>13 February</span></a>'
+    body = ('<!--ngoma--><a class="ng-strip" href="/first-access"><span>Ngoma na Marafiki, 13 Feb</span><b>Get first access</b></a>'
+            '<script>try{if(localStorage.getItem("fa-first"))document.querySelector(".ng-strip b").textContent="You\u2019re on the list"}catch(e){}</script>')
     if f == "index.html":
         body += ('<div class="ng-open" role="dialog" aria-label="Ngoma na Marafiki"><img src="/img/ngoma-poster.webp" width="1200" height="1089" alt="%s">'
                  '<div class="ng-count"><b></b><span></span></div><div class="ng-go"><a href="/first-access">Get first access</a><button type="button">Go to Flavor</button></div></div>'

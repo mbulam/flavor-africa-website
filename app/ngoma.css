@@ -19,13 +19,17 @@ html.ngoma .fa-splash{background:var(--ng)}
 /* strip above the header, website only */
 .ng-strip{display:none}
 html.ngoma:not(.app) .ng-strip{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:46px;padding:0 max(16px,calc((100vw - 1180px)/2));background:var(--ng) url(/img/ngoma-pattern.jpg) center 30%/max(560px,60vw) auto;color:var(--ngi);font-family:var(--body);font-size:14.5px;font-weight:600;text-decoration:none}
+.ng-strip b{flex:none;background:var(--ngi);color:#fff;border-radius:17px;min-height:34px;padding:0 15px;display:flex;align-items:center;font-weight:600;font-size:14px}
+html.ngoma:not(.app) .ng-strip{min-height:54px}
+@media (max-width:360px){html.ngoma:not(.app) .ng-strip{font-size:12.5px;line-height:1.25}.ng-strip b{padding:0 12px;font-size:13px}}
+.ng-cta{display:none}html.ngoma .ng-cta{display:flex;align-items:center;justify-content:center;min-height:54px;margin-top:22px;border-radius:27px;background:#fff;color:#0B2A22;font-weight:600;font-size:16.5px;text-decoration:none}
 /* the poster block on Home and Live */
 .ng-poster{display:none}
 html.ngoma .band{background:var(--ng) url(/img/ngoma-pattern.jpg) center top/cover no-repeat;color:var(--ngi)}
 html.ngoma .band .ng-poster{display:block;width:100%;max-width:560px;height:auto;margin:0 auto}
 html.ngoma .band .tag,html.ngoma .band h2,html.ngoma .band p{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);margin:0!important}
 html.ngoma .band .facts{font-weight:600}html.ngoma .band .facts div{border-color:rgba(11,42,34,.35)}
-/* the app's first screen: once a day, until the show */
+/* the first screen, app and website Home: once a day, until the show */
 .ng-open{display:none}
 html.ng-on,html.ng-on body{overflow:hidden!important;background:#3CB69A!important}
 html.ng-on .ng-open{position:fixed;inset:0;z-index:1100;display:flex;flex-direction:column;align-items:center;justify-content:space-between;background:#3CB69A url(/img/ngoma-pattern.jpg) center/cover no-repeat;color:#fff;

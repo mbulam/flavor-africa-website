@@ -246,7 +246,7 @@ NGOMA NA MARAFIKI SEASON (added 21 Dec 2026)
 - Green theme on every page: app/ngoma.css, switched on by NGOMA in _site.py. To go back to purple: set NGOMA = None
   and run python3 _site.py. The Ngoma block then keeps its last text; edit it in index.html and live.html.
 - Venue and tickets: change them in NGOMA (_site.py) and rebuild.
-- The app opens on the poster with a countdown, once a day per phone, up to and including 13 Feb 2027 (Nairobi).
+- The app and the website's Home open on the poster with a countdown (website: not for people already on the list), once a day per phone, up to and including 13 Feb 2027 (Nairobi).
   While it runs, Flavor Daily doesn't open on its own but still opens from its card on Today.
 - Art: img/ngoma-poster.webp (see-through lettering) over img/ngoma-pattern.jpg.
 - First access list: first-access.html (its own page, linked from the countdown, the Ngoma block and the app's Live tab).
