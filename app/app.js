@@ -703,7 +703,8 @@
     var html = ttl("<b>Live</b>", "Our own shows and the best of Nairobi each weekend.");
     if (name) {
       html += '<div class="fx-card" style="height:430px;background-image:url(\'/' + esc(sh.i || "img/ay-live.jpg") + '\');background-position:' + esc(sh.o || "center 40%") + '"><div class="in"><span class="k">Next from Flavor Africa</span><h2 class="fx-cap">' + capHtml(name) + "</h2><p>" + esc(line) + '</p><div class="fx-btns">' +
-        (push.ok ? '<button type="button" class="fx-btn" data-alerts>Get alerts</button>' : "") + (navigator.share ? '<button type="button" class="fx-btn o" data-share>Share</button>' : "") + "</div></div></div>";
+        (band && band.querySelector('a[href="/first-access"]') ? '<a class="fx-btn" href="/first-access">Get first access</a>' : "") +
+        (push.ok ? '<button type="button" class="fx-btn o" data-alerts>Get alerts</button>' : "") + (navigator.share ? '<button type="button" class="fx-btn o" data-share>Share</button>' : "") + "</div></div></div>";
       if (facts.length) html += '<div class="fx-stats">' + facts.map(function (f) { return '<div><span>' + esc(f[0]) + '</span><b style="font-size:14px;font-weight:600;margin-top:3px">' + esc(f[1]) + "</b></div>"; }).join("") + "</div>";
     }
     var fs = feed.fanseat;

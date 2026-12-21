@@ -389,7 +389,7 @@ NG_ALT = "Ngoma na Marafiki, Lovers &amp; Friends Edition. Save the date: Februa
 def ngoma_band():
     return ('<section class="band"><div class="wrap"><div><img class="ng-poster" src="/img/ngoma-poster.webp" width="1200" height="1089" alt="%s"><span class="tag">Coming soon</span><h2 style="margin-top:16px">Ngoma na <b>Marafiki</b></h2>'
             '<p>Save the date. Venue and tickets are on the way.</p></div><div class="facts"><div><span>Date</span><span>%s</span></div><div><span>Venue</span><span>%s</span></div>'
-            '<div><span>Tickets</span><span>%s</span></div><div><span>First to know</span><span><a href="https://www.instagram.com/flavor.africacorp" target="_blank" rel="noopener">@flavor.africacorp</a></span></div></div></div></section>'
+            '<div><span>Tickets</span><span>%s</span></div><div><span>First to know</span><span><a href="/first-access" style="text-decoration:underline;text-underline-offset:3px">Get first access</a></span></div></div></div></section>'
             % (NG_ALT, NGOMA["date_text"], NGOMA["venue"], NGOMA["tickets"]))
 
 
@@ -410,11 +410,12 @@ def add_ngoma(f, h):
     body = '<!--ngoma--><a class="ng-strip" href="/live.html"><span>Ngoma na Marafiki</span><span>13 February</span></a>'
     if f == "index.html":
         body += ('<div class="ng-open" role="dialog" aria-label="Ngoma na Marafiki"><img src="/img/ngoma-poster.webp" width="1200" height="1089" alt="%s">'
-                 '<div class="ng-count"><b></b><span></span></div><button type="button">Go to Flavor</button></div>'
+                 '<div class="ng-count"><b></b><span></span></div><div class="ng-go"><a href="/first-access">Get first access</a><button type="button">Go to Flavor</button></div></div>'
                  '<script>(function(){var r=document.documentElement;if(!r.classList.contains("ng-on"))return;var o=document.querySelector(".ng-open"),t=new Date(Date.now()+108e5).toISOString().slice(0,10),'
                  'n=Math.round((Date.parse("%s")-Date.parse(t))/864e5),b=o.querySelector("b"),s=o.querySelector(".ng-count span");'
                  'if(n>0){b.textContent=n;s.textContent=n===1?"day to go":"days to go"}else{b.className="w";b.textContent="It\u2019s today"}'
-                 'o.querySelector("button").addEventListener("click",function(){try{localStorage.setItem("fa-ngoma",t)}catch(e){}r.classList.remove("ng-on")})})();</script>' % (NG_ALT, NGOMA["date"]))
+                 'function seen(){try{localStorage.setItem("fa-ngoma",t)}catch(e){}}try{if(localStorage.getItem("fa-first"))o.querySelector("a").remove()}catch(e){}'
+                 'o.addEventListener("click",function(e){if(e.target.closest("a"))seen();else if(e.target.closest("button")){seen();r.classList.remove("ng-on")}})})();</script>' % (NG_ALT, NGOMA["date"]))
     h = re.sub(r"(<body[^>]*>)", lambda m: m.group(1) + body + "<!--/ngoma-->", h, count=1)
     if '<section class="band">' in h:
         h = re.sub(r'<section class="band">.*?</section>', lambda m: ngoma_band(), h, count=1, flags=re.S)
@@ -821,7 +822,7 @@ def mark_scheduled():
 def build_sitemap():
     today = nairobi_today().isoformat()
     live = [s for s in STORIES if s[6][:10] <= today]  # scheduled stories join the sitemap on their date
-    pages = ["index.html", "news.html"] + [k + ".html" for k in SECTIONS if k != "news"] + ["about.html", "games.html", "trivia.html", "connections.html", "ballot.html", "finish.html", "duo.html"] + [s[0] + ".html" for s in live]
+    pages = ["index.html", "news.html"] + [k + ".html" for k in SECTIONS if k != "news"] + ["about.html", "games.html", "trivia.html", "connections.html", "ballot.html", "finish.html", "duo.html", "first-access.html"] + [s[0] + ".html" for s in live]
     seen, rows = set(), []
     for p in pages:
         if p in seen:
@@ -877,7 +878,7 @@ if __name__ == "__main__":
         if m:
             pages[k + ".html"] = [x for x in re.findall(r'<(?:span|a)[^>]*>(.*?)</(?:span|a)>', m.group(1)) if x != "All"]
     for f in sorted(os.listdir(SITE)):
-        if f.endswith(".html"):
+        if f.endswith(".html") and f != "first-access.html":   # its own bare page: no menu, tabs or banners
             wr(f, add_ngoma(f, add_pwa(add_analytics(link_menu(fix_nav(f, rd(f)), pages)))))
     build_sections()
     build_home()

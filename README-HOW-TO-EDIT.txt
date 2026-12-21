@@ -249,3 +249,6 @@ NGOMA NA MARAFIKI SEASON (added 21 Dec 2026)
 - The app opens on the poster with a countdown, once a day per phone, up to and including 13 Feb 2027 (Nairobi).
   While it runs, Flavor Daily doesn't open on its own but still opens from its card on Today.
 - Art: img/ngoma-poster.webp (see-through lettering) over img/ngoma-pattern.jpg.
+- First access list: first-access.html (its own page, linked from the countdown, the Ngoma block and the app's Live tab).
+  Sign-ups go to functions/api/firstaccess.js (D1 table "first_access"); the team sees, downloads and edits the list on the
+  inbox page. The list closes by itself after 13 Feb 2027. Names and numbers are never shown anywhere else.

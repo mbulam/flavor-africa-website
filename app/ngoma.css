@@ -34,6 +34,9 @@ padding:calc(env(safe-area-inset-top,0px) + 7vh) 0 calc(env(safe-area-inset-bott
 .ng-count b{display:block;font-size:clamp(60px,10vh,84px);font-weight:800;letter-spacing:-.04em;line-height:1}
 .ng-count b.w{font-size:clamp(44px,7vh,60px)}
 .ng-count span{display:block;font-size:19px;font-weight:600;margin-top:2px}
-.ng-open button{width:calc(100% - 48px);max-width:420px;min-height:54px;border:0;border-radius:27px;background:#fff;color:#0B2A22;font:600 16.5px "Schibsted Grotesk","Segoe UI",Helvetica,Arial,sans-serif;cursor:pointer}
-.ng-open button:focus-visible{outline:3px solid #0B2A22;outline-offset:3px}
+.ng-go{display:grid;gap:10px;width:calc(100% - 48px);max-width:420px}
+.ng-go a,.ng-go button{display:flex;align-items:center;justify-content:center;width:100%;min-height:54px;border:1.5px solid #fff;border-radius:27px;background:#fff;color:#0B2A22;font:600 16.5px "Schibsted Grotesk","Segoe UI",Helvetica,Arial,sans-serif;text-decoration:none;cursor:pointer}
+.ng-go a+button{background:none;color:#fff}
+.ng-go a:focus-visible,.ng-go button:focus-visible{outline:3px solid #0B2A22;outline-offset:3px}
+@media (max-height:700px){.ng-open img{width:min(100vw,48vh)}html.ng-on .ng-open{padding-top:calc(env(safe-area-inset-top,0px) + 4vh)}}
 html.ngoma .fx-stats>div{padding-right:10px}
