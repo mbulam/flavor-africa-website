@@ -199,7 +199,7 @@ HERO = {"grammys-2027-nominations"}   # the big top story (hand-set in index.htm
 # t (name), d (one line), i (photo in img/), href (where the tap goes). Set TODAYS_PICKS = None to go back to the cover story.
 TODAYS_PICKS = {"know": "tg-blk", "know_name": "tg.blk",
                 "know_line": "The Mombasa bedroom producer opening doors for alternative music.",
-                "show": {"t": "Ngoma na Marafiki", "d": "Ayrosh is on the line-up. Saturday 13 February.",
+                "show": {"t": "Ngoma na Marafiki", "d": "Saturday 13 February. Get on the list for first access.",
                          "i": "img/ngoma-thumb.jpg", "o": "center", "href": "/live.html"}}
 # Editor's picks (changed 17 Nov 2026): three a day, never repeating anything shown in the
 # last two days. Two slots go to the newest stories not shown recently, so a new story
