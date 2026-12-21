@@ -1,0 +1,39 @@
+/* Ngoma na Marafiki season (added 21 Dec 2026): the green theme, the strip at the top, the poster block and the
+   app's countdown screen. Switched on by NGOMA in _site.py. Set NGOMA = None there and rebuild to go back to purple. */
+html.ngoma{--ng:#3CB69A;--ngi:#0B2A22;--accent:#14705B;--purple:#14705B;--yellow:#3CB69A;--line:#E1E8E5;--tint:#F1F7F5;--ghost:rgba(20,112,91,.08)}
+html.ngoma[data-theme="dark"]{--accent:#6FD8BE;--line:#262629;--tint:#141416;--ghost:rgba(111,216,190,.08)}
+@media (prefers-color-scheme:dark){html.ngoma:not([data-theme="light"]){--accent:#6FD8BE;--line:#262629;--tint:#141416;--ghost:rgba(111,216,190,.08)}}
+html.ngoma .logo{color:var(--ink)}
+html.ngoma .ticker{background:var(--ng);color:var(--ngi)}html.ngoma .tk-it i{background:var(--ngi)}
+html.ngoma .secbar,html.ngoma footer,html.ngoma .facts2,html.ngoma .phead h1,html.ngoma .fa-fy-hd{border-top-color:var(--ng)}
+html.ngoma .segs a[aria-pressed="true"]{background:var(--ng);border-color:var(--ng);color:var(--ngi)}
+html.ngoma .f10x .f10-week button[aria-selected=true]{background:var(--ng);border-color:var(--ng);color:var(--ngi)}
+html.ngoma .f10x .f10-week button[aria-selected=true] b{color:var(--ngi);opacity:1}
+html.ngoma .f10x .one .f10-rk,html.ngoma .f10x .one .mv{background:var(--ng);color:var(--ngi)}
+html.ngoma .f10x .f10-big,html.ngoma .f10x .one .f10-btn,html.ngoma .f10x .f10 li.on .f10-btn{background:var(--ng);border-color:var(--ng);color:var(--ngi)}
+html.ngoma .f10x .f10-art{background:var(--ng)}html.ngoma .f10x .f10-ph,html.ngoma .f10x .f10-ph b{color:var(--ngi)}
+html.ngoma .fx-btn.d{background:var(--ng);border-color:var(--ng);color:var(--ngi)}
+html.ngoma .fa-install{border-top-color:var(--ng)}html.ngoma .fa-install button.ok{background:var(--ng);border-color:var(--ng);color:var(--ngi)}
+html.ngoma .cookie-note{border-top-color:var(--ng)}html.ngoma .cookie-note button{outline-color:var(--ng)}
+html.ngoma .fa-splash{background:var(--ng)}
+/* strip above the header, website only */
+.ng-strip{display:none}
+html.ngoma:not(.app) .ng-strip{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:46px;padding:0 max(16px,calc((100vw - 1180px)/2));background:var(--ng) url(/img/ngoma-pattern.jpg) center 30%/max(560px,60vw) auto;color:var(--ngi);font-family:var(--body);font-size:14.5px;font-weight:600;text-decoration:none}
+/* the poster block on Home and Live */
+.ng-poster{display:none}
+html.ngoma .band{background:var(--ng) url(/img/ngoma-pattern.jpg) center top/cover no-repeat;color:var(--ngi)}
+html.ngoma .band .ng-poster{display:block;width:100%;max-width:560px;height:auto;margin:0 auto}
+html.ngoma .band .tag,html.ngoma .band h2,html.ngoma .band p{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);margin:0!important}
+html.ngoma .band .facts{font-weight:600}html.ngoma .band .facts div{border-color:rgba(11,42,34,.35)}
+/* the app's first screen: once a day, until the show */
+.ng-open{display:none}
+html.ng-on,html.ng-on body{overflow:hidden!important;background:#3CB69A!important}
+html.ng-on .ng-open{position:fixed;inset:0;z-index:1100;display:flex;flex-direction:column;align-items:center;justify-content:space-between;background:#3CB69A url(/img/ngoma-pattern.jpg) center/cover no-repeat;color:#fff;
+padding:calc(env(safe-area-inset-top,0px) + 7vh) 0 calc(env(safe-area-inset-bottom,0px) + 28px);font-family:"Schibsted Grotesk","Segoe UI",Helvetica,Arial,sans-serif;text-align:center;touch-action:manipulation}
+.ng-open img{display:block;width:min(100vw,56vh,520px);height:auto}
+.ng-count b{display:block;font-size:clamp(60px,10vh,84px);font-weight:800;letter-spacing:-.04em;line-height:1}
+.ng-count b.w{font-size:clamp(44px,7vh,60px)}
+.ng-count span{display:block;font-size:19px;font-weight:600;margin-top:2px}
+.ng-open button{width:calc(100% - 48px);max-width:420px;min-height:54px;border:0;border-radius:27px;background:#fff;color:#0B2A22;font:600 16.5px "Schibsted Grotesk","Segoe UI",Helvetica,Arial,sans-serif;cursor:pointer}
+.ng-open button:focus-visible{outline:3px solid #0B2A22;outline-offset:3px}
+html.ngoma .fx-stats>div{padding-right:10px}

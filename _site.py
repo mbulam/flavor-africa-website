@@ -199,7 +199,7 @@ HERO = {"grammys-2027-nominations"}   # the big top story (hand-set in index.htm
 # t (name), d (one line), i (photo in img/), href (where the tap goes). Set TODAYS_PICKS = None to go back to the cover story.
 TODAYS_PICKS = {"know": "tg-blk", "know_name": "tg.blk",
                 "know_line": "The Mombasa bedroom producer opening doors for alternative music.",
-                "show": {"t": "Ngoma na Marafiki", "d": "Ayrosh is on the line-up. Date coming soon.",
+                "show": {"t": "Ngoma na Marafiki", "d": "Ayrosh is on the line-up. Saturday 13 February.",
                          "i": "img/ay-live.jpg", "o": "center 40%", "href": "/live.html"}}
 # Editor's picks (changed 17 Nov 2026): three a day, never repeating anything shown in the
 # last two days. Two slots go to the newest stories not shown recently, so a new story
@@ -378,6 +378,49 @@ def add_pwa(h):
     return h.replace("</body>", PWA_BODY + "</body>", 1)
 
 
+# ---- Ngoma na Marafiki season (added 21 Dec 2026) ----
+# Green theme on every page (app/ngoma.css), a strip above the header, the poster in the Ngoma block on Home and Live,
+# and a countdown screen that opens the app once a day per phone. The countdown screen stops by itself after the show day;
+# the colours stay until NGOMA is set to None (then rebuild), which puts the purple back.
+NGOMA = {"date": "2027-02-13", "date_text": "Saturday 13 February 2027", "venue": "To be announced", "tickets": "Coming soon"}
+NG_ALT = "Ngoma na Marafiki, Lovers &amp; Friends Edition. Save the date: February 13th 2027"
+
+
+def ngoma_band():
+    return ('<section class="band"><div class="wrap"><div><img class="ng-poster" src="/img/ngoma-poster.webp" width="1200" height="1089" alt="%s"><span class="tag">Coming soon</span><h2 style="margin-top:16px">Ngoma na <b>Marafiki</b></h2>'
+            '<p>Save the date. Venue and tickets are on the way.</p></div><div class="facts"><div><span>Date</span><span>%s</span></div><div><span>Venue</span><span>%s</span></div>'
+            '<div><span>Tickets</span><span>%s</span></div><div><span>First to know</span><span><a href="https://www.instagram.com/flavor.africacorp" target="_blank" rel="noopener">@flavor.africacorp</a></span></div></div></div></section>'
+            % (NG_ALT, NGOMA["date_text"], NGOMA["venue"], NGOMA["tickets"]))
+
+
+def add_ngoma(f, h):
+    """Put the season's head code, strip, poster block and countdown screen in (or take them out when NGOMA is None)."""
+    h = re.sub(r"<!--ngoma-->.*?<!--/ngoma-->", "", h, flags=re.S)
+    if not NGOMA:
+        return h
+    # The head code runs before anything is drawn, so the countdown is the first thing on screen. It also marks today's
+    # Flavor Daily as seen, so the Daily doesn't open on top of it (it still opens from its card on Today).
+    head = ('<!--ngoma--><link rel="stylesheet" href="/app/ngoma.css"><script>(function(){var r=document.documentElement;r.classList.add("ngoma");'
+            'var m=document.querySelector("meta[name=theme-color]");if(m)m.content="#3CB69A";')
+    if f == "index.html":
+        head += ('if(!r.classList.contains("app")||location.hash)return;var t=new Date(Date.now()+108e5).toISOString().slice(0,10);if(t>"%s")return;'
+                 'try{if(localStorage.getItem("fa-ngoma")===t)return;localStorage.setItem("fa-daily",JSON.stringify(t))}catch(e){return}r.classList.add("ng-on")' % NGOMA["date"])
+    head += "})();</script><!--/ngoma-->"
+    h = h.replace("</head>", head + "</head>", 1)
+    body = '<!--ngoma--><a class="ng-strip" href="/live.html"><span>Ngoma na Marafiki</span><span>13 February</span></a>'
+    if f == "index.html":
+        body += ('<div class="ng-open" role="dialog" aria-label="Ngoma na Marafiki"><img src="/img/ngoma-poster.webp" width="1200" height="1089" alt="%s">'
+                 '<div class="ng-count"><b></b><span></span></div><button type="button">Go to Flavor</button></div>'
+                 '<script>(function(){var r=document.documentElement;if(!r.classList.contains("ng-on"))return;var o=document.querySelector(".ng-open"),t=new Date(Date.now()+108e5).toISOString().slice(0,10),'
+                 'n=Math.round((Date.parse("%s")-Date.parse(t))/864e5),b=o.querySelector("b"),s=o.querySelector(".ng-count span");'
+                 'if(n>0){b.textContent=n;s.textContent=n===1?"day to go":"days to go"}else{b.className="w";b.textContent="It\u2019s today"}'
+                 'o.querySelector("button").addEventListener("click",function(){try{localStorage.setItem("fa-ngoma",t)}catch(e){}r.classList.remove("ng-on")})})();</script>' % (NG_ALT, NGOMA["date"]))
+    h = re.sub(r"(<body[^>]*>)", lambda m: m.group(1) + body + "<!--/ngoma-->", h, count=1)
+    if '<section class="band">' in h:
+        h = re.sub(r'<section class="band">.*?</section>', lambda m: ngoma_band(), h, count=1, flags=re.S)
+    return h
+
+
 def add_filter(h):
     h = re.sub(r'<script>\(function\(\)\{var bar=document\.querySelector\("\.segs"\).*?</script>', "", h, flags=re.S)
     return h.replace("</body>", FILTER + "</body>", 1)
@@ -502,7 +545,7 @@ def build_sections():
 # fixed lines below dropped in between. Nothing repeats until the whole pool has gone by.
 TK_DAYS = 30            # stories from the last 30 days go in the strip
 TK_WEEKLY = {"Nairobi This Weekend", "The Watchlist", "The Drop"}
-TK_FIXED = [("Ngoma na Marafiki \u00b7 Coming soon", "live.html"),
+TK_FIXED = [("Ngoma na Marafiki \u00b7 13 February", "live.html"),
             ("Follow @flavor.africacorp", "https://www.instagram.com/flavor.africacorp")]
 TKJS = ('<script>(function(){var t=document.querySelector(".ticker[data-pool]");if(!t)return;'
         'var tr=t.querySelector(".tk-track"),src=t.querySelector("template");if(!tr||!src)return;'
@@ -816,7 +859,7 @@ def write_version():
     # the app clears its saved pages and reloads, so updates arrive without reinstalling (14 Nov 2026).
     import hashlib
     h = hashlib.sha1()
-    files = sorted(f for f in os.listdir(SITE) if f.endswith(".html")) + ["style.css", "app/app.js", "app/app.css", "app/fanseat.js", "app/feed.json", "app/trivia.js", "app/trivia.json", "app/trivia.css", "app/connections.js", "app/connections.json", "app/connections.css", "app/fx.css", "app/finish.js", "app/finish.json", "app/finish.css", "app/duo.js", "app/duo.json", "app/duo.css", "app/ballot.js", "app/ballot.json", "app/ballot.css", "app/gta.js", "app/gta.json", "app/gta.css", "sw.js"]
+    files = sorted(f for f in os.listdir(SITE) if f.endswith(".html")) + ["style.css", "app/app.js", "app/app.css", "app/fanseat.js", "app/feed.json", "app/trivia.js", "app/trivia.json", "app/trivia.css", "app/connections.js", "app/connections.json", "app/connections.css", "app/fx.css", "app/ngoma.css", "app/finish.js", "app/finish.json", "app/finish.css", "app/duo.js", "app/duo.json", "app/duo.css", "app/ballot.js", "app/ballot.json", "app/ballot.css", "app/gta.js", "app/gta.json", "app/gta.css", "sw.js"]
     for f in files:
         fp = os.path.join(SITE, f)
         if os.path.exists(fp):
@@ -835,7 +878,7 @@ if __name__ == "__main__":
             pages[k + ".html"] = [x for x in re.findall(r'<(?:span|a)[^>]*>(.*?)</(?:span|a)>', m.group(1)) if x != "All"]
     for f in sorted(os.listdir(SITE)):
         if f.endswith(".html"):
-            wr(f, add_pwa(add_analytics(link_menu(fix_nav(f, rd(f)), pages))))
+            wr(f, add_ngoma(f, add_pwa(add_analytics(link_menu(fix_nav(f, rd(f)), pages)))))
     build_sections()
     build_home()
     build_flavor10()
