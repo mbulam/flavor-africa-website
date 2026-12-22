@@ -398,6 +398,11 @@ def add_ngoma(f, h):
     h = re.sub(r"<!--ngoma-->.*?<!--/ngoma-->", "", h, flags=re.S)
     if not NGOMA:
         return h
+    # Link previews (WhatsApp, Google share, iMessage) show the Ngoma poster instead of the purple card on the pages that use
+    # the general card, and on Live. Stories keep their own photo. (22 Dec 2026)
+    if f == "live.html":
+        h = re.sub(r'(<meta (?:property="og:image"|name="twitter:image") content=")[^"]*"', r'\1https://flavorafricagroup.org/img/ngoma-share.jpg"', h)
+    h = h.replace("https://flavorafricagroup.org/img/share.jpg", "https://flavorafricagroup.org/img/ngoma-share.jpg")
     # The head code runs before anything is drawn, so the countdown is the first thing on screen (Home only).
     # App: every time the app is opened, or brought back after 30 minutes away (fixed 21 Dec 2026: iPhones bring an open app
     # back without loading a page, so the check also runs in the body script when the app returns to the front).
