@@ -110,10 +110,10 @@
     var r = result(), g = r ? null : run(), card;
     if (set && g) {
       var at = Math.min(g.ans.length + 1, set.qs.length);
-      card = '<div class="fx-card" style="height:360px;background-image:url(\'/' + esc(set.img) + '\');background-position:center 35%"><div class="in"><span class="k">Today · ' + esc(dayName) + '</span><h2 class="fx-cap">' + title() + "</h2><p>" +
+      card = '<div class="fx-card" style="height:360px;background-image:url(\'/' + esc(set.img) + '\');background-position:' + esc(set.pos || "center 35%") + '"><div class="in"><span class="k">Today · ' + esc(dayName) + '</span><h2 class="fx-cap">' + title() + "</h2><p>" +
         "You're on question " + at + " of " + set.qs.length + ", with " + g.score + " right so far." + (g.left ? " The question you left counted as time's up." : "") + '</p><div class="fx-btns"><button type="button" class="fx-btn" data-a="start">Keep going</button>' + remindBtn() + "</div></div></div>";
     } else if (set) {
-      card = '<div class="fx-card" style="height:360px;background-image:url(\'/' + esc(set.img) + '\');background-position:center 35%"><div class="in"><span class="k">Today · ' + esc(dayName) + '</span><h2 class="fx-cap">' + title() + "</h2><p>" +
+      card = '<div class="fx-card" style="height:360px;background-image:url(\'/' + esc(set.img) + '\');background-position:' + esc(set.pos || "center 35%") + '"><div class="in"><span class="k">Today · ' + esc(dayName) + '</span><h2 class="fx-cap">' + title() + "</h2><p>" +
         (r ? "You scored " + r.score + "/10 and " + r.pts + " points. A new ten lands tomorrow." : "Ten questions. Fifteen seconds each. Faster answers score more.") + '</p><div class="fx-btns">' +
         (r ? '<button type="button" class="fx-btn" data-a="results">See your score</button>' : '<button type="button" class="fx-btn" data-a="start">Play now</button>') + remindBtn() + "</div></div></div>";
     } else {

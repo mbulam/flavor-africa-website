@@ -1,5 +1,5 @@
 {
-  "_how": "Flavor Trivia (added 16 Nov 2026). One set per date (Nairobi time). Each set: theme, img (photo for the card), qs = 10 questions. Each question: q, a (4 options), c (index of the right option, 0-3), x (one line shown after answering), s (optional story slug for 'Read our story'). Every answer checked against 2+ sources before it goes in. Week (from 21 Dec 2026): Mon KE Music, Tue Sitcom Night (one show per week, global or Kenyan; theme label stays 'Sitcom Night', the show is named in the questions), Wed Pop Culture, Thu Magical Kenya, Fri Movie Night, Sat Sport, Sun Mixed Bag (leaderboard day). Before 21 Dec: Mon Music, Tue Art & Film, Wed Pop Culture, Thu Countries, Fri Awards, Sat Sport, Sun History. A day with no set simply hides the Trivia card.",
+  "_how": "Flavor Trivia (added 16 Nov 2026). One set per date (Nairobi time). Each set: theme, img (photo for the card; it must show that day's actual theme, e.g. the week's sitcom), pos (optional, which part of the photo shows, e.g. 'center 0%'), qs = 10 questions. Each question: q, a (4 options), c (index of the right option, 0-3), x (one line shown after answering), s (optional story slug for 'Read our story'). Every answer checked against 2+ sources before it goes in. Week (from 21 Dec 2026): Mon KE Music, Tue Sitcom Night (one show per week, global or Kenyan; theme label stays 'Sitcom Night', the show is named in the questions), Wed Pop Culture, Thu Magical Kenya, Fri Movie Night, Sat Sport, Sun Mixed Bag (leaderboard day). Before 21 Dec: Mon Music, Tue Art & Film, Wed Pop Culture, Thu Countries, Fri Awards, Sat Sport, Sun History. A day with no set simply hides the Trivia card.",
   "sets": {
     "2026-11-16": {
       "theme": "Music",
@@ -4236,7 +4236,8 @@
     },
     "2026-12-22": {
       "theme": "Sitcom Night",
-      "img": "img/mil-crowd.jpg",
+      "img": "img/tv-friends.jpg",
+      "pos": "center 25%",
       "qs": [
         {
           "q": "Friends first. What's the name of the coffee shop where the gang hangs out?",
@@ -4352,7 +4353,8 @@
     },
     "2026-12-23": {
       "theme": "Pop Culture",
-      "img": "img/hn-party.jpg",
+      "img": "img/tv-diana.jpg",
+      "pos": "center 0%",
       "qs": [
         {
           "q": "Princess Diana's \"revenge dress\" just became the priciest piece of clothing ever sold at auction. Roughly how much did it go for?",
@@ -4470,7 +4472,8 @@
     },
     "2026-12-24": {
       "theme": "Magical Kenya",
-      "img": "img/nw-skyline.jpg",
+      "img": "img/tv-diani.jpg",
+      "pos": "center 60%",
       "qs": [
         {
           "q": "Diani Beach is in which county?",
@@ -4702,7 +4705,8 @@
     },
     "2026-12-26": {
       "theme": "Sport",
-      "img": "img/teg-sydney.jpg",
+      "img": "img/tv-worldcup.jpg",
+      "pos": "center 8%",
       "qs": [
         {
           "q": "Who won the 2026 World Cup?",
@@ -4822,7 +4826,8 @@
     },
     "2026-12-27": {
       "theme": "Mixed Bag",
-      "img": "img/fva-stage.jpg",
+      "img": "img/tv-squidgame.jpg",
+      "pos": "center 100%",
       "qs": [
         {
           "q": "Which Big Bang Theory character's catchphrase is \"Bazinga\"?",
