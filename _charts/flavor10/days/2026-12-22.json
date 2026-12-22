@@ -1,0 +1,111 @@
+{
+ "date": "2026-12-22",
+ "label": "22 DEC 2026",
+ "kind": "west",
+ "name": "West Africa",
+ "line": "The biggest new songs in Nigeria, Ghana, Côte d'Ivoire and Senegal, all out in the last month.",
+ "window": 30,
+ "sources": "Apple Music most played: Nigeria, Ghana, Côte d'Ivoire, Senegal",
+ "songs": [
+  {
+   "title": "GEN Z III",
+   "artist": "Fameye, MANAMEPEE & AlorG",
+   "apple": "6846609625",
+   "out": "2026-12-10",
+   "points": 96,
+   "where": [
+    "gh"
+   ]
+  },
+  {
+   "title": "Akpan Akpari [Remix]",
+   "artist": "Seyi Vibez ft. Burna Boy",
+   "apple": "6841713911",
+   "out": "2026-12-17",
+   "points": 94,
+   "where": [
+    "ng"
+   ]
+  },
+  {
+   "title": "LOYAL",
+   "artist": "Peruzzi, Zlatan & Shoday ft. Kidd Carder & Davido",
+   "apple": "6845629808",
+   "out": "2026-12-18",
+   "points": 90,
+   "where": [
+    "ng"
+   ]
+  },
+  {
+   "title": "Carpe Diem",
+   "artist": "Seyi Vibez & Rick Ross",
+   "apple": "6848869135",
+   "out": "2026-12-16",
+   "points": 86,
+   "where": [
+    "ng"
+   ]
+  },
+  {
+   "title": "Kotomoshi",
+   "artist": "MANAMEPEE",
+   "apple": "6835979611",
+   "out": "2026-11-27",
+   "points": 85,
+   "where": [
+    "gh"
+   ]
+  },
+  {
+   "title": "Feel My Soul",
+   "artist": "Wally B. Seck ft. Amira Abed",
+   "apple": "6840069686",
+   "out": "2026-12-04",
+   "points": 79,
+   "where": [
+    "sn"
+   ]
+  },
+  {
+   "title": "Jeli Nala",
+   "artist": "Wally B. Seck ft. Abou Thioubalo",
+   "apple": "6840069699",
+   "out": "2026-12-04",
+   "points": 77,
+   "where": [
+    "sn"
+   ]
+  },
+  {
+   "title": "TIGHT SETTINGS",
+   "artist": "Peruzzi, Zlatan & Shoday",
+   "apple": "6845629807",
+   "out": "2026-12-18",
+   "points": 61,
+   "where": [
+    "ng"
+   ]
+  },
+  {
+   "title": "Room 16",
+   "artist": "Medikal",
+   "apple": "6837516664",
+   "out": "2026-11-27",
+   "points": 46,
+   "where": [
+    "gh"
+   ]
+  },
+  {
+   "title": "Tchaga",
+   "artist": "Lamoula$",
+   "apple": "6842515509",
+   "out": "2026-12-11",
+   "points": 34,
+   "where": [
+    "ci"
+   ]
+  }
+ ]
+}
