@@ -1,0 +1,113 @@
+{
+ "date": "2026-12-23",
+ "label": "23 DEC 2026",
+ "kind": "south",
+ "name": "South",
+ "line": "The biggest new songs in South Africa, Zambia, Zimbabwe and Botswana, all out in the last month.",
+ "window": 45,
+ "sources": "Apple Music most played: South Africa, Zambia, Zimbabwe, Botswana",
+ "songs": [
+  {
+   "title": "Sgijimane",
+   "artist": "Mellow & Sleazy, Optimist Music ZA, Focalistic & Benzoo ft. Al Xapo & Xduppy",
+   "apple": "6846014639",
+   "out": "2026-12-17",
+   "points": 137,
+   "where": [
+    "za",
+    "bw"
+   ]
+  },
+  {
+   "title": "Fine & Single",
+   "artist": "Chef 187",
+   "apple": "6845931606",
+   "out": "2026-12-18",
+   "points": 100,
+   "where": [
+    "zm"
+   ]
+  },
+  {
+   "title": "Bro to Bro",
+   "artist": "Chef 187 ft. James Sakala & Umusepela Crown",
+   "apple": "6845931421",
+   "out": "2026-12-18",
+   "points": 99,
+   "where": [
+    "zm"
+   ]
+  },
+  {
+   "title": "Tezember",
+   "artist": "W4DE, Tkcreedlion & Royal Musiq ft. Mr JazziQ",
+   "apple": "6845055097",
+   "out": "2026-12-18",
+   "points": 77,
+   "where": [
+    "za",
+    "bw"
+   ]
+  },
+  {
+   "title": "Honda Fit",
+   "artist": "Ndine Emma ft. Way Dee, Chanda na Kay & Frank Ro",
+   "apple": "6834089052",
+   "out": "2026-11-14",
+   "points": 73,
+   "where": [
+    "zm"
+   ]
+  },
+  {
+   "title": "Say No to Drugs",
+   "artist": "Hulengende",
+   "apple": "6836813169",
+   "out": "2026-11-19",
+   "points": 66,
+   "where": [
+    "zw"
+   ]
+  },
+  {
+   "title": "uBabawakho",
+   "artist": "Mzukulu ft. Naledi Aphiwe",
+   "apple": "6846226945",
+   "out": "2026-11-13",
+   "points": 64,
+   "where": [
+    "za"
+   ]
+  },
+  {
+   "title": "Bothata Keng",
+   "artist": "Mellow & Sleazy & Focalistic",
+   "apple": "6846014642",
+   "out": "2026-12-17",
+   "points": 48,
+   "where": [
+    "bw"
+   ]
+  },
+  {
+   "title": "KE NNA MORENA",
+   "artist": "BHONA GNT",
+   "apple": "6834299371",
+   "out": "2026-11-13",
+   "points": 46,
+   "where": [
+    "bw"
+   ]
+  },
+  {
+   "title": "African Love Story (From Children of Blood and Bone)",
+   "artist": "Tems & Children of Blood and Bone (Original Motion Picture Soundtrack)",
+   "apple": "6835658298",
+   "out": "2026-11-20",
+   "points": 32,
+   "where": [
+    "zm"
+   ]
+  }
+ ]
+}
