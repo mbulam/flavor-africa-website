@@ -886,6 +886,18 @@ def write_version():
     wr("app/version.txt", h.hexdigest()[:12] + "\n")
 
 
+BARE = ("first-access.html", "tickets.html")
+
+
+def check_tickets():
+    """The Ngoma ticket page must never go out broken (24 Dec 2026: a daily rebuild put the "Get first access" banner on
+    it, sending buyers back to the sign-up form). If anything below is wrong this stops the run before it publishes,
+    and the site stays as it was."""
+    t = rd("tickets.html")
+    assert 'id="buy" href="https://ngomanamarafiki.hustlesasa.shop/products/' in t, "tickets.html: the Buy button has lost its HustleSasa link"
+    assert "ng-strip" not in t and "ng-open" not in t and "/first-access" not in t, "tickets.html: first-access banner is on the ticket page"
+
+
 if __name__ == "__main__":
     for s in STORIES:
         new_page(s)
@@ -896,7 +908,7 @@ if __name__ == "__main__":
         if m:
             pages[k + ".html"] = [x for x in re.findall(r'<(?:span|a)[^>]*>(.*?)</(?:span|a)>', m.group(1)) if x != "All"]
     for f in sorted(os.listdir(SITE)):
-        if f.endswith(".html") and f != "first-access.html":   # its own bare page: no menu, tabs or banners
+        if f.endswith(".html") and f not in BARE:   # their own bare pages: no menu, tabs or banners
             wr(f, add_ngoma(f, add_pwa(add_analytics(link_menu(fix_nav(f, rd(f)), pages)))))
     build_sections()
     build_home()
@@ -905,4 +917,5 @@ if __name__ == "__main__":
     build_app_feed()
     mark_scheduled()
     write_version()
+    check_tickets()
     print("site rebuilt")
