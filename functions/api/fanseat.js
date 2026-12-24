@@ -12,7 +12,7 @@ async function hash(text) {
 }
 // the key travels in a header (not the web address) so it never lands in request logs (19 Nov 2026)
 function isAdmin(key, env) {
-  const want = env.ADMIN_KEY || "";
+  const want = String(env.ADMIN_KEY || "").trim(); // a stray space or line break when saving it does not count
   key = String(key || "");
   if (want.length < 16 || key.length !== want.length) return false;
   let d = 0;
@@ -29,6 +29,8 @@ export async function onRequest({ request, env }) {
     const url = new URL(request.url);
 
     if (request.method === "GET") {
+      // under 16 characters no password can ever work, so say that instead of "wrong password"
+      if (String(env.ADMIN_KEY || "").trim().length < 16) return out({ ok: false, error: "short" }, 403);
       if (!isAdmin(request.headers.get("x-admin-key"), env)) return out({ ok: false, error: "locked" }, 403);
       const qs = (await db.prepare("SELECT n, show, name, q, at FROM questions ORDER BY n DESC LIMIT 1000").all()).results || [];
       let votes = [];

@@ -13,7 +13,7 @@ var p=document.getElementById("pw");document.getElementById("ps").onchange=funct
 document.getElementById("pf").onsubmit=function(ev){ev.preventDefault();var v=p.value.trim();if(!v)return;var h="#"+encodeURIComponent(v);if(location.hash===h)location.reload();else location.hash=h}}
 if(!key){ask("Type the inbox password to see the list.");return}
 fetch("/api/fanseat",{headers:{"x-admin-key":key},cache:"no-store"}).then(function(r){return r.json()}).then(function(d){
-if(!d.ok){if(d.error==="locked")ask("That password isn't right. Check the capitals and try again.");else s.textContent="The inbox isn't set up yet.";return}
+if(!d.ok){if(d.error==="locked")ask("That password isn't right. Check the capitals and try again.");else if(d.error==="short")ask("The password saved in Cloudflare is too short. It needs at least 16 letters and numbers.");else s.textContent="The inbox isn't set up yet.";return}
 s.textContent="Game plays, alerts, Fan Seat questions and the fans' pick. Private: don't share this link.";var h="",shows={},weeks={};
 d.questions.forEach(function(q){(shows[q.show]=shows[q.show]||[]).push(q)});
 h+="<h2>Fan Seat questions</h2>";if(!d.questions.length)h+='<p class="s">No questions yet.</p>';

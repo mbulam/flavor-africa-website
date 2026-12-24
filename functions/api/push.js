@@ -26,7 +26,7 @@ const b64u = (buf) => btoa(String.fromCharCode(...new Uint8Array(buf))).replace(
 const clean = (s, max) => String(s || "").replace(/[\u0000-\u001f\u007f]/g, " ").replace(/\s+/g, " ").trim().slice(0, max);
 // constant-time key check; the inbox sends the key in the x-admin-key header or the POST body, never the web address
 function isAdmin(key, env) {
-  const want = env.ADMIN_KEY || "";
+  const want = String(env.ADMIN_KEY || "").trim(); // a stray space or line break when saving it does not count
   key = String(key || "");
   if (want.length < 16 || key.length !== want.length) return false;
   let d = 0;

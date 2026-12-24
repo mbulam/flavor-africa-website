@@ -15,7 +15,7 @@ async function hash(text) {
   return [...new Uint8Array(d)].slice(0, 12).map((b) => b.toString(16).padStart(2, "0")).join("");
 }
 function isAdmin(key, env) {
-  const want = env.ADMIN_KEY || "";
+  const want = String(env.ADMIN_KEY || "").trim(); // a stray space or line break when saving it does not count
   key = String(key || "");
   if (want.length < 16 || key.length !== want.length) return false;
   let d = 0;
