@@ -382,14 +382,14 @@ def add_pwa(h):
 # Green theme on every page (app/ngoma.css), a strip above the header, the poster in the Ngoma block on Home and Live,
 # and a countdown screen that opens the app and the website's Home (app: every open; website: once a day). The countdown screen stops by itself after the show day;
 # the colours stay until NGOMA is set to None (then rebuild), which puts the purple back.
-NGOMA = {"date": "2027-02-13", "date_text": "Saturday 13 February 2027", "venue": "To be announced", "tickets": "Coming soon"}
+NGOMA = {"date": "2027-02-13", "date_text": "Saturday 13 February 2027", "venue": "Tuscany, Northern Bypass", "tickets": "Early Bird, KES 1,500"}   # tickets on sale to everyone from 24 Dec 2026 (first access ended)
 NG_ALT = "Ngoma na Marafiki, Lovers &amp; Friends Edition. Save the date: February 13th 2027"
 
 
 def ngoma_band():
-    return ('<section class="band"><div class="wrap"><div><img class="ng-poster" src="/img/ngoma-poster.webp" width="1200" height="1089" alt="%s"><span class="tag">Coming soon</span><h2 style="margin-top:16px">Ngoma na <b>Marafiki</b></h2>'
-            '<p>Save the date. Venue and tickets are on the way.</p></div><div class="facts"><div><span>Date</span><span>%s</span></div><div><span>Venue</span><span>%s</span></div>'
-            '<div><span>Tickets</span><span>%s</span></div><a class="ng-cta" href="/first-access">Get first access</a></div></div></section>'
+    return ('<section class="band"><div class="wrap"><div><img class="ng-poster" src="/img/ngoma-poster.webp" width="1200" height="1089" alt="%s"><span class="tag">Tickets out now</span><h2 style="margin-top:16px">Ngoma na <b>Marafiki</b></h2>'
+            '<p>Lovers &amp; Friends Edition. 2 pm to 2 am.</p></div><div class="facts"><div><span>Date</span><span>%s</span></div><div><span>Venue</span><span>%s</span></div>'
+            '<div><span>Tickets</span><span>%s</span></div><a class="ng-cta" href="/tickets">Get tickets</a></div></div></section>'
             % (NG_ALT, NGOMA["date_text"], NGOMA["venue"], NGOMA["tickets"]))
 
 
@@ -406,7 +406,7 @@ def add_ngoma(f, h):
     # The head code runs before anything is drawn, so the countdown is the first thing on screen (Home only).
     # App: every time the app is opened, or brought back after 30 minutes away (fixed 21 Dec 2026: iPhones bring an open app
     # back without loading a page, so the check also runs in the body script when the app returns to the front).
-    # Website: once a day, and not for people already on the list. In the app it also marks today's Flavor Daily as seen,
+    # Website: once a day. In the app it also marks today's Flavor Daily as seen,
     # so the Daily doesn't open on top (it still opens from its card on Today).
     head = ('<!--ngoma--><link rel="stylesheet" href="/app/ngoma.css"><script>(function(){var r=document.documentElement;r.classList.add("ngoma");'
             'var m=document.querySelector("meta[name=theme-color]");if(m)m.content="#3CB69A";')
@@ -415,17 +415,15 @@ def add_ngoma(f, h):
                  'if(app){try{if(sessionStorage.getItem("fa-ng")&&Date.now()-(+localStorage.getItem("fa-away")||Date.now())<18e5)return}catch(e){}'
                  'try{localStorage.setItem("fa-daily",JSON.stringify(t))}catch(e){}}'
                  'else{if(location.hash||/bot|crawl|spider|lighthouse|preview|facebookexternalhit/i.test(navigator.userAgent))return;'
-                 'try{if(localStorage.getItem("fa-ngoma")===t||localStorage.getItem("fa-first"))return}catch(e){return}}r.classList.add("ng-on")' % NGOMA["date"])
+                 'try{if(localStorage.getItem("fa-ngoma")===t)return}catch(e){return}}r.classList.add("ng-on")' % NGOMA["date"])
     head += "})();</script><!--/ngoma-->"
     h = h.replace("</head>", head + "</head>", 1)
-    body = ('<!--ngoma--><a class="ng-strip" href="/first-access"><span>Ngoma na Marafiki, 13 Feb</span><b>Get first access</b></a>'
-            '<script>try{if(localStorage.getItem("fa-first"))document.querySelector(".ng-strip b").textContent="You\u2019re on the list"}catch(e){}</script>'
+    body = ('<!--ngoma--><a class="ng-strip" href="/tickets"><span>Ngoma na Marafiki, 13 Feb</span><b>Get tickets</b></a>'
             '<div class="ng-open" role="dialog" aria-label="Ngoma na Marafiki"><img src="/img/ngoma-poster.webp" width="1200" height="1089"%s alt="%s">'
-            '<div class="ng-count"><b></b><span></span></div><div class="ng-go"><a href="/first-access">Get first access</a><button type="button">Go to Flavor</button></div></div>'
+            '<div class="ng-count"><b></b><span></span></div><div class="ng-go"><a href="/tickets">Get tickets</a><button type="button">Go to Flavor</button></div></div>'
             '<script>(function(){var r=document.documentElement,app=r.classList.contains("app"),o=document.querySelector(".ng-open"),b=o.querySelector("b"),s=o.querySelector(".ng-count span"),END="%s";'
             'function day(){return new Date(Date.now()+108e5).toISOString().slice(0,10)}'
-            'function fill(){var n=Math.round((Date.parse(END)-Date.parse(day()))/864e5);b.className=n>0?"":"w";b.textContent=n>0?n:"It\u2019s today";s.textContent=n>0?(n===1?"day to go":"days to go"):"";'
-            'try{o.querySelector("a").style.display=localStorage.getItem("fa-first")?"none":""}catch(e){}}'
+            'function fill(){var n=Math.round((Date.parse(END)-Date.parse(day()))/864e5);b.className=n>0?"":"w";b.textContent=n>0?n:"It\u2019s today";s.textContent=n>0?(n===1?"day to go":"days to go"):""}'
             'function seen(){try{sessionStorage.setItem("fa-ng","1")}catch(e){}try{localStorage.setItem("fa-ngoma",day());localStorage.setItem("fa-away",Date.now())}catch(e){}}'
             'if(r.classList.contains("ng-on"))fill();'
             'o.addEventListener("click",function(e){if(e.target.closest("a"))seen();else if(e.target.closest("button")){seen();r.classList.remove("ng-on")}});'
@@ -840,7 +838,7 @@ def mark_scheduled():
 def build_sitemap():
     today = nairobi_today().isoformat()
     live = [s for s in STORIES if s[6][:10] <= today]  # scheduled stories join the sitemap on their date
-    pages = ["index.html", "news.html"] + [k + ".html" for k in SECTIONS if k != "news"] + ["about.html", "games.html", "trivia.html", "connections.html", "ballot.html", "finish.html", "duo.html", "first-access.html"] + [s[0] + ".html" for s in live]
+    pages = ["index.html", "news.html"] + [k + ".html" for k in SECTIONS if k != "news"] + ["about.html", "games.html", "trivia.html", "connections.html", "ballot.html", "finish.html", "duo.html", "tickets.html"] + [s[0] + ".html" for s in live]
     seen, rows = set(), []
     for p in pages:
         if p in seen:
@@ -886,7 +884,7 @@ def write_version():
     wr("app/version.txt", h.hexdigest()[:12] + "\n")
 
 
-BARE = ("first-access.html", "tickets.html")
+BARE = ("tickets.html",)
 
 
 def check_tickets():

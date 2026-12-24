@@ -47,7 +47,7 @@ w.innerHTML=x}).catch(function(){})}
 function first(){fetch("/api/firstaccess",{headers:{"x-admin-key":key},cache:"no-store"}).then(function(r){return r.json()}).then(function(d){if(!d.ok)return;var w=document.getElementById("fa1");if(!w){w=document.createElement("div");w.id="fa1";o.insertBefore(w,o.firstChild)}
 var P={"1":"Just me","2":"2","3-5":"3 to 5","6+":"6 or more"},c={};d.list.forEach(function(p){c[p.party]=(c[p.party]||0)+1});
 var x='<h2>Ngoma first access</h2><p class="s"><b>'+d.list.length+"</b> "+(d.list.length===1?"person is":"people are")+" on the list, "+d.list.filter(function(p){return p.email}).length+" with an email."+(d.list.length?" "+Object.keys(P).filter(function(k){return c[k]}).map(function(k){return P[k]+": "+c[k]}).join(" · "):"")+"</p>";
-var W="Hi {name}, it\u2019s the Ngoma na Marafiki team. You signed up for first access, so you get tickets before everyone else. Early Bird is KES 1,500:\n{link}\n\nSaturday 13 February, 2 pm to 2 am at Tuscany, Northern Bypass. Reply here if you need any help.",WL="https://flavorafricagroup.org/tickets";
+var W="Hi {name}, it\u2019s the Ngoma na Marafiki team. You signed up for first access, and tickets are out now. Early Bird is KES 1,500:\n{link}\n\nSaturday 13 February, 2 pm to 2 am at Tuscany, Northern Bypass. Reply here if you need any help.",WL="https://flavorafricagroup.org/tickets";
 function gt(k){try{return localStorage.getItem(k)||""}catch(z){return ""}}function st(k,v){try{localStorage.setItem(k,v)}catch(z){}}
 var sent={};try{sent=JSON.parse(gt("fa-wa-sent"))||{}}catch(z){}
 function many(){return d.list.filter(function(p){return sent[p.phone]}).length+" of "+d.list.length+" opened in WhatsApp"}

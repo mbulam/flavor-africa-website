@@ -702,12 +702,12 @@
     var box = el("div", "fx fx-screen"); box.id = "fa-live";
     var html = ttl("<b>Live</b>", "Our own shows and the best of Nairobi each weekend.");
     if (name && R.classList.contains("ngoma") && band && band.querySelector(".ng-poster")) {   // Ngoma season: the poster itself (21 Dec 2026)
-      html += '<div class="ng-card"><img src="/img/ngoma-poster.webp" width="1200" height="1089" alt="' + esc(band.querySelector(".ng-poster").alt) + '"><div class="fx-btns"><a class="fx-btn" href="/first-access">Get first access</a>' +
+      html += '<div class="ng-card"><img src="/img/ngoma-poster.webp" width="1200" height="1089" alt="' + esc(band.querySelector(".ng-poster").alt) + '"><div class="fx-btns"><a class="fx-btn" href="/tickets">Get tickets</a>' +
         (push.ok ? '<button type="button" class="fx-btn o" data-alerts>Get alerts</button>' : "") + (navigator.share ? '<button type="button" class="fx-btn o" data-share>Share</button>' : "") + "</div></div>";
       if (facts.length) html += '<div class="fx-stats">' + facts.map(function (f) { return '<div><span>' + esc(f[0]) + '</span><b style="font-size:14px;font-weight:600;margin-top:3px">' + esc(f[1]) + "</b></div>"; }).join("") + "</div>";
     } else if (name) {
       html += '<div class="fx-card" style="height:430px;background-image:url(\'/' + esc(sh.i || "img/ay-live.jpg") + '\');background-position:' + esc(sh.o || "center 40%") + '"><div class="in"><span class="k">Next from Flavor Africa</span><h2 class="fx-cap">' + capHtml(name) + "</h2><p>" + esc(line) + '</p><div class="fx-btns">' +
-        (band && band.querySelector('a[href="/first-access"]') ? '<a class="fx-btn" href="/first-access">Get first access</a>' : "") +
+        (band && band.querySelector('a[href="/tickets"]') ? '<a class="fx-btn" href="/tickets">Get tickets</a>' : "") +
         (push.ok ? '<button type="button" class="fx-btn o" data-alerts>Get alerts</button>' : "") + (navigator.share ? '<button type="button" class="fx-btn o" data-share>Share</button>' : "") + "</div></div></div>";
       if (facts.length) html += '<div class="fx-stats">' + facts.map(function (f) { return '<div><span>' + esc(f[0]) + '</span><b style="font-size:14px;font-weight:600;margin-top:3px">' + esc(f[1]) + "</b></div>"; }).join("") + "</div>";
     }
@@ -729,10 +729,10 @@
           var f = document.getElementById("fan-seat"); if (f) fsEl.appendChild(f); else fsEl.insertAdjacentHTML("beforeend", '<p class="fx-note">Fan Seat is loading. Try again in a moment.</p>');
         });
       } else if ((a = e.target.closest("[data-past]"))) { if (window.faView) window.faView(a.getAttribute("data-past")); }
-      else if (e.target.closest("[data-share]")) { navigator.share({ title: name, url: "https://flavorafricagroup.org/live" }).catch(function () {}); }
+      else if (e.target.closest("[data-share]")) { navigator.share({ title: name, url: "https://flavorafricagroup.org/tickets" }).catch(function () {}); }
       else if ((a = e.target.closest("[data-alerts]"))) {
         a.disabled = true;
-        push.get().then(function (s) { return s && store.get("fa-alerts", false) ? (toast("Alerts are already on. We'll tell you when tickets are out."), s) : alertsToggle(null); }).catch(function () {}).then(function () { a.disabled = false; });
+        push.get().then(function (s) { return s && store.get("fa-alerts", false) ? (toast("Alerts are already on."), s) : alertsToggle(null); }).catch(function () {}).then(function () { a.disabled = false; });
       }
     });
     fsEl.addEventListener("click", function (e) { if (e.target.closest("[data-x]")) show(); });

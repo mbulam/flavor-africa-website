@@ -8,7 +8,7 @@
 // "web" is a hidden box people never see; only bots fill it in.
 const H = { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" };
 const out = (o, status = 200) => new Response(JSON.stringify(o), { status, headers: H });
-const LAST_DAY = "2027-02-13"; // the list closes after the show (Nairobi)
+const LAST_DAY = "2026-12-23"; // first access ended 24 Dec 2026 when tickets opened to everyone; the list stays for the inbox
 const PARTY = ["1", "2", "3-5", "6+"];
 
 async function hash(text) {
