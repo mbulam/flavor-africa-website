@@ -1,0 +1,112 @@
+{
+ "date": "2026-12-24",
+ "label": "24 DEC 2026",
+ "kind": "east",
+ "name": "East & Central",
+ "line": "The biggest new songs in Tanzania, Uganda, Rwanda and DR Congo, all out in the last month.",
+ "window": 60,
+ "sources": "Apple Music most played: Tanzania, Uganda, Rwanda, DR Congo",
+ "songs": [
+  {
+   "title": "Sorry Batswadi Baka",
+   "artist": "DJ Maphorisa, Xduppy, Focalistic & Optimist Music ZA ft. Sia_TheBee, BeeKayrsa28 & others",
+   "apple": "6833867238",
+   "out": "2026-11-12",
+   "points": 146,
+   "where": [
+    "tz",
+    "ug"
+   ]
+  },
+  {
+   "title": "TUKUNYWE",
+   "artist": "Marioo & Harmonize",
+   "apple": "6847635873",
+   "out": "2026-12-19",
+   "points": 100,
+   "where": [
+    "tz"
+   ]
+  },
+  {
+   "title": "SLICK (Afro Remix)",
+   "artist": "Victony & Rema",
+   "apple": "6846262079",
+   "out": "2026-12-18",
+   "points": 92,
+   "where": [
+    "rw"
+   ]
+  },
+  {
+   "title": "My Fever",
+   "artist": "Malaika Gray & Marioo",
+   "apple": "6822726595",
+   "out": "2026-10-30",
+   "points": 80,
+   "where": [
+    "tz"
+   ]
+  },
+  {
+   "title": "Chambre d'hôtel",
+   "artist": "Rsko & Mauvais Djo",
+   "apple": "6842370546",
+   "out": "2026-12-14",
+   "points": 79,
+   "where": [
+    "cd"
+   ]
+  },
+  {
+   "title": "Velvet",
+   "artist": "Rema",
+   "apple": "6831560105",
+   "out": "2026-11-20",
+   "points": 42,
+   "where": [
+    "rw"
+   ]
+  },
+  {
+   "title": "Ageretse",
+   "artist": "Sema Sole & Gihanga",
+   "apple": "6841590916",
+   "out": "2026-12-02",
+   "points": 30,
+   "where": [
+    "rw"
+   ]
+  },
+  {
+   "title": "Murabumva?",
+   "artist": "Sema Sole & Gihanga",
+   "apple": "6841590918",
+   "out": "2026-12-02",
+   "points": 29,
+   "where": [
+    "rw"
+   ]
+  },
+  {
+   "title": "Yiki Yiki",
+   "artist": "Négo Dimaria",
+   "apple": "6838845790",
+   "out": "2026-11-22",
+   "points": 25,
+   "where": [
+    "cd"
+   ]
+  },
+  {
+   "title": "Bome François",
+   "artist": "Nathan Kahilo",
+   "apple": "6820403223",
+   "out": "2026-10-26",
+   "points": 12,
+   "where": [
+    "cd"
+   ]
+  }
+ ]
+}
