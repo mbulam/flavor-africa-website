@@ -1,0 +1,101 @@
+{
+ "date": "2026-12-25",
+ "label": "25 DEC 2026",
+ "kind": "fresh",
+ "name": "Fresh",
+ "line": "Out this week and already climbing charts across Africa.",
+ "window": 14,
+ "sources": "Apple Music most played: Kenya, Nigeria, Ghana, Côte d'Ivoire, Senegal, South Africa, Zambia, Zimbabwe, Botswana, Tanzania, Uganda, Rwanda, DR Congo",
+ "songs": [
+  {
+   "title": "Nshakalande",
+   "artist": "Chef 187 ft. S Roxxy",
+   "apple": "6845931416",
+   "out": "2026-12-18",
+   "points": 98,
+   "where": [
+    "zm"
+   ]
+  },
+  {
+   "title": "Next Life Kulo Umone",
+   "artist": "Chef 187 ft. T Low",
+   "apple": "6845931654",
+   "out": "2026-12-18",
+   "points": 97,
+   "where": [
+    "zm"
+   ]
+  },
+  {
+   "title": "Loketo II",
+   "artist": "MIK, Tiwa Savage & Diamond Platnumz",
+   "apple": "6849245719",
+   "out": "2026-12-24",
+   "points": 78,
+   "where": [
+    "tz"
+   ]
+  },
+  {
+   "title": "Depart Na",
+   "artist": "VJ",
+   "apple": "6847426363",
+   "out": "2026-12-17",
+   "points": 56,
+   "where": [
+    "sn"
+   ]
+  },
+  {
+   "title": "Shomeka",
+   "artist": "Jay Rox ft. 76 Drums, Mordecaii & IamCreed",
+   "apple": "6847516393",
+   "out": "2026-12-21",
+   "points": 43,
+   "where": [
+    "zm"
+   ]
+  },
+  {
+   "title": "Yolo",
+   "artist": "Seyi Vibez",
+   "apple": "6841713899",
+   "out": "2026-12-17",
+   "points": 41,
+   "where": [
+    "ng"
+   ]
+  },
+  {
+   "title": "Back 2 U [Remix]",
+   "artist": "Seyi Vibez ft. Loe Shimmy",
+   "apple": "6841713915",
+   "out": "2026-12-17",
+   "points": 36,
+   "where": [
+    "ng"
+   ]
+  },
+  {
+   "title": "Favour",
+   "artist": "AratheJay",
+   "apple": "6846112286",
+   "out": "2026-12-18",
+   "points": 20,
+   "where": [
+    "gh"
+   ]
+  },
+  {
+   "title": "Kisimusi Yangu",
+   "artist": "Takunda & Tocky Vibes",
+   "apple": "6847624157",
+   "out": "2026-12-17",
+   "points": 7,
+   "where": [
+    "zw"
+   ]
+  }
+ ]
+}
