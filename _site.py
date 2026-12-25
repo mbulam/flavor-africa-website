@@ -432,6 +432,7 @@ def add_ngoma(f, h):
             'function back(){if(gone&&Date.now()-gone>=18e5&&!game&&day()<=END){fill();r.classList.add("ng-on")}gone=0}'
             'document.addEventListener("visibilitychange",function(){document.hidden?left():back()});addEventListener("pagehide",left);addEventListener("pageshow",function(e){if(e.persisted)back()})})();</script>'
             % ("" if f == "index.html" else ' loading="lazy"', NG_ALT, NGOMA["date"]))
+    body += '<script src="/app/shoes.js" defer></script>'   # the shoe hunt (25 Dec 2026); does nothing unless a pair is out
     h = re.sub(r"(<body[^>]*>)", lambda m: m.group(1) + body + "<!--/ngoma-->", h, count=1)
     if '<section class="band">' in h:
         h = re.sub(r'<section class="band">.*?</section>', lambda m: ngoma_band(), h, count=1, flags=re.S)
