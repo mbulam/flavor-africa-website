@@ -4,6 +4,19 @@
   if (Date.now() > Date.parse("2027-02-14T00:00:00+03:00")) return;
   var K = "fa-shoes", IG = "https://www.instagram.com/beautifulpeoplelive_/", T = (location.search.match(/[?&]shoes=([\w-]+)/) || [])[1] || "";
   function got() { try { return JSON.parse(localStorage.getItem(K)) || {}; } catch (e) { return {}; } }
+  // the same random phone code as the games' play count, no name; none for phones that said "No thanks" to cookies
+  function code() {
+    try {
+      if (localStorage.getItem("fa-cookies") === "no") return "";
+      var id = ""; try { id = JSON.parse(localStorage.getItem("fa-id") || '""'); } catch (e) {}
+      if (!/^[a-z0-9]{24}$/.test(id)) {
+        var a = new Uint8Array(24), abc = "abcdefghijklmnopqrstuvwxyz0123456789"; id = "";
+        crypto.getRandomValues(a); for (var i = 0; i < 24; i++) id += abc[a[i] % 36];
+        localStorage.setItem("fa-id", JSON.stringify(id));
+      }
+      return id;
+    } catch (e) { return ""; }
+  }
   function ev(n, l) { try { gtag("event", n, { event_label: l }); } catch (e) {} }
   var css = ".shoe{display:block;width:88px;height:44px;margin:0 0 6px var(--in,18px);padding:0;border:0;background:center top/contain no-repeat;cursor:pointer;-webkit-tap-highlight-color:transparent;filter:drop-shadow(0 2px 2px rgba(0,0,0,.28))}" +
     ".shoe:focus-visible{outline:3px solid #3CB69A;outline-offset:2px}" +
@@ -60,7 +73,7 @@
     e.style.backgroundImage = "url(/img/" + s.img + ")";
     var busy = false, tap = function (x) {
       x.preventDefault(); x.stopPropagation(); if (busy) return; busy = true;
-      fetch("/api/shoes", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ id: s.id, t: T }) }).then(function (r) { return r.json(); })
+      fetch("/api/shoes", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ id: s.id, t: T, k: code(), had: Object.keys(got()) }) }).then(function (r) { return r.json(); })
         .then(function (d) { busy = false; if (d.ok && d.word) found(s.id, d, e); else e.remove(); }).catch(function () { busy = false; });
     };
     e.addEventListener("click", tap); e.addEventListener("keydown", function (x) { if (x.key === "Enter" || x.key === " ") tap(x); });
