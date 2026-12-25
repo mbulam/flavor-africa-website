@@ -41,15 +41,16 @@
     o.querySelector("h2").textContent = "You found the " + d.name; o.querySelector(".w").textContent = d.word;
     var s = o.querySelector(".s"), a = o.querySelector("a"), b = o.querySelector("button");
     a.href = IG;
-    if (n >= 3) { s.textContent = "You have all three: " + ks.map(function (k) { return g[k]; }).join(", ") + ". Put them in order."; a.textContent = "Send us the sentence"; }
-    else { s.textContent = n === 1 ? "Keep it. You need two more." : "Keep it. You need one more."; a.textContent = "Back to Instagram for the next hint"; }
+    var next = (d.hints || []).filter(function (h) { return !g[h.id]; })[0];
+    if (n >= 3) { s.textContent = "You have all three: " + ks.map(function (k) { return g[k]; }).join(", ") + ". Put them in order and answer on our Stories."; a.textContent = "Send us the sentence"; }
+    else { s.textContent = (n === 1 ? "Keep it. You need two more. " : "Keep it. You need one more. ") + (next ? "Hint: " + next.hint : ""); a.hidden = true; a.style.display = "none"; b.textContent = "Keep looking"; b.className = ""; }
     document.body.appendChild(o); var ov = document.documentElement.style.overflow; document.documentElement.style.overflow = "hidden";
     // the torch sits on the tapped pair: work out where the photo's shoes land on this screen (photo is 1080x1920, shoes at y 1130)
     var bg = o.querySelector(".bg").getBoundingClientRect(), z = Math.max(bg.width / 1080, bg.height / 1920);
     o.style.setProperty("--x", (d.x / 100 * 1080 * z - (1080 * z - bg.width) / 2) + "px"); o.style.setProperty("--y", 960 * z + "px");
     var close = function () { document.documentElement.style.overflow = ov; removeEventListener("keydown", key); o.remove(); from.focus({ preventScroll: true }); }, key = function (e) { if (e.key === "Escape") close(); };
     b.onclick = close; addEventListener("keydown", key); a.onclick = function () { ev("shoes_to_instagram", String(n)); };
-    var pic = new Image(), go = function () { if (o.className !== "sho") return; o.classList.add("on"); setTimeout(function () { o.classList.add("lit"); setTimeout(function () { confetti(o.querySelector("canvas")); }, 800); a.focus({ preventScroll: true }); }, 60); };
+    var pic = new Image(), go = function () { if (o.className !== "sho") return; o.classList.add("on"); setTimeout(function () { o.classList.add("lit"); setTimeout(function () { confetti(o.querySelector("canvas")); }, 800); (n >= 3 ? a : b).focus({ preventScroll: true }); }, 60); };
     pic.onload = pic.onerror = go; pic.src = "/img/ngoma-curtain.jpg"; setTimeout(go, 2500);
     ev("shoes_found", d.name);
   }

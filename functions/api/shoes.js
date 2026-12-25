@@ -2,7 +2,7 @@
 //   GET  /api/shoes?p=/page        -> what is hiding on that page right now (usually nothing)
 //   POST /api/shoes {id, t}        -> the word, only while that pair is out
 // This repo is public, so nothing here says where the shoes are or what the words are. All of that is in the
-// D1 table "shoes" (id, page, img, spot, spot2, name, word, x, open_at, close_at, tries). No table or no row = no shoes.
+// D1 table "shoes" (id, page, img, spot, spot2, name, word, x, open_at, close_at, tries, hint). No table or no row = no shoes.
 // tries is a private test code: adding ?shoes=CODE to a page shows its pair before the time.
 const H = { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" };
 const out = (o, status = 200) => new Response(JSON.stringify(o), { status, headers: H });
@@ -23,7 +23,10 @@ export async function onRequest({ request, env }) {
     try { b = (await request.json()) || {}; } catch (e) {}
     const r = await env.DB.prepare("SELECT * FROM shoes WHERE id = ?").bind(String(b.id || "")).first();
     if (!r || !live(r, String(b.t || ""), now)) return out({ ok: false, error: "gone" }, 404);
-    return out({ ok: true, name: r.name, word: r.word, x: r.x });
+    // hints for the other pairs, so people can keep going without Instagram
+    const all = (await env.DB.prepare("SELECT * FROM shoes ORDER BY open_at, x").all()).results || [];
+    const hints = all.filter((o) => o.id !== r.id && o.hint && live(o, String(b.t || ""), now)).map((o) => ({ id: o.id, hint: o.hint }));
+    return out({ ok: true, name: r.name, word: r.word, x: r.x, hints });
   } catch (e) {
     return out({ ok: true, list: [] }); // no table yet
   }
