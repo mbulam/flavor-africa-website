@@ -327,6 +327,305 @@
     }
    ],
    "src": "Worldwide box office from Box Office Mojo and The Numbers. Where the two sites differ slightly, the figure is rounded so both agree."
+  },
+  "2026-12-28": {
+   "g": "gy",
+   "label": "Pop culture",
+   "lo": 2000,
+   "hi": 2026,
+   "items": [
+    {
+     "k": "TV",
+     "t": "The Office (US) premieres on NBC",
+     "y": 2005,
+     "x": "It was adapted from the British series."
+    },
+    {
+     "k": "Music",
+     "t": "Rihanna releases Umbrella, featuring Jay-Z",
+     "y": 2007,
+     "x": "It spent 10 straight weeks at No. 1 in the UK."
+    },
+    {
+     "k": "Music",
+     "t": "PSY's Gangnam Style becomes the first YouTube video to pass a billion views",
+     "y": 2012
+    },
+    {
+     "k": "Fashion",
+     "t": "Lupita Nyong'o wears her pearl-covered Calvin Klein dress to the Oscars",
+     "y": 2015,
+     "x": "About 6,000 pearls. It was stolen from her hotel and later returned."
+    },
+    {
+     "k": "Sport",
+     "t": "Kenya's Shujaa win their first ever World Sevens Series tournament, in Singapore",
+     "y": 2016,
+     "x": "They beat Fiji 30-7 in the final."
+    }
+   ],
+   "src": "Every year here is checked against at least two sources."
+  },
+  "2026-12-29": {
+   "g": "hl",
+   "label": "Box office",
+   "unit": "worldwide box office",
+   "ask": "made more or less at the box office?",
+   "items": [
+    {
+     "t": "Kung Fu Panda",
+     "y": 2008,
+     "v": 632294136,
+     "show": "$632 million"
+    },
+    {
+     "t": "Zootopia 2",
+     "y": 2025,
+     "v": 1868478620,
+     "show": "$1.87 billion"
+    },
+    {
+     "t": "Shrek 2",
+     "y": 2004,
+     "v": 933189323,
+     "show": "$930 million"
+    },
+    {
+     "t": "Despicable Me 3",
+     "y": 2017,
+     "v": 1035083428,
+     "show": "$1 billion"
+    },
+    {
+     "t": "The Super Mario Bros. Movie",
+     "y": 2023,
+     "v": 1364144886,
+     "show": "$1.4 billion"
+    },
+    {
+     "t": "Zootopia",
+     "y": 2016,
+     "v": 1021998282,
+     "show": "$1 billion"
+    }
+   ],
+   "src": "Worldwide box office from Box Office Mojo and The Numbers. Where the two sites differ slightly, the figure is rounded so both agree."
+  },
+  "2026-12-30": {
+   "g": "gy",
+   "label": "Pop culture",
+   "lo": 2000,
+   "hi": 2026,
+   "items": [
+    {
+     "k": "Music",
+     "t": "Diamond Platnumz drops the Number One remix with Davido",
+     "y": 2014,
+     "x": "Clarence Peters directed the video."
+    },
+    {
+     "k": "Music",
+     "t": "Drake releases One Dance with Wizkid and Kyla",
+     "y": 2016,
+     "x": "It was Drake's first Hot 100 No. 1 as lead artist."
+    },
+    {
+     "k": "Film",
+     "t": "Avengers: Endgame opens in cinemas",
+     "y": 2019,
+     "x": "It was the first film to pass $1 billion worldwide in its opening weekend."
+    },
+    {
+     "k": "Sport",
+     "t": "Senegal win their first Africa Cup of Nations",
+     "y": 2022,
+     "x": "Sadio Mané scored the winning penalty against Egypt."
+    },
+    {
+     "k": "Film",
+     "t": "KPop Demon Hunters lands on Netflix",
+     "y": 2025
+    }
+   ],
+   "src": "Every year here is checked against at least two sources."
+  },
+  "2026-12-31": {
+   "g": "hl",
+   "label": "Box office",
+   "unit": "worldwide box office",
+   "ask": "made more or less at the box office?",
+   "items": [
+    {
+     "t": "Venom",
+     "y": 2018,
+     "v": 856757140,
+     "show": "$860 million"
+    },
+    {
+     "t": "Top Gun: Maverick",
+     "y": 2022,
+     "v": 1473929827,
+     "show": "$1.5 billion"
+    },
+    {
+     "t": "The Batman",
+     "y": 2022,
+     "v": 772416109,
+     "show": "$770 million"
+    },
+    {
+     "t": "Spider-Man: Homecoming",
+     "y": 2017,
+     "v": 881998686,
+     "show": "$880 million"
+    },
+    {
+     "t": "Jumanji: Welcome to the Jungle",
+     "y": 2017,
+     "v": 962088696,
+     "show": "$960 million"
+    },
+    {
+     "t": "Furious 7",
+     "y": 2015,
+     "v": 1512703926,
+     "show": "$1.5 billion"
+    },
+    {
+     "t": "Guardians of the Galaxy Vol. 3",
+     "y": 2023,
+     "v": 845555777,
+     "show": "$846 million"
+    }
+   ],
+   "src": "Worldwide box office from Box Office Mojo and The Numbers. Where the two sites differ slightly, the figure is rounded so both agree."
+  },
+  "2027-01-01": {
+   "g": "gy",
+   "label": "Pop culture",
+   "lo": 2000,
+   "hi": 2026,
+   "items": [
+    {
+     "k": "Music",
+     "t": "Beyoncé releases Crazy in Love, featuring Jay-Z",
+     "y": 2003,
+     "x": "It spent eight weeks at No. 1 in the US."
+    },
+    {
+     "k": "TV",
+     "t": "The Big Bang Theory first airs on CBS",
+     "y": 2007,
+     "x": "It ran for 12 seasons and 279 episodes."
+    },
+    {
+     "k": "Awards",
+     "t": "Adele's 21 wins Album of the Year at the Grammys",
+     "y": 2012,
+     "x": "She won all six Grammys she was up for that night."
+    },
+    {
+     "k": "Fashion",
+     "t": "Rihanna launches Fenty Beauty with 40 foundation shades",
+     "y": 2017
+    },
+    {
+     "k": "Sport",
+     "t": "Conseslus Kipruto wins the Diamond League steeplechase final with one shoe",
+     "y": 2018,
+     "x": "He lost his left shoe on the first lap in Zurich and still won."
+    }
+   ],
+   "src": "Every year here is checked against at least two sources."
+  },
+  "2027-01-02": {
+   "g": "hl",
+   "label": "Box office",
+   "unit": "worldwide box office",
+   "ask": "made more or less at the box office?",
+   "items": [
+    {
+     "t": "Rogue One",
+     "y": 2016,
+     "v": 1056884169,
+     "show": "$1.06 billion"
+    },
+    {
+     "t": "Beauty and the Beast",
+     "y": 2017,
+     "v": 1262938825,
+     "show": "$1.3 billion"
+    },
+    {
+     "t": "Ice Age: Continental Drift",
+     "y": 2012,
+     "v": 878504960,
+     "show": "$880 million"
+    },
+    {
+     "t": "Iron Man 3",
+     "y": 2013,
+     "v": 1215104080,
+     "show": "$1.2 billion"
+    },
+    {
+     "t": "Spider-Man: Far From Home",
+     "y": 2019,
+     "v": 1134933976,
+     "show": "$1.1 billion"
+    },
+    {
+     "t": "Finding Dory",
+     "y": 2016,
+     "v": 1027136557,
+     "show": "$1.03 billion"
+    },
+    {
+     "t": "Minions: The Rise of Gru",
+     "y": 2022,
+     "v": 941222606,
+     "show": "$940 million"
+    }
+   ],
+   "src": "Worldwide box office from Box Office Mojo and The Numbers. Where the two sites differ slightly, the figure is rounded so both agree."
+  },
+  "2027-01-03": {
+   "g": "gy",
+   "label": "Pop culture",
+   "lo": 2000,
+   "hi": 2026,
+   "items": [
+    {
+     "k": "Music",
+     "t": "Lady Gaga releases Bad Romance",
+     "y": 2009,
+     "x": "The video won Video of the Year at the VMAs."
+    },
+    {
+     "k": "Music",
+     "t": "Sauti Sol launch the album Live and Die in Afrika",
+     "y": 2015
+    },
+    {
+     "k": "Film",
+     "t": "Jordan Peele's Get Out hits cinemas",
+     "y": 2017,
+     "x": "It made him the first Black winner of the Best Original Screenplay Oscar."
+    },
+    {
+     "k": "TV",
+     "t": "Game of Thrones airs its final episode",
+     "y": 2019,
+     "x": "19.3 million people watched, a record for HBO."
+    },
+    {
+     "k": "Sport",
+     "t": "Hellen Obiri wins the Boston Marathon for the first time",
+     "y": 2023,
+     "x": "It was only her second marathon."
+    }
+   ],
+   "src": "Every year here is checked against at least two sources."
   }
  }
 }

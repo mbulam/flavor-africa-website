@@ -4940,6 +4940,823 @@
           "x": "Ricky Gervais played the boss in the original UK version, under a different name."
         }
       ]
+    },
+    "2026-12-28": {
+      "theme": "KE Music",
+      "img": "img/drop1-bensoul.jpg",
+      "qs": [
+        {
+          "q": "Barack Obama danced with Sauti Sol at State House in 2015. Which dance was it?",
+          "a": [
+            "Shaku shaku",
+            "Lipala",
+            "The dab",
+            "Odi dance"
+          ],
+          "c": 1,
+          "x": "The band was playing \"Sura Yako\" at the state dinner, and the clip went everywhere."
+        },
+        {
+          "q": "Nadia Mukami's hit \"Radio Love\" is a duet with which singer?",
+          "a": [
+            "Arrow Bwoy",
+            "Bahati",
+            "Otile Brown",
+            "Willy Paul"
+          ],
+          "c": 0,
+          "x": "It came out in 2019 and won Female Video of the Year at that year's Pulse Music Video Awards."
+        },
+        {
+          "q": "Bensoul's \"Nairobi\" features Sauti Sol, Nviiri the Storyteller and which rapper?",
+          "a": [
+            "Khaligraph Jones",
+            "Octopizzo",
+            "Nyashinski",
+            "Mejja"
+          ],
+          "c": 3,
+          "x": "It came out in 2021, a love letter to the city."
+        },
+        {
+          "q": "Which gospel singer is behind \"Mwema\"?",
+          "a": [
+            "Size 8",
+            "Mercy Masika",
+            "Gloria Muliro",
+            "Christina Shusho"
+          ],
+          "c": 1,
+          "x": "It won Song of the Year at the 2015 Mwafaka Awards."
+        },
+        {
+          "q": "Which Sauti Sol album came out in 2020?",
+          "a": [
+            "Midnight Train",
+            "Mwanzo",
+            "Live and Die in Afrika",
+            "Sol Filosofia"
+          ],
+          "c": 0,
+          "x": "It dropped in June 2020, with \"Suzanna\" as the lead single."
+        },
+        {
+          "q": "Willy Paul's wedding favourite \"I Do\" is with which Jamaican singer?",
+          "a": [
+            "Tarrus Riley",
+            "Konshens",
+            "Etana",
+            "Alaine"
+          ],
+          "c": 3,
+          "x": "It came out in 2017, and the video is basically a wedding."
+        },
+        {
+          "q": "Prince Indah is one of the biggest names in which Kenyan sound?",
+          "a": [
+            "Mugithi",
+            "Taarab",
+            "Gengetone",
+            "Ohangla"
+          ],
+          "c": 3,
+          "x": "His 2021 hit \"Adhiambo\" features Bahati."
+        },
+        {
+          "q": "Trio Mio was only 15 when which song came out?",
+          "a": [
+            "Utawezana",
+            "Lamba Lolo",
+            "Wamlambez",
+            "Cheza Kama Wewe"
+          ],
+          "c": 3,
+          "x": "It dropped in 2020, and the remix added Mejja, Exray and Nelly the Goon."
+        },
+        {
+          "q": "Khaligraph Jones also goes by…",
+          "a": [
+            "Nonini",
+            "Papa Jones",
+            "Jua Cali",
+            "Mr Seed"
+          ],
+          "c": 1,
+          "x": "Fans call him the OG too. His real name is Brian Ouko Omollo."
+        },
+        {
+          "q": "Samidoh is one of the biggest stars of which sound?",
+          "a": [
+            "Ohangla",
+            "Gengetone",
+            "Mugithi",
+            "Taarab"
+          ],
+          "c": 2,
+          "x": "His full name is Samuel Muchoki Ndirangu."
+        }
+      ]
+    },
+    "2026-12-29": {
+      "theme": "Sitcom Night",
+      "img": "img/share.jpg",
+      "qs": [
+        {
+          "q": "This week it's The Big Bang Theory. When Penny moves in across the hall, where does she work?",
+          "a": [
+            "Central Perk",
+            "Los Pollos Hermanos",
+            "The Cheesecake Factory",
+            "Dunder Mifflin"
+          ],
+          "c": 2,
+          "x": "She waits tables there for years, then becomes a pharmaceutical sales rep."
+        },
+        {
+          "q": "In The Big Bang Theory, which song does Sheldon want sung to him when he's ill?",
+          "a": [
+            "Twinkle Twinkle",
+            "Smelly Cat",
+            "Baby Shark",
+            "Soft Kitty"
+          ],
+          "c": 3,
+          "x": "His mum used to sing it to him when he was sick."
+        },
+        {
+          "q": "Which Big Bang Theory character goes to space?",
+          "a": [
+            "Leonard",
+            "Howard",
+            "Raj",
+            "Sheldon"
+          ],
+          "c": 1,
+          "x": "He blasts off to the International Space Station at the end of season 5."
+        },
+        {
+          "q": "In The Big Bang Theory, Raj can't talk to women unless he's…",
+          "a": [
+            "Holding his dog",
+            "On the phone",
+            "Wearing a costume",
+            "Had a drink"
+          ],
+          "c": 3,
+          "x": "He finally gets over it at the end of season 6."
+        },
+        {
+          "q": "Before Sheldon says \"Penny\", how many times does he knock?",
+          "a": [
+            "Two",
+            "Three",
+            "Four",
+            "Five"
+          ],
+          "c": 1,
+          "x": "Three knocks and \"Penny\", three times over."
+        },
+        {
+          "q": "Who plays Penny in The Big Bang Theory?",
+          "a": [
+            "Jennifer Aniston",
+            "Kaley Cuoco",
+            "Mayim Bialik",
+            "Melissa Rauch"
+          ],
+          "c": 1,
+          "x": "Melissa Rauch plays Bernadette and Mayim Bialik plays Amy."
+        },
+        {
+          "q": "Sheldon's version of rock-paper-scissors adds lizard and…",
+          "a": [
+            "Yoda",
+            "Batman",
+            "Spock",
+            "Gandalf"
+          ],
+          "c": 2,
+          "x": "Rock crushes lizard, and Spock vaporizes rock."
+        },
+        {
+          "q": "Sheldon, Leonard, Howard and Raj all work at which university?",
+          "a": [
+            "Caltech",
+            "MIT",
+            "Princeton",
+            "Stanford"
+          ],
+          "c": 0,
+          "x": "The show is set in Pasadena, California, where Caltech is."
+        },
+        {
+          "q": "Mayim Bialik plays Amy, a neuroscientist. What's true about Bialik in real life?",
+          "a": [
+            "She has a PhD in neuroscience",
+            "She's a chess grandmaster",
+            "She's a NASA engineer",
+            "She's a medical doctor"
+          ],
+          "c": 0,
+          "x": "She got her PhD from UCLA in 2007."
+        },
+        {
+          "q": "Which Big Bang Theory spin-off follows Sheldon as a boy in Texas?",
+          "a": [
+            "Sheldon & Mary",
+            "Baby Bang",
+            "Young Sheldon",
+            "Little Sheldon"
+          ],
+          "c": 2,
+          "x": "Jim Parsons narrates it as the grown-up Sheldon."
+        }
+      ]
+    },
+    "2026-12-30": {
+      "theme": "Pop Culture",
+      "img": "img/wr-oprah-daily.jpg",
+      "qs": [
+        {
+          "q": "Oprah's magazine closes at the end of this month after 26 years. What was it called when it launched?",
+          "a": [
+            "Oprah Weekly",
+            "The OWN Magazine",
+            "Harpo Monthly",
+            "O, The Oprah Magazine"
+          ],
+          "c": 3,
+          "x": "It launched in 2000 and became Oprah Daily in 2021.",
+          "s": "oprah-daily-closing"
+        },
+        {
+          "q": "Oxford's Word of the Year for 2025 was…",
+          "a": [
+            "Aura farming",
+            "Rage bait",
+            "Brain rot",
+            "Rizz"
+          ],
+          "c": 1,
+          "x": "It's content made to get you angry so you'll engage. Brain rot won in 2024."
+        },
+        {
+          "q": "Moo Deng, the internet's favourite grumpy baby hippo, lives in which country?",
+          "a": [
+            "Kenya",
+            "Brazil",
+            "Thailand",
+            "Japan"
+          ],
+          "c": 2,
+          "x": "She was born at Khao Kheow Open Zoo in July 2024 and went viral that September."
+        },
+        {
+          "q": "Labubu, the toothy little monster hanging off everyone's bag, is sold by…",
+          "a": [
+            "Sanrio",
+            "Pop Mart",
+            "Funko",
+            "Mattel"
+          ],
+          "c": 1,
+          "x": "Hong Kong-born artist Kasing Lung created it, and BLACKPINK's Lisa helped turn it into a craze."
+        },
+        {
+          "q": "Kenya's Truphena Muthoni holds a Guinness World Record for the longest marathon of…",
+          "a": [
+            "Cooking",
+            "Dancing",
+            "Hugging a tree",
+            "Reading aloud"
+          ],
+          "c": 2,
+          "x": "She hugged a tree for 72 hours in Nyeri in December 2025, beating her own 48-hour record."
+        },
+        {
+          "q": "In 2023, Nigerian chef Hilda Baci set a Guinness World Record for the longest…",
+          "a": [
+            "Karaoke session",
+            "Dance party",
+            "Cooking marathon",
+            "Hairdressing session"
+          ],
+          "c": 2,
+          "x": "Guinness confirmed 93 hours 11 minutes. An Irish chef broke it later that year."
+        },
+        {
+          "q": "Which rapper headlined the 2025 Super Bowl halftime show?",
+          "a": [
+            "Kendrick Lamar",
+            "Drake",
+            "Jay-Z",
+            "Travis Scott"
+          ],
+          "c": 0,
+          "x": "SZA joined him, and 133.5 million people watched, the biggest halftime audience ever."
+        },
+        {
+          "q": "The 2025 Met Gala theme, \"Superfine\", celebrated…",
+          "a": [
+            "Old Hollywood glamour",
+            "Black dandy style and tailoring",
+            "Sustainable fashion",
+            "Sneaker culture"
+          ],
+          "c": 1,
+          "x": "The full title was Superfine: Tailoring Black Style."
+        },
+        {
+          "q": "ROSÉ's smash \"APT.\" is a duet with…",
+          "a": [
+            "The Weeknd",
+            "Justin Bieber",
+            "Ed Sheeran",
+            "Bruno Mars"
+          ],
+          "c": 3,
+          "x": "Apateu is Korean for apartment, and it's also the name of a drinking game."
+        },
+        {
+          "q": "If someone's being \"delulu\", they're…",
+          "a": [
+            "Delighted",
+            "Delusional",
+            "Delayed",
+            "Delicious"
+          ],
+          "c": 1,
+          "x": "\"Delulu is the solulu\" took over TikTok in 2023."
+        }
+      ]
+    },
+    "2026-12-31": {
+      "theme": "Magical Kenya",
+      "img": "img/nns-matatu.jpg",
+      "qs": [
+        {
+          "q": "In Sheng, if you've got no \"doh\", you've got no…",
+          "a": [
+            "Money",
+            "Data bundles",
+            "Friends",
+            "Food"
+          ],
+          "c": 0,
+          "x": "Doh, ganji, mullah. Sheng has a lot of words for money."
+        },
+        {
+          "q": "Someone greets you with \"Niaje\". They're saying…",
+          "a": [
+            "What's up",
+            "Thank you",
+            "Sorry",
+            "Goodbye"
+          ],
+          "c": 0,
+          "x": "Reply \"Poa\" and you're good."
+        },
+        {
+          "q": "Why do Tsavo's elephants often look red?",
+          "a": [
+            "They roll in red flowers",
+            "They bathe in the red soil",
+            "It's the sunset light",
+            "They're a separate red species"
+          ],
+          "c": 1,
+          "x": "Dust and mud baths in Tsavo's iron-rich soil also protect their skin from sun and insects."
+        },
+        {
+          "q": "What's mutura?",
+          "a": [
+            "A Kenyan sausage",
+            "A sweet bun",
+            "A kind of chapati",
+            "A soup"
+          ],
+          "c": 0,
+          "x": "Meat and blood in an intestine casing, grilled over charcoal at roadside stalls."
+        },
+        {
+          "q": "Lake Bogoria is best known for its…",
+          "a": [
+            "Whale sharks",
+            "Glaciers",
+            "Pink sand",
+            "Hot springs and geysers"
+          ],
+          "c": 3,
+          "x": "Rising water has drowned many of the geysers in recent years, but the springs still steam."
+        },
+        {
+          "q": "Mombasa's famous tusks on Moi Avenue first went up for whose visit?",
+          "a": [
+            "Pope John Paul II",
+            "Princess Elizabeth",
+            "Barack Obama",
+            "Nelson Mandela"
+          ],
+          "c": 1,
+          "x": "The first pair, in 1952, welcomed the future Queen Elizabeth II."
+        },
+        {
+          "q": "Where in Nairobi can you watch orphaned baby elephants have their milk?",
+          "a": [
+            "Sheldrick Wildlife Trust",
+            "Bomas of Kenya",
+            "Giraffe Centre",
+            "Uhuru Park"
+          ],
+          "c": 0,
+          "x": "The keepers use giant bottles, and you can foster one of the babies."
+        },
+        {
+          "q": "Where does the word \"matatu\" most likely come from?",
+          "a": [
+            "A town in Kenya",
+            "The sound of the horn",
+            "The old fare of thirty cents",
+            "A Japanese car brand"
+          ],
+          "c": 2,
+          "x": "It's usually traced to the Kikuyu \"mang'otore matatu\", thirty cents."
+        },
+        {
+          "q": "Blankets & Wine, Nairobi's picnic-meets-concert, was started by which singer?",
+          "a": [
+            "Wahu",
+            "Nikita Kering",
+            "Achieng Abura",
+            "Muthoni Drummer Queen"
+          ],
+          "c": 3,
+          "x": "She started it in 2008, and it's since gone to Kampala and Kigali."
+        },
+        {
+          "q": "At the Giraffe Centre in Lang'ata, you hand-feed which giraffes?",
+          "a": [
+            "Rothschild's",
+            "Reticulated",
+            "Maasai",
+            "Angolan"
+          ],
+          "c": 0,
+          "x": "They're also called Baringo giraffes."
+        }
+      ]
+    },
+    "2027-01-01": {
+      "theme": "Movie Night",
+      "img": "img/wl3-hunger-games.jpg",
+      "qs": [
+        {
+          "q": "Happy New Year. Which film won Best Picture at the Oscars in March 2026?",
+          "a": [
+            "One Battle After Another",
+            "Sinners",
+            "Marty Supreme",
+            "Hamnet"
+          ],
+          "c": 0,
+          "x": "Paul Thomas Anderson's film took the top prize on 15 March."
+        },
+        {
+          "q": "In KPop Demon Hunters, what's the girl group called?",
+          "a": [
+            "HUNTR/X",
+            "TWICE",
+            "BLACKPINK",
+            "Saja Boys"
+          ],
+          "c": 0,
+          "x": "The Saja Boys are the demon boy band. It's Netflix's most-watched film ever."
+        },
+        {
+          "q": "In Titanic, who shouts \"I'm the king of the world\"?",
+          "a": [
+            "Cal",
+            "Rose",
+            "Jack",
+            "The captain"
+          ],
+          "c": 2,
+          "x": "James Cameron came up with the line on set."
+        },
+        {
+          "q": "Funke Akindele, Best Female Actress at this year's AEAUSA awards, is famous as which character?",
+          "a": [
+            "Jenifa",
+            "Aki",
+            "Pawpaw",
+            "Osuofia"
+          ],
+          "c": 0,
+          "x": "Everybody Loves Jenifa made ₦1.88 billion, a record until her next film, Behind the Scenes, passed ₦2 billion.",
+          "s": "wizkid-ayra-starr-aeausa-2026-winners"
+        },
+        {
+          "q": "Rihanna's \"Lift Me Up\" was written for which film?",
+          "a": [
+            "Sinners",
+            "Black Panther: Wakanda Forever",
+            "Creed III",
+            "The Woman King"
+          ],
+          "c": 1,
+          "x": "It's a tribute to Chadwick Boseman, and Tems co-wrote it."
+        },
+        {
+          "q": "Finish the Encanto song title: \"We Don't Talk About…\"",
+          "a": [
+            "Isabela",
+            "Luisa",
+            "Bruno",
+            "Mirabel"
+          ],
+          "c": 2,
+          "x": "It hit No. 1 in the US in 2022. Let It Go only got to No. 5."
+        },
+        {
+          "q": "Who plays Paul Atreides in Dune?",
+          "a": [
+            "Austin Butler",
+            "Zendaya",
+            "Tom Holland",
+            "Timothée Chalamet"
+          ],
+          "c": 3,
+          "x": "Zendaya is Chani, and Austin Butler plays Feyd-Rautha in Part Two."
+        },
+        {
+          "q": "In Fast & Furious, which character never stops talking about family?",
+          "a": [
+            "Hobbs",
+            "Dom Toretto",
+            "Roman",
+            "Brian O'Conner"
+          ],
+          "c": 1,
+          "x": "Vin Diesel has played him since the first film in 2001."
+        },
+        {
+          "q": "Who plays Shuri in Black Panther?",
+          "a": [
+            "Angela Bassett",
+            "Letitia Wright",
+            "Danai Gurira",
+            "Lupita Nyong'o"
+          ],
+          "c": 1,
+          "x": "Danai Gurira is Okoye, Lupita is Nakia and Angela Bassett is Queen Ramonda."
+        },
+        {
+          "q": "The Hunger Games: Sunrise on the Reaping takes us back to which character's Games?",
+          "a": [
+            "Peeta",
+            "Katniss",
+            "Snow",
+            "Haymitch"
+          ],
+          "c": 3,
+          "x": "Joseph Zada plays the young Haymitch, in the 50th Games.",
+          "s": "watchlist-20-22-nov"
+        }
+      ]
+    },
+    "2027-01-02": {
+      "theme": "Sport",
+      "img": "img/sp-manutd-brentford.jpg",
+      "qs": [
+        {
+          "q": "Faith Kipyegon's Breaking4 run in Paris was a bid to be the first woman to run a mile in under…",
+          "a": [
+            "3:50",
+            "4 minutes",
+            "4:30",
+            "5 minutes"
+          ],
+          "c": 1,
+          "x": "She ran 4:06.42 in June 2025. It wasn't a record because of the pacers, but no woman had gone faster."
+        },
+        {
+          "q": "Giannis Antetokounmpo, the Greek Freak, has parents from which country?",
+          "a": [
+            "Nigeria",
+            "Senegal",
+            "Cameroon",
+            "Ghana"
+          ],
+          "c": 0,
+          "x": "He was born in Athens and won the NBA title with Milwaukee in 2021."
+        },
+        {
+          "q": "Usain Bolt's 100m world record is…",
+          "a": [
+            "9.58",
+            "9.63",
+            "9.69",
+            "9.72"
+          ],
+          "c": 0,
+          "x": "He ran it in Berlin in 2009, and it still stands."
+        },
+        {
+          "q": "Which player did Liverpool fans call the Egyptian King?",
+          "a": [
+            "Mohamed Salah",
+            "Trezeguet",
+            "Omar Marmoush",
+            "Mohamed Elneny"
+          ],
+          "c": 0,
+          "x": "He left Anfield in the summer and now plays for Trabzonspor in Turkey."
+        },
+        {
+          "q": "Who won the men's singles at Wimbledon in 2025?",
+          "a": [
+            "Alexander Zverev",
+            "Jannik Sinner",
+            "Novak Djokovic",
+            "Carlos Alcaraz"
+          ],
+          "c": 1,
+          "x": "He beat Alcaraz in the final, the first Italian ever to win a Wimbledon singles title."
+        },
+        {
+          "q": "Which Nigeria striker always plays in a black face mask?",
+          "a": [
+            "Samuel Chukwueze",
+            "Ademola Lookman",
+            "Victor Osimhen",
+            "Kelechi Iheanacho"
+          ],
+          "c": 2,
+          "x": "He fractured his cheekbone and eye socket in November 2021 and has worn it ever since."
+        },
+        {
+          "q": "Kenya's Mary Moraa won the 800m world title in 2023 in which city?",
+          "a": [
+            "Tokyo",
+            "Budapest",
+            "Eugene",
+            "Doha"
+          ],
+          "c": 1,
+          "x": "She won it on 27 August 2023."
+        },
+        {
+          "q": "Pochettino's first home game as Manchester United boss ended 0-4 to which club?",
+          "a": [
+            "Brentford",
+            "Fulham",
+            "Brighton",
+            "Liverpool"
+          ],
+          "c": 0,
+          "x": "It was Brentford's first ever Premier League win at Old Trafford.",
+          "s": "man-utd-0-4-brentford-pochettino"
+        },
+        {
+          "q": "Which club has won the most Premier League titles?",
+          "a": [
+            "Liverpool",
+            "Manchester City",
+            "Manchester United",
+            "Arsenal"
+          ],
+          "c": 2,
+          "x": "13, all under Sir Alex Ferguson. Arsenal won it last season."
+        },
+        {
+          "q": "Who scored the famous \"Hand of God\" goal?",
+          "a": [
+            "Zinedine Zidane",
+            "Pelé",
+            "Lionel Messi",
+            "Diego Maradona"
+          ],
+          "c": 3,
+          "x": "Argentina v England, in the 1986 World Cup quarter-final in Mexico City."
+        }
+      ]
+    },
+    "2027-01-03": {
+      "theme": "Mixed Bag",
+      "img": "img/aoty26-ayra.jpg",
+      "qs": [
+        {
+          "q": "Ayra Starr's \"Heaven Baby\" won Song of the Year at AEAUSA 2026. Who's on it with her?",
+          "a": [
+            "The Weeknd",
+            "Justin Bieber",
+            "Chris Brown",
+            "ZAYN"
+          ],
+          "c": 3,
+          "x": "It's from Starrgirl, the album she put out in August.",
+          "s": "wizkid-ayra-starr-aeausa-2026-winners"
+        },
+        {
+          "q": "In How I Met Your Mother, where does the gang drink?",
+          "a": [
+            "Moe's",
+            "MacLaren's",
+            "Paddy's Pub",
+            "Central Perk"
+          ],
+          "c": 1,
+          "x": "It's the pub downstairs from Ted's apartment."
+        },
+        {
+          "q": "OJ, Omosh and Shish were characters in which Kenyan show?",
+          "a": [
+            "Machachari",
+            "Papa Shirandula",
+            "Inspekta Mwala",
+            "Tahidi High"
+          ],
+          "c": 3,
+          "x": "Omosh was played by Joseph Kinuthia, and OJ by Dennis Mugo."
+        },
+        {
+          "q": "Who sang \"Blinding Lights\"?",
+          "a": [
+            "Drake",
+            "Bruno Mars",
+            "Ed Sheeran",
+            "The Weeknd"
+          ],
+          "c": 3,
+          "x": "In 2021 Billboard named it the No. 1 Hot 100 song of all time."
+        },
+        {
+          "q": "Who voices Donkey in Shrek?",
+          "a": [
+            "Kevin Hart",
+            "Will Smith",
+            "Eddie Murphy",
+            "Chris Rock"
+          ],
+          "c": 2,
+          "x": "Chris Rock is Marty the zebra in Madagascar."
+        },
+        {
+          "q": "Every December, people post their year in music from which app's \"Wrapped\"?",
+          "a": [
+            "Spotify",
+            "Boomplay",
+            "Audiomack",
+            "Apple Music"
+          ],
+          "c": 0,
+          "x": "Apple Music's version is called Replay."
+        },
+        {
+          "q": "Which footballer celebrates with a jump and a loud \"Siuuu\"?",
+          "a": [
+            "Cristiano Ronaldo",
+            "Erling Haaland",
+            "Kylian Mbappé",
+            "Mohamed Salah"
+          ],
+          "c": 0,
+          "x": "Whole stadiums shout it back now."
+        },
+        {
+          "q": "Which of these is NOT one of the Big Five?",
+          "a": [
+            "Buffalo",
+            "Rhino",
+            "Cheetah",
+            "Leopard"
+          ],
+          "c": 2,
+          "x": "Lion, leopard, elephant, buffalo and rhino. Hunters named them for how hard they were to hunt on foot."
+        },
+        {
+          "q": "Which country is first to welcome the New Year?",
+          "a": [
+            "Australia",
+            "New Zealand",
+            "Japan",
+            "Kiribati"
+          ],
+          "c": 3,
+          "x": "Its Line Islands are 14 hours ahead of GMT. Nairobi gets there 11 hours later."
+        },
+        {
+          "q": "Beyoncé's fans are known as the…",
+          "a": [
+            "Swifties",
+            "BeyHive",
+            "Barbz",
+            "Navy"
+          ],
+          "c": 1,
+          "x": "The Barbz are Nicki Minaj's, the Navy is Rihanna's and the Swifties are Taylor Swift's."
+        }
+      ]
     }
   }
 }

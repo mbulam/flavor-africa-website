@@ -336,6 +336,62 @@
         {"t": "Kenyan vice-presidents (surnames)", "w": ["SAITOTI", "AWORI", "MUSYOKA", "WAMALWA"], "x": "Moi and Kibaki were vice-presidents too, before they became president."},
         {"t": "Ancient Egyptian cities", "w": ["THEBES", "MEMPHIS", "ALEXANDRIA", "AMARNA"], "x": "Amarna was the capital Akhenaten built, and it was abandoned soon after he died."}
       ]
+    },
+    "2026-12-28": {
+      "groups": [
+        {"t": "Kenyan DJs", "w": ["DJ PIERRA MAKENA", "DJ CREME DE LA CREME", "DJ KALONJE", "DJ MO"], "x": "Kalonje was one of the first big names of the matatu mixtape scene."},
+        {"t": "Gengetone acts", "w": ["ETHIC", "SAILORS", "MBOGI GENJE", "BOONDOCKS GANG"], "x": "The sound that took over matatus from 2018 on."},
+        {"t": "Sauti Sol songs", "w": ["SURA YAKO", "NEREA", "SUZANNA", "SHORT N SWEET"], "x": "Short N Sweet has Nyashinski on it, and Nerea has Amos & Josh."},
+        {"t": "Stage names that are (or sound like) Swahili words", "w": ["BAHATI", "AMANI", "NYOTA NDOGO", "JUA CALI"], "x": "Luck, peace and little star. Jua Cali sounds like jua kali, the fierce sun, with a nod to California estate."}
+      ]
+    },
+    "2026-12-29": {
+      "groups": [
+        {"t": "Big Bang Theory characters", "w": ["SHELDON", "RAJ", "BERNADETTE", "HOWARD"], "x": "Bernadette and Howard end up married."},
+        {"t": "Friends characters", "w": ["CHANDLER", "PHOEBE", "JOEY", "MONICA"], "x": "Ross and Rachel make six."},
+        {"t": "Sitcom hangouts", "w": ["CENTRAL PERK", "MACLAREN'S", "CHEESECAKE FACTORY", "MONK'S CAFE"], "x": "Friends, How I Met Your Mother, The Big Bang Theory and Seinfeld."},
+        {"t": "Modern Family's Dunphys", "w": ["PHIL", "CLAIRE", "HALEY", "LUKE"], "x": "Alex is the fifth Dunphy."}
+      ]
+    },
+    "2026-12-30": {
+      "groups": [
+        {"t": "Celebrity beauty brands", "w": ["FENTY", "RARE BEAUTY", "HAUS LABS", "KYLIE COSMETICS"], "x": "Rihanna, Selena Gomez, Lady Gaga and Kylie Jenner."},
+        {"t": "Internet slang", "w": ["RIZZ", "SLAY", "BUSSIN", "SUS"], "x": "Charm, killing it, delicious and suspicious."},
+        {"t": "Dance crazes", "w": ["ZANKU", "GWARA GWARA", "FLOSS", "MACARENA"], "x": "Zanku is from Nigeria and Gwara Gwara from South Africa."},
+        {"t": "Stars known by one name", "w": ["ZENDAYA", "BEYONCE", "TEMS", "TYLA"], "x": "Tems is short for Temilade Openiyi."}
+      ]
+    },
+    "2026-12-31": {
+      "groups": [
+        {"t": "Kenyan dishes", "w": ["MUKIMO", "GITHERI", "PILAU", "NYAMA CHOMA"], "x": "Mukimo is mashed potatoes, greens, maize and beans."},
+        {"t": "Kenyan safari spots", "w": ["SAMBURU", "MAASAI MARA", "HELL'S GATE", "OL PEJETA"], "x": "Ol Pejeta, near Nanyuki, is a private conservancy."},
+        {"t": "Kenyan coast beaches", "w": ["NYALI", "BAMBURI", "DIANI", "TIWI"], "x": "Nyali and Bamburi are north of Mombasa, Tiwi and Diani to the south."},
+        {"t": "Sheng words", "w": ["MSEE", "KARAO", "FITI", "MATHE"], "x": "Guy, police, fine and mum."}
+      ]
+    },
+    "2027-01-01": {
+      "groups": [
+        {"t": "Pixar films", "w": ["COCO", "UP", "CARS", "BRAVE"], "x": "Coco is set in Mexico and Brave in Scotland."},
+        {"t": "Avengers", "w": ["THOR", "HULK", "HAWKEYE", "SCARLET WITCH"], "x": "Scarlet Witch joined the team in Age of Ultron."},
+        {"t": "Denzel Washington films", "w": ["TRAINING DAY", "GLADIATOR II", "MALCOLM X", "THE EQUALIZER"], "x": "Training Day won him the Best Actor Oscar."},
+        {"t": "Films named after their heroine", "w": ["MOANA", "MULAN", "CORALINE", "MATILDA"], "x": "Coco isn't one: Coco is Miguel's great-grandmother."}
+      ]
+    },
+    "2027-01-02": {
+      "groups": [
+        {"t": "Grand Slams", "w": ["WIMBLEDON", "ROLAND GARROS", "US OPEN", "AUSTRALIAN OPEN"], "x": "Roland Garros is the French Open."},
+        {"t": "Premier League nicknames", "w": ["GUNNERS", "RED DEVILS", "TOFFEES", "MAGPIES"], "x": "Arsenal, Manchester United, Everton and Newcastle."},
+        {"t": "Kenyan distance stars", "w": ["KIPYEGON", "CHEBET", "OBIRI", "KEITANY"], "x": "Faith, Beatrice, Hellen and Mary."},
+        {"t": "___ CUP", "w": ["WORLD", "DAVIS", "RYDER", "STANLEY"], "x": "Davis is tennis, Ryder is golf and Stanley is ice hockey."}
+      ]
+    },
+    "2027-01-03": {
+      "groups": [
+        {"t": "New Year's Eve", "w": ["FIREWORKS", "COUNTDOWN", "RESOLUTION", "CHAMPAGNE"], "x": "Happy New Year."},
+        {"t": "Afrobeats stars", "w": ["WIZKID", "DAVIDO", "BURNA BOY", "REMA"], "x": "All four are from Nigeria."},
+        {"t": "Netflix series", "w": ["SQUID GAME", "STRANGER THINGS", "WEDNESDAY", "BRIDGERTON"], "x": "Squid Game is from South Korea, the other three are American."},
+        {"t": "___ PARTY", "w": ["BLOCK", "HOUSE", "POOL", "LISTENING"], "x": "Wizkid named his next album, Sexy, at a listening party in Paris."}
+      ]
     }
   }
 }
