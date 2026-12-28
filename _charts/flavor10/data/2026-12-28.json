@@ -2,21 +2,71 @@
  "date": "2026-12-28",
  "label": "28 DEC 2026",
  "sources": {
-  "S": "Shazam Top 200 Kenya (undated, read 28 Dec 2026 via kworb.net)",
-  "Y": "YouTube Top Songs Kenya (week of 21 Dec 2026)",
-  "R": "Kenya Airplay (week of 21 Dec 2026)",
-  "M": "Mdundo Weekly Top 100 Kenya (top 10 as shown 19 Dec 2026, via I am Beezy snapshot)"
+  "P": "Apple Music Top 100: Kenya (28 Dec 2026)",
+  "R": "Kenya Airplay (week of 28 Dec 2026)"
  },
  "songs": [
-  {"title": "I'll Be Okay", "artist": "Bien", "points": 56, "charts": "SYR", "apple": "6822410197"},
-  {"title": "Mvua Ya Baraka", "artist": "Zuchu ft. Diamond Platnumz", "points": 38, "charts": "YRM", "apple": "6824536981"},
-  {"title": "Tubonge", "artist": "Jose Chameleone", "points": 35, "charts": "YM"},
-  {"title": "Kaumbete", "artist": "Bien & Coster Ojwang", "points": 34, "charts": "SY", "apple": "6822410188"},
-  {"title": "Pretty Girls", "artist": "Joeboy", "points": 32, "charts": "SY", "apple": "6821044268"},
-  {"title": "Badilisha", "artist": "Jose Chameleone", "points": 30, "charts": "YM"},
-  {"title": "Banana", "artist": "Kapitani ft. Savara", "points": 27, "charts": "SY"},
-  {"title": "Finale", "artist": "Bien ft. Alikiba", "points": 25, "charts": "YR"},
-  {"title": "Chai ya Saa Kumi", "artist": "Ywaya Tajiri", "points": 20, "charts": "YR", "apple": "6796900642"},
-  {"title": "Akili", "artist": "Elisha Toto", "points": 18, "charts": "SM"}
+  {
+   "title": "I'll Be Okay",
+   "artist": "Bien",
+   "points": 48,
+   "charts": "PR",
+   "apple": "6822410197"
+  },
+  {
+   "title": "Finale",
+   "artist": "Bien ft. Alikiba",
+   "points": 39,
+   "charts": "PR"
+  },
+  {
+   "title": "Kaumbete",
+   "artist": "Bien & Coster Ojwang",
+   "points": 31,
+   "charts": "PR"
+  },
+  {
+   "title": "Chai ya Saa Kumi",
+   "artist": "Ywaya Tajiri",
+   "points": 30,
+   "charts": "PR",
+   "apple": "6796900642"
+  },
+  {
+   "title": "Asali",
+   "artist": "Xenia Manasseh & Cracker Mallo",
+   "points": 25,
+   "charts": "R"
+  },
+  {
+   "title": "Forgiveness",
+   "artist": "Asake",
+   "points": 25,
+   "charts": "P"
+  },
+  {
+   "title": "What To Do",
+   "artist": "Rotimi",
+   "points": 24,
+   "charts": "R"
+  },
+  {
+   "title": "MONEY CONSTANT",
+   "artist": "DJ Maphorisa, DJ Tunez, Wizkid & Mavo",
+   "points": 22,
+   "charts": "P"
+  },
+  {
+   "title": "AYAYAAH",
+   "artist": "ELEMENT EleéeH, Joshua Baraka & Bien",
+   "points": 22,
+   "charts": "R"
+  },
+  {
+   "title": "Gratitude",
+   "artist": "Asake",
+   "points": 21,
+   "charts": "P"
+  }
  ]
 }
