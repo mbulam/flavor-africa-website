@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-28",
+ "label": "28 DEC 2026",
+ "sources": {
+  "S": "Shazam Top 200 Kenya (undated, read 28 Dec 2026 via kworb.net)",
+  "Y": "YouTube Top Songs Kenya (week of 21 Dec 2026)",
+  "R": "Kenya Airplay (week of 21 Dec 2026)",
+  "M": "Mdundo Weekly Top 100 Kenya (top 10 as shown 19 Dec 2026, via I am Beezy snapshot)"
+ },
+ "songs": [
+  {"title": "I'll Be Okay", "artist": "Bien", "points": 56, "charts": "SYR", "apple": "6822410197"},
+  {"title": "Mvua Ya Baraka", "artist": "Zuchu ft. Diamond Platnumz", "points": 38, "charts": "YRM", "apple": "6824536981"},
+  {"title": "Tubonge", "artist": "Jose Chameleone", "points": 35, "charts": "YM"},
+  {"title": "Kaumbete", "artist": "Bien & Coster Ojwang", "points": 34, "charts": "SY", "apple": "6822410188"},
+  {"title": "Pretty Girls", "artist": "Joeboy", "points": 32, "charts": "SY", "apple": "6821044268"},
+  {"title": "Badilisha", "artist": "Jose Chameleone", "points": 30, "charts": "YM"},
+  {"title": "Banana", "artist": "Kapitani ft. Savara", "points": 27, "charts": "SY"},
+  {"title": "Finale", "artist": "Bien ft. Alikiba", "points": 25, "charts": "YR"},
+  {"title": "Chai ya Saa Kumi", "artist": "Ywaya Tajiri", "points": 20, "charts": "YR", "apple": "6796900642"},
+  {"title": "Akili", "artist": "Elisha Toto", "points": 18, "charts": "SM"}
+ ]
+}
