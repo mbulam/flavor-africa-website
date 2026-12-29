@@ -1,0 +1,111 @@
+{
+ "date": "2026-12-29",
+ "label": "29 DEC 2026",
+ "kind": "west",
+ "name": "West Africa",
+ "line": "The biggest new songs in Nigeria, Ghana, Côte d'Ivoire and Senegal, all out in the last month.",
+ "window": 30,
+ "sources": "Apple Music most played: Nigeria, Ghana, Côte d'Ivoire, Senegal",
+ "songs": [
+  {
+   "title": "Nio Maga Ndo",
+   "artist": "VJ & Obree Daman",
+   "apple": "6852567417",
+   "out": "2026-12-26",
+   "points": 100,
+   "where": [
+    "sn"
+   ]
+  },
+  {
+   "title": "Doywar",
+   "artist": "VJ",
+   "apple": "6852567222",
+   "out": "2026-12-26",
+   "points": 99,
+   "where": [
+    "sn"
+   ]
+  },
+  {
+   "title": "Gen Z Asakaa",
+   "artist": "Fameye, Jay Bahd, O'Kenneth & Kwaku DMC ft. Reggie",
+   "apple": "6851518742",
+   "out": "2026-12-28",
+   "points": 61,
+   "where": [
+    "gh"
+   ]
+  },
+  {
+   "title": "Jongué",
+   "artist": "Wally B. Seck",
+   "apple": "6840069870",
+   "out": "2026-12-04",
+   "points": 55,
+   "where": [
+    "sn"
+   ]
+  },
+  {
+   "title": "Oh Bebe",
+   "artist": "30BG, Mayorkun, Peruzzi & Dremo ft. Davido & The Flowolf",
+   "apple": "6841156113",
+   "out": "2026-12-10",
+   "points": 53,
+   "where": [
+    "ng"
+   ]
+  },
+  {
+   "title": "météo",
+   "artist": "YJICK",
+   "apple": "6851912588",
+   "out": "2026-12-28",
+   "points": 52,
+   "where": [
+    "ci"
+   ]
+  },
+  {
+   "title": "bori minds",
+   "artist": "YJICK",
+   "apple": "6851912585",
+   "out": "2026-12-28",
+   "points": 49,
+   "where": [
+    "ci"
+   ]
+  },
+  {
+   "title": "Tanef",
+   "artist": "Wally B. Seck",
+   "apple": "6840069692",
+   "out": "2026-12-04",
+   "points": 42,
+   "where": [
+    "sn"
+   ]
+  },
+  {
+   "title": "Sobobo",
+   "artist": "255 & Khaid",
+   "apple": "6842481807",
+   "out": "2026-12-11",
+   "points": 14,
+   "where": [
+    "ng"
+   ]
+  },
+  {
+   "title": "Corna",
+   "artist": "Zaylevelten",
+   "apple": "6838872343",
+   "out": "2026-12-04",
+   "points": 13,
+   "where": [
+    "ng"
+   ]
+  }
+ ]
+}
