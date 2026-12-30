@@ -1,0 +1,113 @@
+{
+ "date": "2026-12-30",
+ "label": "30 DEC 2026",
+ "kind": "south",
+ "name": "South",
+ "line": "The biggest new songs in South Africa, Zambia, Zimbabwe and Botswana, all out in the last month.",
+ "window": 45,
+ "sources": "Apple Music most played: South Africa, Zambia, Zimbabwe, Botswana",
+ "songs": [
+  {
+   "title": "Loadshedding",
+   "artist": "Chef 187 ft. Macky2 & Towela Kaira",
+   "apple": "6845931635",
+   "out": "2026-12-18",
+   "points": 96,
+   "where": [
+    "zm"
+   ]
+  },
+  {
+   "title": "Mwawina Mwatulaba",
+   "artist": "Chef 187 ft. Towela Kaira",
+   "apple": "6845931412",
+   "out": "2026-12-18",
+   "points": 95,
+   "where": [
+    "zm"
+   ]
+  },
+  {
+   "title": "Shutdown",
+   "artist": "ShakaMan YKTV & MfanaTouchLine",
+   "apple": "6838678754",
+   "out": "2026-12-04",
+   "points": 92,
+   "where": [
+    "za",
+    "bw"
+   ]
+  },
+  {
+   "title": "Kisimusi",
+   "artist": "Sane Wav",
+   "apple": "6851718477",
+   "out": "2026-12-24",
+   "points": 88,
+   "where": [
+    "zw"
+   ]
+  },
+  {
+   "title": "Angeke",
+   "artist": "Kabza De Small, T-Man SA & SLY ft. Thatohatsi & Young Stunna",
+   "apple": "6837352768",
+   "out": "2026-11-26",
+   "points": 83,
+   "where": [
+    "za",
+    "bw"
+   ]
+  },
+  {
+   "title": "Inzondo",
+   "artist": "Vico Da Sporo ft. Phakamani & KaMavovo",
+   "apple": "6832606347",
+   "out": "2026-11-20",
+   "points": 79,
+   "where": [
+    "bw"
+   ]
+  },
+  {
+   "title": "Ro Dhwa Bose (Available)",
+   "artist": "Poobington, Mangee Beats & Shandesh",
+   "apple": "6833507093",
+   "out": "2026-11-20",
+   "points": 38,
+   "where": [
+    "za"
+   ]
+  },
+  {
+   "title": "Unomzekelo",
+   "artist": "I 2thousand",
+   "apple": "6842458201",
+   "out": "2026-12-02",
+   "points": 31,
+   "where": [
+    "za"
+   ]
+  },
+  {
+   "title": "Yesu",
+   "artist": "MDU aka TRP ft. Mphoet",
+   "apple": "6834430602",
+   "out": "2026-11-17",
+   "points": 16,
+   "where": [
+    "za"
+   ]
+  },
+  {
+   "title": "Tsvarakadenga",
+   "artist": "King98 ft. Hulengende & Madedido",
+   "apple": "6849580550",
+   "out": "2026-12-19",
+   "points": 8,
+   "where": [
+    "zw"
+   ]
+  }
+ ]
+}
