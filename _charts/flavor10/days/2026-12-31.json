@@ -1,0 +1,115 @@
+{
+ "date": "2026-12-31",
+ "label": "31 DEC 2026",
+ "kind": "east",
+ "name": "East & Central",
+ "line": "The biggest new songs in Tanzania, Uganda, Rwanda and DR Congo, all out in the last month.",
+ "window": 60,
+ "sources": "Apple Music most played: Tanzania, Uganda, Rwanda, DR Congo",
+ "songs": [
+  {
+   "title": "TANZANIA",
+   "artist": "Rema & BNYX®",
+   "apple": "6831560106",
+   "out": "2026-11-20",
+   "points": 225,
+   "where": [
+    "tz",
+    "ug",
+    "rw"
+   ]
+  },
+  {
+   "title": "2026",
+   "artist": "Joshua Baraka",
+   "apple": "6853320757",
+   "out": "2026-12-26",
+   "points": 163,
+   "where": [
+    "ug",
+    "rw"
+   ]
+  },
+  {
+   "title": "Pretty Girls",
+   "artist": "Joeboy",
+   "apple": "6821044268",
+   "out": "2026-11-06",
+   "points": 152,
+   "where": [
+    "ug",
+    "rw"
+   ]
+  },
+  {
+   "title": "Kumbele",
+   "artist": "PSON",
+   "apple": "6822416537",
+   "out": "2026-11-06",
+   "points": 96,
+   "where": [
+    "cd"
+   ]
+  },
+  {
+   "title": "Call On Me / Jowo",
+   "artist": "Joshua Baraka & Watendawili",
+   "apple": "6821977263",
+   "out": "2026-11-06",
+   "points": 92,
+   "where": [
+    "ug"
+   ]
+  },
+  {
+   "title": "KIZOBA ZOBA (yes)",
+   "artist": "Zozo machine king",
+   "apple": "6830463447",
+   "out": "2026-11-06",
+   "points": 83,
+   "where": [
+    "cd"
+   ]
+  },
+  {
+   "title": "Wibabara",
+   "artist": "Juno Kizigenza & Bruce Melodie",
+   "apple": "6852036594",
+   "out": "2026-12-27",
+   "points": 71,
+   "where": [
+    "rw"
+   ]
+  },
+  {
+   "title": "IMESHINDIKANA",
+   "artist": "Jaivah",
+   "apple": "6851569530",
+   "out": "2026-12-25",
+   "points": 24,
+   "where": [
+    "tz"
+   ]
+  },
+  {
+   "title": "El Classico",
+   "artist": "BabyDaiz & Tiakola",
+   "apple": "6822321181",
+   "out": "2026-11-27",
+   "points": 24,
+   "where": [
+    "cd"
+   ]
+  },
+  {
+   "title": "Nitafanyaje",
+   "artist": "Ywaya Tajiri",
+   "apple": "6819372912",
+   "out": "2026-11-03",
+   "points": 23,
+   "where": [
+    "tz"
+   ]
+  }
+ ]
+}
