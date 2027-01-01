@@ -1,0 +1,81 @@
+{
+ "date": "2027-01-01",
+ "label": "1 JAN 2027",
+ "kind": "fresh",
+ "name": "Fresh",
+ "line": "Out this week and already climbing charts across Africa.",
+ "window": 14,
+ "sources": "Apple Music most played: Kenya, Nigeria, Ghana, Côte d'Ivoire, Senegal, South Africa, Zambia, Zimbabwe, Botswana, Tanzania, Uganda, Rwanda, DR Congo",
+ "songs": [
+  {
+   "title": "ABOBOLAIS MIGNON 2 (AU CHILI)",
+   "artist": "BadX55",
+   "apple": "6850162372",
+   "out": "2026-12-29",
+   "points": 98,
+   "where": [
+    "ci"
+   ]
+  },
+  {
+   "title": "Mana Mana",
+   "artist": "VJ & Ndakhté",
+   "apple": "6852567413",
+   "out": "2026-12-26",
+   "points": 97,
+   "where": [
+    "sn"
+   ]
+  },
+  {
+   "title": "My Babe",
+   "artist": "VJ",
+   "apple": "6852567410",
+   "out": "2026-12-26",
+   "points": 93,
+   "where": [
+    "sn"
+   ]
+  },
+  {
+   "title": "Chimba Mabwe",
+   "artist": "Chef 187 ft. Slick Bowy",
+   "apple": "6845931638",
+   "out": "2026-12-18",
+   "points": 92,
+   "where": [
+    "zm"
+   ]
+  },
+  {
+   "title": "Wall",
+   "artist": "Chef 187 ft. S Roxxy",
+   "apple": "6845931417",
+   "out": "2026-12-18",
+   "points": 90,
+   "where": [
+    "zm"
+   ]
+  },
+  {
+   "title": "Toita Inoita",
+   "artist": "imvi ft. Bagga & Tocky Vibes",
+   "apple": "6852617891",
+   "out": "2026-12-26",
+   "points": 14,
+   "where": [
+    "zw"
+   ]
+  },
+  {
+   "title": "Banjo",
+   "artist": "76 Drums & Khondwani",
+   "apple": "6851055154",
+   "out": "2026-12-21",
+   "points": 2,
+   "where": [
+    "zm"
+   ]
+  }
+ ]
+}
