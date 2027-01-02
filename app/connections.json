@@ -392,6 +392,62 @@
         {"t": "Netflix series", "w": ["SQUID GAME", "STRANGER THINGS", "WEDNESDAY", "BRIDGERTON"], "x": "Squid Game is from South Korea, the other three are American."},
         {"t": "___ PARTY", "w": ["BLOCK", "HOUSE", "POOL", "LISTENING"], "x": "Wizkid named his next album, Sexy, at a listening party in Paris."}
       ]
+    },
+    "2027-01-04": {
+      "groups": [
+        {"t": "Sauti Sol albums", "w": ["MWANZO", "SOL FILOSOFIA", "AFRIKAN SAUCE", "MIDNIGHT TRAIN"], "x": "Live and Die in Afrika is the one missing."},
+        {"t": "Kenyan gospel singers", "w": ["MERCY MASIKA", "GLORIA MULIRO", "EUNICE NJERI", "DADDY OWEN"], "x": "All four are Groove Awards regulars."},
+        {"t": "Kenyan women who rap", "w": ["FEMI ONE", "SSARU", "WANGECHI", "NAZIZI"], "x": "Nazizi was one third of Necessary Noize."},
+        {"t": "___ BROWN", "w": ["OTILE", "CHRIS", "JAMES", "BOBBY"], "x": "Otile Brown, Chris Brown, James Brown and Bobby Brown."}
+      ]
+    },
+    "2027-01-05": {
+      "groups": [
+        {"t": "Brooklyn Nine-Nine characters", "w": ["JAKE", "ROSA", "HOLT", "GINA"], "x": "Amy, Charles and Terry are in the squad too."},
+        {"t": "The Fresh Prince's Banks family", "w": ["CARLTON", "HILARY", "ASHLEY", "VIVIAN"], "x": "Uncle Phil is the head of the house."},
+        {"t": "The Office (US) surnames", "w": ["SCOTT", "SCHRUTE", "HALPERT", "BEESLY"], "x": "Michael, Dwight, Jim and Pam."},
+        {"t": "Sitcoms named after their lead", "w": ["SEINFELD", "FRASIER", "MOESHA", "MARTIN"], "x": "Jerry Seinfeld, Frasier Crane, Moesha Mitchell and Martin Payne."}
+      ]
+    },
+    "2027-01-06": {
+      "groups": [
+        {"t": "Social media apps", "w": ["TIKTOK", "INSTAGRAM", "SNAPCHAT", "THREADS"], "x": "Where all the challenges start."},
+        {"t": "K-pop groups", "w": ["BTS", "BLACKPINK", "TWICE", "STRAY KIDS"], "x": "ARMY belongs to BTS, so it's not a K-pop group here."},
+        {"t": "Fanbase names", "w": ["SWIFTIES", "BARBZ", "ARMY", "NAVY"], "x": "Taylor Swift, Nicki Minaj, BTS and Rihanna."},
+        {"t": "___CORE", "w": ["COTTAGE", "NORM", "BARBIE", "HARD"], "x": "Cottagecore, normcore, Barbiecore and hardcore."}
+      ]
+    },
+    "2027-01-07": {
+      "groups": [
+        {"t": "Animals in Swahili", "w": ["TEMBO", "KIBOKO", "NYATI", "CHUI"], "x": "Elephant, hippo, buffalo and leopard."},
+        {"t": "Nairobi estates", "w": ["EASTLEIGH", "BURU BURU", "UMOJA", "KAYOLE"], "x": "All on the Eastlands side of town."},
+        {"t": "Kenyan islands", "w": ["LAMU", "WASINI", "RUSINGA", "MFANGANO"], "x": "Two at the Coast, two in Lake Victoria."},
+        {"t": "SAFARI ___", "w": ["RALLY", "SEVENS", "SUIT", "ANT"], "x": "The rally's back in Naivasha this March, and safari ants are siafu."}
+      ]
+    },
+    "2027-01-08": {
+      "groups": [
+        {"t": "Toy Story characters", "w": ["WOODY", "BUZZ", "JESSIE", "REX"], "x": "To infinity and beyond."},
+        {"t": "Christopher Nolan films", "w": ["INCEPTION", "INTERSTELLAR", "TENET", "DUNKIRK"], "x": "Oppenheimer and The Odyssey are his too."},
+        {"t": "James Bond actors", "w": ["CRAIG", "BROSNAN", "CONNERY", "MOORE"], "x": "Timothy Dalton and George Lazenby played him as well."},
+        {"t": "Films with a number for a title", "w": ["300", "1917", "2012", "42"], "x": "42 is the Jackie Robinson story."}
+      ]
+    },
+    "2027-01-09": {
+      "groups": [
+        {"t": "Football stadiums", "w": ["ANFIELD", "OLD TRAFFORD", "CAMP NOU", "BERNABEU"], "x": "Liverpool, Manchester United, Barcelona and Real Madrid."},
+        {"t": "Jamaican sprinters", "w": ["BOLT", "BLAKE", "POWELL", "THOMPSON-HERAH"], "x": "Elaine Thompson-Herah is the only woman in the group."},
+        {"t": "NBA teams", "w": ["LAKERS", "BULLS", "CELTICS", "RAPTORS"], "x": "The Raptors are the only one outside the US."},
+        {"t": "___ JUMP", "w": ["HIGH", "LONG", "TRIPLE", "SKI"], "x": "Only one of them needs snow."}
+      ]
+    },
+    "2027-01-10": {
+      "groups": [
+        {"t": "Days in Swahili", "w": ["JUMAMOSI", "JUMAPILI", "JUMATATU", "IJUMAA"], "x": "Saturday, Sunday, Monday and Friday."},
+        {"t": "Disney princesses", "w": ["ARIEL", "JASMINE", "BELLE", "TIANA"], "x": "Tiana is from The Princess and the Frog."},
+        {"t": "Games at home", "w": ["LUDO", "DRAFTS", "CHESS", "MONOPOLY"], "x": "Drafts at the kibanda, Monopoly when the family's home."},
+        {"t": "BLACK ___", "w": ["PANTHER", "FRIDAY", "COFFEE", "STARS"], "x": "The Black Stars are Ghana, and Black Coffee is the DJ."}
+      ]
     }
   }
 }

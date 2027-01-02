@@ -626,6 +626,318 @@
     }
    ],
    "src": "Every year here is checked against at least two sources."
+  },
+  "2027-01-04": {
+   "g": "hl",
+   "label": "Box office",
+   "unit": "worldwide box office",
+   "ask": "made more or less at the box office?",
+   "items": [
+    {
+     "t": "Skyfall",
+     "y": 2012,
+     "v": 1125476929,
+     "show": "$1.1 billion"
+    },
+    {
+     "t": "Avengers: Age of Ultron",
+     "y": 2015,
+     "v": 1400167514,
+     "show": "$1.4 billion"
+    },
+    {
+     "t": "Captain America: The Winter Soldier",
+     "y": 2014,
+     "v": 714411696,
+     "show": "$714 million"
+    },
+    {
+     "t": "Ice Age: Dawn of the Dinosaurs",
+     "y": 2009,
+     "v": 886686817,
+     "show": "$887 million"
+    },
+    {
+     "t": "Jurassic World: Fallen Kingdom",
+     "y": 2018,
+     "v": 1310440615,
+     "show": "$1.31 billion"
+    },
+    {
+     "t": "Shrek the Third",
+     "y": 2007,
+     "v": 807820562,
+     "show": "$810 million"
+    },
+    {
+     "t": "Toy Story 3",
+     "y": 2010,
+     "v": 1068097812,
+     "show": "$1.07 billion"
+    }
+   ],
+   "src": "Worldwide box office from Box Office Mojo and The Numbers. Where the two sites differ slightly, the figure is rounded so both agree."
+  },
+  "2027-01-05": {
+   "g": "gy",
+   "label": "Pop culture",
+   "lo": 2000,
+   "hi": 2026,
+   "items": [
+    {
+     "k": "TV",
+     "t": "Modern Family premieres on ABC",
+     "y": 2009,
+     "x": "It ran for 11 seasons."
+    },
+    {
+     "k": "Music",
+     "t": "Shakira releases Waka Waka, the official song of the first World Cup in Africa",
+     "y": 2010,
+     "x": "South Africa's Freshlyground are on it with her."
+    },
+    {
+     "k": "Awards",
+     "t": "Sauti Sol win Best African Act at the MTV Europe Music Awards",
+     "y": 2014,
+     "x": "They were the first Kenyan act to win it."
+    },
+    {
+     "k": "Fashion",
+     "t": "Rihanna wears the giant yellow Guo Pei cape to the Met Gala",
+     "y": 2015,
+     "x": "The theme that year was China: Through the Looking Glass."
+    },
+    {
+     "k": "Sport",
+     "t": "Eliud Kipchoge breaks the marathon world record in Berlin, running 2:01:39",
+     "y": 2018
+    }
+   ],
+   "src": "Every year here is checked against at least two sources."
+  },
+  "2027-01-06": {
+   "g": "hl",
+   "label": "Box office",
+   "unit": "worldwide box office",
+   "ask": "made more or less at the box office?",
+   "items": [
+    {
+     "t": "Star Wars: The Last Jedi",
+     "y": 2017,
+     "v": 1328494388,
+     "show": "$1.3 billion"
+    },
+    {
+     "t": "Madagascar 3: Europe's Most Wanted",
+     "y": 2012,
+     "v": 746921272,
+     "show": "$747 million"
+    },
+    {
+     "t": "The Hunger Games: Catching Fire",
+     "y": 2013,
+     "v": 864909880,
+     "show": "$865 million"
+    },
+    {
+     "t": "The Fate of the Furious",
+     "y": 2017,
+     "v": 1216849778,
+     "show": "$1.2 billion"
+    },
+    {
+     "t": "Deadpool 2",
+     "y": 2018,
+     "v": 786129501,
+     "show": "$786 million"
+    },
+    {
+     "t": "The Hobbit: An Unexpected Journey",
+     "y": 2012,
+     "v": 1016196268,
+     "show": "$1 billion"
+    },
+    {
+     "t": "Mission: Impossible – Fallout",
+     "y": 2018,
+     "v": 788963912,
+     "show": "$790 million"
+    }
+   ],
+   "src": "Worldwide box office from Box Office Mojo and The Numbers. Where the two sites differ slightly, the figure is rounded so both agree."
+  },
+  "2027-01-07": {
+   "g": "gy",
+   "label": "Pop culture",
+   "lo": 2000,
+   "hi": 2026,
+   "items": [
+    {
+     "k": "Film",
+     "t": "The first Harry Potter film opens in cinemas",
+     "y": 2001
+    },
+    {
+     "k": "Film",
+     "t": "Mean Girls hits cinemas",
+     "y": 2004
+    },
+    {
+     "k": "Sport",
+     "t": "Pamela Jelimo wins 800m gold in Beijing, Kenya's first ever Olympic gold for a woman",
+     "y": 2008
+    },
+    {
+     "k": "Games",
+     "t": "Pokémon Go launches and everyone starts walking around staring at their phones",
+     "y": 2016
+    },
+    {
+     "k": "Music",
+     "t": "Rema releases Calm Down",
+     "y": 2022
+    }
+   ],
+   "src": "Every year here is checked against at least two sources."
+  },
+  "2027-01-08": {
+   "g": "hl",
+   "label": "Box office",
+   "unit": "worldwide box office",
+   "ask": "made more or less at the box office?",
+   "items": [
+    {
+     "t": "Captain America: Civil War",
+     "y": 2016,
+     "v": 1153473001,
+     "show": "$1.2 billion"
+    },
+    {
+     "t": "The Hobbit: The Desolation of Smaug",
+     "y": 2013,
+     "v": 959218766,
+     "show": "$959 million"
+    },
+    {
+     "t": "Fast & Furious 6",
+     "y": 2013,
+     "v": 788991893,
+     "show": "$789 million"
+    },
+    {
+     "t": "Pirates of the Caribbean: On Stranger Tides",
+     "y": 2011,
+     "v": 1046217534,
+     "show": "$1.05 billion"
+    },
+    {
+     "t": "Wonder Woman",
+     "y": 2017,
+     "v": 823467045,
+     "show": "$820 million"
+    },
+    {
+     "t": "Transformers: Dark of the Moon",
+     "y": 2011,
+     "v": 1123794079,
+     "show": "$1.12 billion"
+    },
+    {
+     "t": "Jurassic World Rebirth",
+     "y": 2025,
+     "v": 870796352,
+     "show": "$870 million"
+    }
+   ],
+   "src": "Worldwide box office from Box Office Mojo and The Numbers. Where the two sites differ slightly, the figure is rounded so both agree."
+  },
+  "2027-01-09": {
+   "g": "gy",
+   "label": "Pop culture",
+   "lo": 2000,
+   "hi": 2026,
+   "items": [
+    {
+     "k": "Internet",
+     "t": "The first ever YouTube video, Me at the zoo, goes up",
+     "y": 2005
+    },
+    {
+     "k": "Sport",
+     "t": "Patrick Makau sets a marathon world record of 2:03:38 in Berlin",
+     "y": 2011
+    },
+    {
+     "k": "Music",
+     "t": "Beyoncé drops her self-titled album with no warning at all",
+     "y": 2013,
+     "x": "Every one of its 14 songs came with a video."
+    },
+    {
+     "k": "Music",
+     "t": "Old Town Road spends a record 19th week at No. 1 in the US",
+     "y": 2019,
+     "x": "The remix has Billy Ray Cyrus on it."
+    },
+    {
+     "k": "Internet",
+     "t": "Cristiano Ronaldo launches his YouTube channel and passes a million subscribers in about 90 minutes",
+     "y": 2024
+    }
+   ],
+   "src": "Every year here is checked against at least two sources."
+  },
+  "2027-01-10": {
+   "g": "hl",
+   "label": "Box office",
+   "unit": "worldwide box office",
+   "ask": "made more or less at the box office?",
+   "items": [
+    {
+     "t": "Star Wars: The Force Awakens",
+     "y": 2015,
+     "v": 2063678526,
+     "show": "$2.1 billion"
+    },
+    {
+     "t": "Star Wars: The Rise of Skywalker",
+     "y": 2019,
+     "v": 1073487093,
+     "show": "$1.1 billion"
+    },
+    {
+     "t": "Transformers: Revenge of the Fallen",
+     "y": 2009,
+     "v": 836411933,
+     "show": "$840 million"
+    },
+    {
+     "t": "The Dark Knight Rises",
+     "y": 2012,
+     "v": 1098639167,
+     "show": "$1.1 billion"
+    },
+    {
+     "t": "Batman v Superman: Dawn of Justice",
+     "y": 2016,
+     "v": 874361498,
+     "show": "$874 million"
+    },
+    {
+     "t": "Transformers: Age of Extinction",
+     "y": 2014,
+     "v": 1104657892,
+     "show": "$1.1 billion"
+    },
+    {
+     "t": "Spectre",
+     "y": 2015,
+     "v": 879892470,
+     "show": "$880 million"
+    }
+   ],
+   "src": "Worldwide box office from Box Office Mojo and The Numbers. Where the two sites differ slightly, the figure is rounded so both agree."
   }
  }
 }
